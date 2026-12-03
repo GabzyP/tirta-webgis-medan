@@ -109,7 +109,6 @@ var nilaiSliderDatum = 100; // 0 = ID74 murni, 100 = WGS 84 murni
 var kategoriAktif = {};     // kategori -> true/false (filter)
 var hitungKategori = {};    // kategori -> jumlah (untuk grafik batang)
 var dataProfil = null;      // isi profil_elevasi.json
-var dataKualitas = null;    // isi hasil_kualitas.json
 var totalJalurKm = null;    // total jarak rute dari jalur_pemodelan.geojson
 var elevMin = null, elevMax = null; // rentang elevasi fasilitas (m dpl)
 var geserRata = null;       // rata-rata geser_2d_m dari layer ID74
@@ -795,89 +794,6 @@ map.on("locationerror", function () {
   setStatus("Lokasi tidak dapat ditemukan (izin lokasi ditolak atau tidak tersedia).", true);
 });
 
-/* ---------- Evaluasi kualitas: muat hasil_kualitas.json ---------- */
-function renderNilai(v) {
-  if (v === null || v === undefined) return "-";
-  if (typeof v === "number") return String(v);
-  if (typeof v === "boolean") return v ? "ya" : "tidak";
-  return esc(v);
-}
-
-function renderGrup(wadah, judul, nilai) {
-  var h = document.createElement("p");
-  h.className = "grup-judul";
-  h.textContent = judul;
-  wadah.appendChild(h);
-  wadah.appendChild(renderIsi(nilai));
-}
-
-function renderIsi(nilai) {
-  if (Array.isArray(nilai)) {
-    if (nilai.length && typeof nilai[0] === "object" && nilai[0] !== null) {
-      // Array objek (mis. PA/UA per kelas) -> tabel dengan gabungan kunci
-      var kunci = [];
-      nilai.forEach(function (o) {
-        Object.keys(o).forEach(function (k) { if (kunci.indexOf(k) === -1) kunci.push(k); });
-      });
-      var t = document.createElement("table");
-      var head = "<tr>" + kunci.map(function (k) { return "<th>" + esc(k) + "</th>"; }).join("") + "</tr>";
-      var body = nilai.map(function (o) {
-        return "<tr>" + kunci.map(function (k) {
-          var v = o[k];
-          return "<td>" + (v !== null && typeof v === "object" ? esc(JSON.stringify(v)) : renderNilai(v)) + "</td>";
-        }).join("") + "</tr>";
-      }).join("");
-      t.innerHTML = head + body;
-      return t;
-    }
-    var p = document.createElement("p");
-    p.textContent = nilai.map(renderNilai).join(", ");
-    return p;
-  }
-  if (nilai !== null && typeof nilai === "object") {
-    var frag = document.createDocumentFragment();
-    var tabel = document.createElement("table");
-    var kompleks = [];
-    Object.keys(nilai).forEach(function (k) {
-      var v = nilai[k];
-      if (v !== null && typeof v === "object") { kompleks.push([k, v]); return; }
-      var tr = document.createElement("tr");
-      tr.innerHTML = "<td>" + esc(k) + "</td><td>" + renderNilai(v) + "</td>";
-      tabel.appendChild(tr);
-    });
-    if (tabel.rows.length) frag.appendChild(tabel);
-    kompleks.forEach(function (pas) { renderGrup(frag, pas[0], pas[1]); });
-    var pembungkus = document.createElement("div");
-    pembungkus.appendChild(frag);
-    return pembungkus;
-  }
-  var teks = document.createElement("p");
-  teks.textContent = renderNilai(nilai);
-  return teks;
-}
-
-function muatKualitas() {
-  var wadah = document.getElementById("kualitas-isi");
-  fetch("../data/hasil_kualitas.json")
-    .then(function (r) {
-      if (!r.ok) throw new Error("HTTP " + r.status);
-      return r.json();
-    })
-    .then(function (data) {
-      dataKualitas = data;
-      wadah.innerHTML = "";
-      var ket = document.createElement("p");
-      ket.className = "petunjuk";
-      ket.textContent = "Angka di bawah dimuat apa adanya dari data/hasil_kualitas.json.";
-      wadah.appendChild(ket);
-      wadah.appendChild(renderIsi(data));
-    })
-    .catch(function () {
-      wadah.innerHTML = "<p class='belum-tersedia'>Hasil uji kualitas sedang dihitung " +
-        "dari data uji independen &mdash; belum tersedia.</p>";
-    });
-}
-
 /* ---------- Slider geser datum ID74 -> WGS 84 + tabel geser ---------- */
 var elSliderDatum = document.getElementById("slider-datum");
 var elInfoDatum = document.getElementById("info-datum");
@@ -937,7 +853,6 @@ function bangunTabelDatum() {
 }
 
 function muatId74() {
-  if (!elSliderDatum) return;
   fetch("../data/fasilitas_id74.geojson")
     .then(function (r) {
       if (!r.ok) throw new Error("HTTP " + r.status);
@@ -962,12 +877,14 @@ function muatId74() {
       geserRata = jumlahGeser ? (totalGeser / jumlahGeser) : null;
       perbaruiChips();
       bangunTabelDatum();
-      // Aktifkan slider; mulai dari posisi WGS 84 (100) agar tampilan awal
-      // sama dengan data utama, pengguna menggeser ke 0 untuk melihat ID74.
-      elSliderDatum.disabled = false;
-      elSliderDatum.value = "100";
-      nilaiSliderDatum = 100;
-      terapkanSliderDatum();
+      if (elSliderDatum) {
+        // Aktifkan slider; mulai dari posisi WGS 84 (100) agar tampilan awal
+        // sama dengan data utama, pengguna menggeser ke 0 untuk melihat ID74.
+        elSliderDatum.disabled = false;
+        elSliderDatum.value = "100";
+        nilaiSliderDatum = 100;
+        terapkanSliderDatum();
+      }
       if (elInfoDatum) {
         elInfoDatum.classList.remove("belum-tersedia");
         elInfoDatum.classList.add("petunjuk");
@@ -1026,5 +943,4 @@ muatKecamatan();
 muatTutupan();
 muatValidasi();
 muatProfil();
-muatKualitas();
 muatId74();

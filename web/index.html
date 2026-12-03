@@ -148,85 +148,8 @@
 
   </section>
 
-  <!-- ================= PANEL DETAIL (GRID DUA KOLOM) ================= -->
-  <section class="detail-grid" aria-label="Analisis, Masalah, dan Evaluasi Kualitas">
-
-    <!-- Identifikasi Masalah & Rencana Metode -->
-    <article class="card">
-      <h2>Identifikasi Masalah &amp; Rencana Metode</h2>
-
-      <h3>Gejala yang Teramati</h3>
-      <ul class="daftar-gejala">
-        <li>Peta jaringan pipa lama tidak cocok dengan posisi hasil pengukuran GPS di lapangan.</li>
-        <li>Data fasilitas air tersebar dari berbagai sumber dengan datum dan format yang berbeda-beda.</li>
-        <li>Ketinggian titik-titik jaringan untuk analisis tekanan air belum terpetakan secara andal.</li>
-      </ul>
-
-      <h3>Kerangka 5W + 1H + Where</h3>
-      <table class="tabel-lab">
-        <tr><th>What</th><td>Integrasi data jaringan air bersih yang berasal dari datum berbeda (ID74 dan WGS 84) ke satu referensi terpadu.</td></tr>
-        <tr><th>Who</th><td>Penduduk wilayah layanan PDAM Tirtanadi, operator jaringan, dan Pemerintah Kota Medan sebagai perencana layanan.</td></tr>
-        <tr><th>Where</th><td>Kota Medan dan lingkar metropolitan Sunggal&ndash;Delitua.</td></tr>
-        <tr><th>When</th><td>Arsip jaringan era 1990-an dibandingkan dengan data pengukuran dan citra 2021&ndash;2026.</td></tr>
-        <tr><th>Why</th><td>Perbedaan datum ID74 vs WGS 84 dan ellipsoid acuannya menimbulkan pergeseran posisi sistematis, ditambah sumber data yang tidak harmonis.</td></tr>
-        <tr><th>How</th><td>Transformasi Helmert 7-parameter resmi BIG (EPSG:1833) dan harmonisasi multi-sumber di QGIS/WebGIS, lalu diuji kualitasnya secara terdokumentasi.</td></tr>
-      </table>
-
-      <h3>Pertanyaan Spasial</h3>
-      <ol class="daftar-tanya">
-        <li><span class="q-kode">Q1</span> Seberapa besar pergeseran datum ID74 &rarr; WGS 84 di Medan, dan apakah polanya sistematis (bias datum) atau acak?
-          <span class="q-metode">Transformasi Datum &middot; Uji Posisi</span></li>
-        <li><span class="q-kode">Q2</span> Bagaimana sebaran fasilitas air bersih terhadap sungai dan tutupan lahan di sekitarnya?
-          <span class="q-metode">Overlay / Intersect</span></li>
-        <li><span class="q-kode">Q3</span> Sejauh mana cakupan radius layanan fasilitas air bersih menjangkau kawasan permukiman?
-          <span class="q-metode">Buffer &amp; Proximity</span></li>
-        <li><span class="q-kode">Q4</span> Bagaimana profil elevasi sepanjang jalur jaringan, dan apa artinya bagi tekanan gravitasi aliran air?
-          <span class="q-metode">Analisis Jaringan + DEM</span></li>
-      </ol>
-
-      <h3>Wilayah &amp; Unit Analisis</h3>
-      <p>
-        Wilayah kajian: <strong>Kota Medan</strong> dan lingkar Sunggal&ndash;Delitua.
-        Unit analisis: <strong>kelurahan/kecamatan</strong>.
-        Skala induk 1:50.000, skala detail 1:25.000.
-      </p>
-
-      <h3>Rencana Metode</h3>
-      <div class="metode-grid">
-        <div class="kartu metode">
-          <h4>Buffer &amp; Proximity</h4>
-          <p>Menjawab Q3 &mdash; radius jangkauan layanan tiap fasilitas dan kedekatannya dengan permukiman serta sungai.</p>
-        </div>
-        <div class="kartu metode">
-          <h4>Overlay / Intersect</h4>
-          <p>Menjawab Q2 &mdash; menumpangsusunkan fasilitas dengan sungai, batas wilayah, dan tutupan lahan.</p>
-        </div>
-        <div class="kartu metode">
-          <h4>Analisis Jaringan</h4>
-          <p>Menjawab Q4 &mdash; menelusuri jalur antar fasilitas dan membaca profil elevasinya dari DEM untuk tekanan gravitasi.</p>
-        </div>
-        <div class="kartu metode">
-          <h4>Transformasi Datum</h4>
-          <p>Menjawab Q1 &mdash; memindahkan arsip ID74 ke WGS 84 dengan Helmert 7-parameter BIG (EPSG:1833) dan mengukur pergeserannya.</p>
-        </div>
-      </div>
-    </article>
-
-    <!-- Evaluasi Kualitas Ringkas -->
-    <article class="card">
-      <h2>Evaluasi Kualitas Data</h2>
-      <p class="petunjuk">
-        Metrik pada panel ini <strong>dihitung oleh skrip dari data uji independen</strong>
-        (ESA WorldCover 2021 &amp; SRTM90) dan disimpan di
-        <code>data/hasil_kualitas.json</code> &mdash; satu-satunya sumber angka kualitas proyek ini.
-      </p>
-      <div id="kualitas-isi" style="margin-top:12px;">
-        <p class="belum-tersedia">Hasil uji kualitas sedang dihitung dari data uji independen &mdash; belum tersedia.</p>
-      </div>
-      <p style="margin-top:14px;">
-        <a href="evaluasi.html">Buka halaman Evaluasi Kualitas &amp; Lab lengkap &rarr;</a>
-      </p>
-    </article>
+  <!-- ================= PANEL DETAIL ================= -->
+  <section class="detail-grid" aria-label="Sumber Data dan Keterbatasan">
 
     <!-- Footer Sumber Data & Keterbatasan -->
     <footer class="card card-full sumber">
