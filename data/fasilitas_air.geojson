@@ -1,0 +1,10607 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7157466,
+     3.5487755
+    ]
+   },
+   "properties": {
+    "osm_id": "node/3226574159",
+    "osm_type": "node",
+    "name": "PDAM Tirtanadi",
+    "kategori": "water_tower",
+    "lon": 98.7157466,
+    "lat": 3.5487755,
+    "elevasi_mdpl": 32.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6221431,
+     3.6052875
+    ]
+   },
+   "properties": {
+    "osm_id": "node/3229825528",
+    "osm_type": "node",
+    "name": "PDAM Tirtanadi",
+    "kategori": "water_tower",
+    "lon": 98.6221431,
+    "lat": 3.6052875,
+    "elevasi_mdpl": 23.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6069983,
+     3.4916847
+    ]
+   },
+   "properties": {
+    "osm_id": "node/5344544523",
+    "osm_type": "node",
+    "name": "Cici Water",
+    "kategori": "drinking_water",
+    "lon": 98.6069983,
+    "lat": 3.4916847,
+    "elevasi_mdpl": 77.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6850669,
+     3.5821024
+    ]
+   },
+   "properties": {
+    "osm_id": "node/12299689796",
+    "osm_type": "node",
+    "name": "Menara air",
+    "kategori": "water_tower",
+    "lon": 98.6850669,
+    "lat": 3.5821024,
+    "elevasi_mdpl": 31.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6855095,
+     3.5816216
+    ]
+   },
+   "properties": {
+    "osm_id": "node/12299713775",
+    "osm_type": "node",
+    "name": "PDAM Tirtanadi",
+    "kategori": "drinking_water",
+    "lon": 98.6855095,
+    "lat": 3.5816216,
+    "elevasi_mdpl": 31.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6850883,
+     3.5821751
+    ]
+   },
+   "properties": {
+    "osm_id": "way/289693004",
+    "osm_type": "way",
+    "name": "PDAM Menara Air Tirtanadi",
+    "kategori": "water_tower",
+    "lon": 98.6850883,
+    "lat": 3.5821751,
+    "elevasi_mdpl": 31.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.5871327,
+     3.5703365
+    ]
+   },
+   "properties": {
+    "osm_id": "way/867621618",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "reservoir_covered",
+    "lon": 98.5871327,
+    "lat": 3.5703365,
+    "elevasi_mdpl": 34.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.5870603,
+     3.5703432
+    ]
+   },
+   "properties": {
+    "osm_id": "way/867621619",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "reservoir_covered",
+    "lon": 98.5870603,
+    "lat": 3.5703432,
+    "elevasi_mdpl": 34.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.5872255,
+     3.5703041
+    ]
+   },
+   "properties": {
+    "osm_id": "way/867621658",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "reservoir_covered",
+    "lon": 98.5872255,
+    "lat": 3.5703041,
+    "elevasi_mdpl": 34.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.5956632,
+     3.616511
+    ]
+   },
+   "properties": {
+    "osm_id": "way/868045725",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "reservoir_covered",
+    "lon": 98.5956632,
+    "lat": 3.616511,
+    "elevasi_mdpl": 18.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.4601133,
+     3.5844502
+    ]
+   },
+   "properties": {
+    "osm_id": "node/4969673316",
+    "osm_type": "node",
+    "name": "Pusat Pengolahan Air Minum PDAM Tirtasari Binjai",
+    "kategori": "water_works",
+    "lon": 98.4601133,
+    "lat": 3.5844502,
+    "elevasi_mdpl": 38.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6825556,
+     3.7822644
+    ]
+   },
+   "properties": {
+    "osm_id": "node/9613412104",
+    "osm_type": "node",
+    "name": "",
+    "kategori": "water_tower",
+    "lon": 98.6825556,
+    "lat": 3.7822644,
+    "elevasi_mdpl": 5.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.878727,
+     3.6374453
+    ]
+   },
+   "properties": {
+    "osm_id": "node/13063091301",
+    "osm_type": "node",
+    "name": "",
+    "kategori": "drinking_water",
+    "lon": 98.878727,
+    "lat": 3.6374453,
+    "elevasi_mdpl": 6.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7153282,
+     3.7381142
+    ]
+   },
+   "properties": {
+    "osm_id": "way/60137194",
+    "osm_type": "way",
+    "name": "Sei Pegatalan",
+    "kategori": "natural_water",
+    "lon": 98.7153282,
+    "lat": 3.7381142,
+    "elevasi_mdpl": 1.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6768823,
+     3.7450735
+    ]
+   },
+   "properties": {
+    "osm_id": "way/60146386",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6768823,
+    "lat": 3.7450735,
+    "elevasi_mdpl": 5.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6774569,
+     3.7450086
+    ]
+   },
+   "properties": {
+    "osm_id": "way/60146387",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6774569,
+    "lat": 3.7450086,
+    "elevasi_mdpl": 5.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6758545,
+     3.745667
+    ]
+   },
+   "properties": {
+    "osm_id": "way/60146388",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6758545,
+    "lat": 3.745667,
+    "elevasi_mdpl": 4.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6759316,
+     3.7460102
+    ]
+   },
+   "properties": {
+    "osm_id": "way/60146389",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6759316,
+    "lat": 3.7460102,
+    "elevasi_mdpl": 4.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6775309,
+     3.7453296
+    ]
+   },
+   "properties": {
+    "osm_id": "way/60146390",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6775309,
+    "lat": 3.7453296,
+    "elevasi_mdpl": 4.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6769853,
+     3.7455327
+    ]
+   },
+   "properties": {
+    "osm_id": "way/60146391",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6769853,
+    "lat": 3.7455327,
+    "elevasi_mdpl": 5.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6762792,
+     3.7446444
+    ]
+   },
+   "properties": {
+    "osm_id": "way/60146392",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6762792,
+    "lat": 3.7446444,
+    "elevasi_mdpl": 3.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.676761,
+     3.7445242
+    ]
+   },
+   "properties": {
+    "osm_id": "way/60146393",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.676761,
+    "lat": 3.7445242,
+    "elevasi_mdpl": 5.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6765017,
+     3.7456423
+    ]
+   },
+   "properties": {
+    "osm_id": "way/60146394",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6765017,
+    "lat": 3.7456423,
+    "elevasi_mdpl": 4.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6757787,
+     3.7453214
+    ]
+   },
+   "properties": {
+    "osm_id": "way/60146395",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6757787,
+    "lat": 3.7453214,
+    "elevasi_mdpl": 3.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6763993,
+     3.7451836
+    ]
+   },
+   "properties": {
+    "osm_id": "way/60146396",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6763993,
+    "lat": 3.7451836,
+    "elevasi_mdpl": 4.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6776069,
+     3.7456297
+    ]
+   },
+   "properties": {
+    "osm_id": "way/60146397",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6776069,
+    "lat": 3.7456297,
+    "elevasi_mdpl": 4.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.5488404,
+     3.8092712
+    ]
+   },
+   "properties": {
+    "osm_id": "way/60290215",
+    "osm_type": "way",
+    "name": "Sungai Karanggading",
+    "kategori": "natural_water",
+    "lon": 98.5488404,
+    "lat": 3.8092712,
+    "elevasi_mdpl": 4.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6938267,
+     3.695399
+    ]
+   },
+   "properties": {
+    "osm_id": "way/60672648",
+    "osm_type": "way",
+    "name": "Waduk Martubung",
+    "kategori": "natural_water",
+    "lon": 98.6938267,
+    "lat": 3.695399,
+    "elevasi_mdpl": 2.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6914139,
+     3.7822007
+    ]
+   },
+   "properties": {
+    "osm_id": "way/60695873",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6914139,
+    "lat": 3.7822007,
+    "elevasi_mdpl": 4.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6914068,
+     3.7825312
+    ]
+   },
+   "properties": {
+    "osm_id": "way/60695874",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6914068,
+    "lat": 3.7825312,
+    "elevasi_mdpl": 3.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6909311,
+     3.7821828
+    ]
+   },
+   "properties": {
+    "osm_id": "way/60695875",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6909311,
+    "lat": 3.7821828,
+    "elevasi_mdpl": 4.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.691157,
+     3.7823462
+    ]
+   },
+   "properties": {
+    "osm_id": "way/60695877",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.691157,
+    "lat": 3.7823462,
+    "elevasi_mdpl": 4.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6924772,
+     3.7827111
+    ]
+   },
+   "properties": {
+    "osm_id": "way/60695878",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6924772,
+    "lat": 3.7827111,
+    "elevasi_mdpl": 3.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6918292,
+     3.7822198
+    ]
+   },
+   "properties": {
+    "osm_id": "way/60695879",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6918292,
+    "lat": 3.7822198,
+    "elevasi_mdpl": 3.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6905312,
+     3.7825035
+    ]
+   },
+   "properties": {
+    "osm_id": "way/60695880",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6905312,
+    "lat": 3.7825035,
+    "elevasi_mdpl": 4.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6905542,
+     3.7821501
+    ]
+   },
+   "properties": {
+    "osm_id": "way/60695881",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6905542,
+    "lat": 3.7821501,
+    "elevasi_mdpl": 3.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6923089,
+     3.7822727
+    ]
+   },
+   "properties": {
+    "osm_id": "way/60695883",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6923089,
+    "lat": 3.7822727,
+    "elevasi_mdpl": 3.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6909462,
+     3.7825392
+    ]
+   },
+   "properties": {
+    "osm_id": "way/60695884",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6909462,
+    "lat": 3.7825392,
+    "elevasi_mdpl": 3.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6921582,
+     3.7826294
+    ]
+   },
+   "properties": {
+    "osm_id": "way/60695885",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6921582,
+    "lat": 3.7826294,
+    "elevasi_mdpl": 3.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.776248,
+     3.6973244
+    ]
+   },
+   "properties": {
+    "osm_id": "way/60767447",
+    "osm_type": "way",
+    "name": "Sei Percut",
+    "kategori": "natural_water",
+    "lon": 98.776248,
+    "lat": 3.6973244,
+    "elevasi_mdpl": 2.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6112186,
+     3.7570233
+    ]
+   },
+   "properties": {
+    "osm_id": "way/61122145",
+    "osm_type": "way",
+    "name": "Sei Semayang",
+    "kategori": "natural_water",
+    "lon": 98.6112186,
+    "lat": 3.7570233,
+    "elevasi_mdpl": 2.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6790538,
+     3.7109981
+    ]
+   },
+   "properties": {
+    "osm_id": "way/61125746",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6790538,
+    "lat": 3.7109981,
+    "elevasi_mdpl": 11.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6785043,
+     3.7108175
+    ]
+   },
+   "properties": {
+    "osm_id": "way/61125748",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6785043,
+    "lat": 3.7108175,
+    "elevasi_mdpl": 9.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6787556,
+     3.7109021
+    ]
+   },
+   "properties": {
+    "osm_id": "way/61125760",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6787556,
+    "lat": 3.7109021,
+    "elevasi_mdpl": 11.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.8925892,
+     3.652145
+    ]
+   },
+   "properties": {
+    "osm_id": "way/169536813",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.8925892,
+    "lat": 3.652145,
+    "elevasi_mdpl": 5.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.8927344,
+     3.6530347
+    ]
+   },
+   "properties": {
+    "osm_id": "way/169536814",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.8927344,
+    "lat": 3.6530347,
+    "elevasi_mdpl": 5.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.8923686,
+     3.6523759
+    ]
+   },
+   "properties": {
+    "osm_id": "way/169536815",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.8923686,
+    "lat": 3.6523759,
+    "elevasi_mdpl": 5.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.8921182,
+     3.6521191
+    ]
+   },
+   "properties": {
+    "osm_id": "way/169536816",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.8921182,
+    "lat": 3.6521191,
+    "elevasi_mdpl": 5.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.8918798,
+     3.6523566
+    ]
+   },
+   "properties": {
+    "osm_id": "way/169536817",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.8918798,
+    "lat": 3.6523566,
+    "elevasi_mdpl": 5.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.8923372,
+     3.6518928
+    ]
+   },
+   "properties": {
+    "osm_id": "way/169536818",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.8923372,
+    "lat": 3.6518928,
+    "elevasi_mdpl": 5.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6000375,
+     3.5248143
+    ]
+   },
+   "properties": {
+    "osm_id": "way/229736528",
+    "osm_type": "way",
+    "name": "Sungai Belawan",
+    "kategori": "natural_water",
+    "lon": 98.6000375,
+    "lat": 3.5248143,
+    "elevasi_mdpl": 45.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6647823,
+     3.7296444
+    ]
+   },
+   "properties": {
+    "osm_id": "way/316839957",
+    "osm_type": "way",
+    "name": "kolam",
+    "kategori": "natural_water",
+    "lon": 98.6647823,
+    "lat": 3.7296444,
+    "elevasi_mdpl": 1.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6650566,
+     3.7314129
+    ]
+   },
+   "properties": {
+    "osm_id": "way/316839958",
+    "osm_type": "way",
+    "name": "kolam",
+    "kategori": "natural_water",
+    "lon": 98.6650566,
+    "lat": 3.7314129,
+    "elevasi_mdpl": 1.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6649992,
+     3.7311115
+    ]
+   },
+   "properties": {
+    "osm_id": "way/316839959",
+    "osm_type": "way",
+    "name": "kolam",
+    "kategori": "natural_water",
+    "lon": 98.6649992,
+    "lat": 3.7311115,
+    "elevasi_mdpl": 1.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6630088,
+     3.730976
+    ]
+   },
+   "properties": {
+    "osm_id": "way/316839975",
+    "osm_type": "way",
+    "name": "rawa",
+    "kategori": "natural_water",
+    "lon": 98.6630088,
+    "lat": 3.730976,
+    "elevasi_mdpl": 2.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6660247,
+     3.7256099
+    ]
+   },
+   "properties": {
+    "osm_id": "way/316839976",
+    "osm_type": "way",
+    "name": "rawa",
+    "kategori": "natural_water",
+    "lon": 98.6660247,
+    "lat": 3.7256099,
+    "elevasi_mdpl": 3.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6646291,
+     3.7321093
+    ]
+   },
+   "properties": {
+    "osm_id": "way/316839977",
+    "osm_type": "way",
+    "name": "rawa",
+    "kategori": "natural_water",
+    "lon": 98.6646291,
+    "lat": 3.7321093,
+    "elevasi_mdpl": 1.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6641148,
+     3.731471
+    ]
+   },
+   "properties": {
+    "osm_id": "way/316839978",
+    "osm_type": "way",
+    "name": "rawa",
+    "kategori": "natural_water",
+    "lon": 98.6641148,
+    "lat": 3.731471,
+    "elevasi_mdpl": 1.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6646038,
+     3.7318469
+    ]
+   },
+   "properties": {
+    "osm_id": "way/316839979",
+    "osm_type": "way",
+    "name": "rawa",
+    "kategori": "natural_water",
+    "lon": 98.6646038,
+    "lat": 3.7318469,
+    "elevasi_mdpl": 1.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6605469,
+     3.7314441
+    ]
+   },
+   "properties": {
+    "osm_id": "way/316839980",
+    "osm_type": "way",
+    "name": "rawa/persawahan",
+    "kategori": "natural_water",
+    "lon": 98.6605469,
+    "lat": 3.7314441,
+    "elevasi_mdpl": 2.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6628612,
+     3.7305729
+    ]
+   },
+   "properties": {
+    "osm_id": "way/316839981",
+    "osm_type": "way",
+    "name": "rawa/persawahan",
+    "kategori": "natural_water",
+    "lon": 98.6628612,
+    "lat": 3.7305729,
+    "elevasi_mdpl": 2.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6617325,
+     3.7309598
+    ]
+   },
+   "properties": {
+    "osm_id": "way/316839982",
+    "osm_type": "way",
+    "name": "rawa/persawahan",
+    "kategori": "natural_water",
+    "lon": 98.6617325,
+    "lat": 3.7309598,
+    "elevasi_mdpl": 2.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6572111,
+     3.7288054
+    ]
+   },
+   "properties": {
+    "osm_id": "way/316839983",
+    "osm_type": "way",
+    "name": "rawa/persawahan",
+    "kategori": "natural_water",
+    "lon": 98.6572111,
+    "lat": 3.7288054,
+    "elevasi_mdpl": 2.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6588642,
+     3.7300022
+    ]
+   },
+   "properties": {
+    "osm_id": "way/316839984",
+    "osm_type": "way",
+    "name": "rawa/persawahan",
+    "kategori": "natural_water",
+    "lon": 98.6588642,
+    "lat": 3.7300022,
+    "elevasi_mdpl": 2.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.65826,
+     3.7288715
+    ]
+   },
+   "properties": {
+    "osm_id": "way/316839985",
+    "osm_type": "way",
+    "name": "rawa/persawahan",
+    "kategori": "natural_water",
+    "lon": 98.65826,
+    "lat": 3.7288715,
+    "elevasi_mdpl": 2.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6611808,
+     3.7307444
+    ]
+   },
+   "properties": {
+    "osm_id": "way/316839987",
+    "osm_type": "way",
+    "name": "rawa/persawahan",
+    "kategori": "natural_water",
+    "lon": 98.6611808,
+    "lat": 3.7307444,
+    "elevasi_mdpl": 2.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6598859,
+     3.7302041
+    ]
+   },
+   "properties": {
+    "osm_id": "way/316839988",
+    "osm_type": "way",
+    "name": "rawa/persawahan",
+    "kategori": "natural_water",
+    "lon": 98.6598859,
+    "lat": 3.7302041,
+    "elevasi_mdpl": 2.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6606053,
+     3.7311565
+    ]
+   },
+   "properties": {
+    "osm_id": "way/316839989",
+    "osm_type": "way",
+    "name": "rawa/persawahan",
+    "kategori": "natural_water",
+    "lon": 98.6606053,
+    "lat": 3.7311565,
+    "elevasi_mdpl": 2.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6599515,
+     3.7305163
+    ]
+   },
+   "properties": {
+    "osm_id": "way/316839990",
+    "osm_type": "way",
+    "name": "rawa/persawahan",
+    "kategori": "natural_water",
+    "lon": 98.6599515,
+    "lat": 3.7305163,
+    "elevasi_mdpl": 2.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6606325,
+     3.7316258
+    ]
+   },
+   "properties": {
+    "osm_id": "way/316839991",
+    "osm_type": "way",
+    "name": "rawa/persawahan",
+    "kategori": "natural_water",
+    "lon": 98.6606325,
+    "lat": 3.7316258,
+    "elevasi_mdpl": 2.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6865999,
+     3.5763021
+    ]
+   },
+   "properties": {
+    "osm_id": "way/427989437",
+    "osm_type": "way",
+    "name": "Sri Deli Pool",
+    "kategori": "natural_water",
+    "lon": 98.6865999,
+    "lat": 3.5763021,
+    "elevasi_mdpl": 31.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.671557,
+     3.7888472
+    ]
+   },
+   "properties": {
+    "osm_id": "way/439901284",
+    "osm_type": "way",
+    "name": "Sungai Sisir Gunung",
+    "kategori": "natural_water",
+    "lon": 98.671557,
+    "lat": 3.7888472,
+    "elevasi_mdpl": 3.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7250127,
+     3.7577508
+    ]
+   },
+   "properties": {
+    "osm_id": "way/518352014",
+    "osm_type": "way",
+    "name": "Sei Dua",
+    "kategori": "natural_water",
+    "lon": 98.7250127,
+    "lat": 3.7577508,
+    "elevasi_mdpl": 4.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.5960789,
+     3.7151465
+    ]
+   },
+   "properties": {
+    "osm_id": "way/518619687",
+    "osm_type": "way",
+    "name": "bekas tambang",
+    "kategori": "natural_water",
+    "lon": 98.5960789,
+    "lat": 3.7151465,
+    "elevasi_mdpl": 6.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.5963238,
+     3.7153459
+    ]
+   },
+   "properties": {
+    "osm_id": "way/518619688",
+    "osm_type": "way",
+    "name": "bekas tambang",
+    "kategori": "natural_water",
+    "lon": 98.5963238,
+    "lat": 3.7153459,
+    "elevasi_mdpl": 6.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6849574,
+     3.5226497
+    ]
+   },
+   "properties": {
+    "osm_id": "way/547967103",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6849574,
+    "lat": 3.5226497,
+    "elevasi_mdpl": 42.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6851917,
+     3.5226285
+    ]
+   },
+   "properties": {
+    "osm_id": "way/547967105",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6851917,
+    "lat": 3.5226285,
+    "elevasi_mdpl": 43.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6848911,
+     3.5224651
+    ]
+   },
+   "properties": {
+    "osm_id": "way/547967107",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6848911,
+    "lat": 3.5224651,
+    "elevasi_mdpl": 41.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6850563,
+     3.5224436
+    ]
+   },
+   "properties": {
+    "osm_id": "way/547967109",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6850563,
+    "lat": 3.5224436,
+    "elevasi_mdpl": 43.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6852406,
+     3.5224345
+    ]
+   },
+   "properties": {
+    "osm_id": "way/547967112",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6852406,
+    "lat": 3.5224345,
+    "elevasi_mdpl": 43.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6850239,
+     3.5222225
+    ]
+   },
+   "properties": {
+    "osm_id": "way/547967114",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6850239,
+    "lat": 3.5222225,
+    "elevasi_mdpl": 43.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6852171,
+     3.5222207
+    ]
+   },
+   "properties": {
+    "osm_id": "way/547967116",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6852171,
+    "lat": 3.5222207,
+    "elevasi_mdpl": 43.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6840205,
+     3.522307
+    ]
+   },
+   "properties": {
+    "osm_id": "way/547967118",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6840205,
+    "lat": 3.522307,
+    "elevasi_mdpl": 40.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6869296,
+     3.5220509
+    ]
+   },
+   "properties": {
+    "osm_id": "way/548465443",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6869296,
+    "lat": 3.5220509,
+    "elevasi_mdpl": 48.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6869279,
+     3.5219839
+    ]
+   },
+   "properties": {
+    "osm_id": "way/548465444",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6869279,
+    "lat": 3.5219839,
+    "elevasi_mdpl": 48.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7172008,
+     3.5110473
+    ]
+   },
+   "properties": {
+    "osm_id": "way/549158730",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.7172008,
+    "lat": 3.5110473,
+    "elevasi_mdpl": 42.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7171875,
+     3.5108714
+    ]
+   },
+   "properties": {
+    "osm_id": "way/549158731",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.7171875,
+    "lat": 3.5108714,
+    "elevasi_mdpl": 42.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7173633,
+     3.5109909
+    ]
+   },
+   "properties": {
+    "osm_id": "way/549158732",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.7173633,
+    "lat": 3.5109909,
+    "elevasi_mdpl": 42.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7173499,
+     3.5108293
+    ]
+   },
+   "properties": {
+    "osm_id": "way/549158733",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.7173499,
+    "lat": 3.5108293,
+    "elevasi_mdpl": 43.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7175201,
+     3.5110707
+    ]
+   },
+   "properties": {
+    "osm_id": "way/549158734",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.7175201,
+    "lat": 3.5110707,
+    "elevasi_mdpl": 41.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7175107,
+     3.5109456
+    ]
+   },
+   "properties": {
+    "osm_id": "way/549158735",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.7175107,
+    "lat": 3.5109456,
+    "elevasi_mdpl": 41.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7175022,
+     3.5108123
+    ]
+   },
+   "properties": {
+    "osm_id": "way/549158736",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.7175022,
+    "lat": 3.5108123,
+    "elevasi_mdpl": 46.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7176477,
+     3.5110664
+    ]
+   },
+   "properties": {
+    "osm_id": "way/549158737",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.7176477,
+    "lat": 3.5110664,
+    "elevasi_mdpl": 41.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7176361,
+     3.5109397
+    ]
+   },
+   "properties": {
+    "osm_id": "way/549158738",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.7176361,
+    "lat": 3.5109397,
+    "elevasi_mdpl": 41.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7176384,
+     3.5108088
+    ]
+   },
+   "properties": {
+    "osm_id": "way/549158739",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.7176384,
+    "lat": 3.5108088,
+    "elevasi_mdpl": 46.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7177665,
+     3.5110731
+    ]
+   },
+   "properties": {
+    "osm_id": "way/549158740",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.7177665,
+    "lat": 3.5110731,
+    "elevasi_mdpl": 41.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7177641,
+     3.5109746
+    ]
+   },
+   "properties": {
+    "osm_id": "way/549158741",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.7177641,
+    "lat": 3.5109746,
+    "elevasi_mdpl": 41.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7177571,
+     3.5108764
+    ]
+   },
+   "properties": {
+    "osm_id": "way/549158742",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.7177571,
+    "lat": 3.5108764,
+    "elevasi_mdpl": 41.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7177567,
+     3.5107856
+    ]
+   },
+   "properties": {
+    "osm_id": "way/549158743",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.7177567,
+    "lat": 3.5107856,
+    "elevasi_mdpl": 46.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6948917,
+     3.5353321
+    ]
+   },
+   "properties": {
+    "osm_id": "way/549161420",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6948917,
+    "lat": 3.5353321,
+    "elevasi_mdpl": 36.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6879165,
+     3.5390618
+    ]
+   },
+   "properties": {
+    "osm_id": "way/549161423",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6879165,
+    "lat": 3.5390618,
+    "elevasi_mdpl": 39.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6878754,
+     3.5388332
+    ]
+   },
+   "properties": {
+    "osm_id": "way/549161425",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6878754,
+    "lat": 3.5388332,
+    "elevasi_mdpl": 39.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6877559,
+     3.5386874
+    ]
+   },
+   "properties": {
+    "osm_id": "way/549161427",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6877559,
+    "lat": 3.5386874,
+    "elevasi_mdpl": 39.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6879033,
+     3.5386542
+    ]
+   },
+   "properties": {
+    "osm_id": "way/549161429",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6879033,
+    "lat": 3.5386542,
+    "elevasi_mdpl": 39.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6923911,
+     3.7825237
+    ]
+   },
+   "properties": {
+    "osm_id": "way/549595109",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6923911,
+    "lat": 3.7825237,
+    "elevasi_mdpl": 3.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6927289,
+     3.782173
+    ]
+   },
+   "properties": {
+    "osm_id": "way/549595110",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6927289,
+    "lat": 3.782173,
+    "elevasi_mdpl": 4.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6925705,
+     3.782157
+    ]
+   },
+   "properties": {
+    "osm_id": "way/549595111",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6925705,
+    "lat": 3.782157,
+    "elevasi_mdpl": 4.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6965303,
+     3.7829111
+    ]
+   },
+   "properties": {
+    "osm_id": "way/549597154",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6965303,
+    "lat": 3.7829111,
+    "elevasi_mdpl": 3.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7029701,
+     3.7797189
+    ]
+   },
+   "properties": {
+    "osm_id": "way/549597155",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.7029701,
+    "lat": 3.7797189,
+    "elevasi_mdpl": 3.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7031169,
+     3.779561
+    ]
+   },
+   "properties": {
+    "osm_id": "way/549597156",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.7031169,
+    "lat": 3.779561,
+    "elevasi_mdpl": 3.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7033189,
+     3.7794446
+    ]
+   },
+   "properties": {
+    "osm_id": "way/549597157",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.7033189,
+    "lat": 3.7794446,
+    "elevasi_mdpl": 3.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7051295,
+     3.7809365
+    ]
+   },
+   "properties": {
+    "osm_id": "way/549597160",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.7051295,
+    "lat": 3.7809365,
+    "elevasi_mdpl": 4.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7048487,
+     3.7808418
+    ]
+   },
+   "properties": {
+    "osm_id": "way/549597161",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.7048487,
+    "lat": 3.7808418,
+    "elevasi_mdpl": 3.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7049665,
+     3.7807127
+    ]
+   },
+   "properties": {
+    "osm_id": "way/549597162",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.7049665,
+    "lat": 3.7807127,
+    "elevasi_mdpl": 3.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7069483,
+     3.7809285
+    ]
+   },
+   "properties": {
+    "osm_id": "way/549597163",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.7069483,
+    "lat": 3.7809285,
+    "elevasi_mdpl": 4.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.708094,
+     3.7815424
+    ]
+   },
+   "properties": {
+    "osm_id": "way/549597164",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.708094,
+    "lat": 3.7815424,
+    "elevasi_mdpl": 3.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7079574,
+     3.7816494
+    ]
+   },
+   "properties": {
+    "osm_id": "way/549597165",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.7079574,
+    "lat": 3.7816494,
+    "elevasi_mdpl": 3.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7075299,
+     3.7816846
+    ]
+   },
+   "properties": {
+    "osm_id": "way/549597166",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.7075299,
+    "lat": 3.7816846,
+    "elevasi_mdpl": 3.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7074348,
+     3.7816047
+    ]
+   },
+   "properties": {
+    "osm_id": "way/549597167",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.7074348,
+    "lat": 3.7816047,
+    "elevasi_mdpl": 4.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7075076,
+     3.7815096
+    ]
+   },
+   "properties": {
+    "osm_id": "way/549597168",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.7075076,
+    "lat": 3.7815096,
+    "elevasi_mdpl": 3.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7075712,
+     3.781565
+    ]
+   },
+   "properties": {
+    "osm_id": "way/549597169",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.7075712,
+    "lat": 3.781565,
+    "elevasi_mdpl": 3.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7069097,
+     3.7807323
+    ]
+   },
+   "properties": {
+    "osm_id": "way/549597170",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.7069097,
+    "lat": 3.7807323,
+    "elevasi_mdpl": 3.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7045947,
+     3.781394
+    ]
+   },
+   "properties": {
+    "osm_id": "way/549597171",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.7045947,
+    "lat": 3.781394,
+    "elevasi_mdpl": 3.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7047013,
+     3.7814917
+    ]
+   },
+   "properties": {
+    "osm_id": "way/549597172",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.7047013,
+    "lat": 3.7814917,
+    "elevasi_mdpl": 3.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7048045,
+     3.7815912
+    ]
+   },
+   "properties": {
+    "osm_id": "way/549597173",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.7048045,
+    "lat": 3.7815912,
+    "elevasi_mdpl": 3.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.704994,
+     3.7816307
+    ]
+   },
+   "properties": {
+    "osm_id": "way/549597174",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.704994,
+    "lat": 3.7816307,
+    "elevasi_mdpl": 3.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7050814,
+     3.7817067
+    ]
+   },
+   "properties": {
+    "osm_id": "way/549597175",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.7050814,
+    "lat": 3.7817067,
+    "elevasi_mdpl": 3.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7050698,
+     3.7815442
+    ]
+   },
+   "properties": {
+    "osm_id": "way/549597176",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.7050698,
+    "lat": 3.7815442,
+    "elevasi_mdpl": 4.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7051565,
+     3.7816259
+    ]
+   },
+   "properties": {
+    "osm_id": "way/549597177",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.7051565,
+    "lat": 3.7816259,
+    "elevasi_mdpl": 4.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7049988,
+     3.7817991
+    ]
+   },
+   "properties": {
+    "osm_id": "way/549597178",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.7049988,
+    "lat": 3.7817991,
+    "elevasi_mdpl": 3.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7049097,
+     3.7817079
+    ]
+   },
+   "properties": {
+    "osm_id": "way/549597179",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.7049097,
+    "lat": 3.7817079,
+    "elevasi_mdpl": 3.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7052317,
+     3.7815446
+    ]
+   },
+   "properties": {
+    "osm_id": "way/549597180",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.7052317,
+    "lat": 3.7815446,
+    "elevasi_mdpl": 4.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7051434,
+     3.7814635
+    ]
+   },
+   "properties": {
+    "osm_id": "way/549599432",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.7051434,
+    "lat": 3.7814635,
+    "elevasi_mdpl": 4.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7041402,
+     3.7809733
+    ]
+   },
+   "properties": {
+    "osm_id": "way/549599433",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.7041402,
+    "lat": 3.7809733,
+    "elevasi_mdpl": 3.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7042086,
+     3.7809039
+    ]
+   },
+   "properties": {
+    "osm_id": "way/549599434",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.7042086,
+    "lat": 3.7809039,
+    "elevasi_mdpl": 3.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7042849,
+     3.7808258
+    ]
+   },
+   "properties": {
+    "osm_id": "way/549599435",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.7042849,
+    "lat": 3.7808258,
+    "elevasi_mdpl": 3.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7043542,
+     3.7807532
+    ]
+   },
+   "properties": {
+    "osm_id": "way/549599436",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.7043542,
+    "lat": 3.7807532,
+    "elevasi_mdpl": 3.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7044232,
+     3.7806782
+    ]
+   },
+   "properties": {
+    "osm_id": "way/549599437",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.7044232,
+    "lat": 3.7806782,
+    "elevasi_mdpl": 3.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7059352,
+     3.7824636
+    ]
+   },
+   "properties": {
+    "osm_id": "way/549599442",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.7059352,
+    "lat": 3.7824636,
+    "elevasi_mdpl": 4.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7063979,
+     3.7829475
+    ]
+   },
+   "properties": {
+    "osm_id": "way/549599443",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.7063979,
+    "lat": 3.7829475,
+    "elevasi_mdpl": 3.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7065092,
+     3.7828305
+    ]
+   },
+   "properties": {
+    "osm_id": "way/549599444",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.7065092,
+    "lat": 3.7828305,
+    "elevasi_mdpl": 3.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.698477,
+     3.7838102
+    ]
+   },
+   "properties": {
+    "osm_id": "way/549599445",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.698477,
+    "lat": 3.7838102,
+    "elevasi_mdpl": 3.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6986007,
+     3.7837797
+    ]
+   },
+   "properties": {
+    "osm_id": "way/549599446",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6986007,
+    "lat": 3.7837797,
+    "elevasi_mdpl": 3.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6978919,
+     3.7835197
+    ]
+   },
+   "properties": {
+    "osm_id": "way/549599447",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6978919,
+    "lat": 3.7835197,
+    "elevasi_mdpl": 3.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6978773,
+     3.783606
+    ]
+   },
+   "properties": {
+    "osm_id": "way/549599448",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6978773,
+    "lat": 3.783606,
+    "elevasi_mdpl": 3.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6981152,
+     3.782557
+    ]
+   },
+   "properties": {
+    "osm_id": "way/549599449",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6981152,
+    "lat": 3.782557,
+    "elevasi_mdpl": 3.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6992216,
+     3.7819257
+    ]
+   },
+   "properties": {
+    "osm_id": "way/549599450",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6992216,
+    "lat": 3.7819257,
+    "elevasi_mdpl": 4.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6992315,
+     3.7817843
+    ]
+   },
+   "properties": {
+    "osm_id": "way/549599451",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6992315,
+    "lat": 3.7817843,
+    "elevasi_mdpl": 4.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6992417,
+     3.781641
+    ]
+   },
+   "properties": {
+    "osm_id": "way/549599452",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6992417,
+    "lat": 3.781641,
+    "elevasi_mdpl": 3.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6990793,
+     3.7819147
+    ]
+   },
+   "properties": {
+    "osm_id": "way/549599454",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6990793,
+    "lat": 3.7819147,
+    "elevasi_mdpl": 5.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6990917,
+     3.7817704
+    ]
+   },
+   "properties": {
+    "osm_id": "way/549599457",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6990917,
+    "lat": 3.7817704,
+    "elevasi_mdpl": 5.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6990975,
+     3.7816329
+    ]
+   },
+   "properties": {
+    "osm_id": "way/549599460",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6990975,
+    "lat": 3.7816329,
+    "elevasi_mdpl": 5.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6989287,
+     3.7818823
+    ]
+   },
+   "properties": {
+    "osm_id": "way/549599462",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6989287,
+    "lat": 3.7818823,
+    "elevasi_mdpl": 5.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6989341,
+     3.781778
+    ]
+   },
+   "properties": {
+    "osm_id": "way/549599465",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6989341,
+    "lat": 3.781778,
+    "elevasi_mdpl": 5.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6989431,
+     3.7816664
+    ]
+   },
+   "properties": {
+    "osm_id": "way/549599467",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6989431,
+    "lat": 3.7816664,
+    "elevasi_mdpl": 5.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6984858,
+     3.781851
+    ]
+   },
+   "properties": {
+    "osm_id": "way/549599472",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6984858,
+    "lat": 3.781851,
+    "elevasi_mdpl": 5.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6982606,
+     3.7822281
+    ]
+   },
+   "properties": {
+    "osm_id": "way/549599475",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6982606,
+    "lat": 3.7822281,
+    "elevasi_mdpl": 7.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6984019,
+     3.7822356
+    ]
+   },
+   "properties": {
+    "osm_id": "way/549599478",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6984019,
+    "lat": 3.7822356,
+    "elevasi_mdpl": 5.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6985406,
+     3.7822395
+    ]
+   },
+   "properties": {
+    "osm_id": "way/549599481",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6985406,
+    "lat": 3.7822395,
+    "elevasi_mdpl": 5.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6986433,
+     3.7822135
+    ]
+   },
+   "properties": {
+    "osm_id": "way/549599484",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6986433,
+    "lat": 3.7822135,
+    "elevasi_mdpl": 5.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6986748,
+     3.7822865
+    ]
+   },
+   "properties": {
+    "osm_id": "way/549599488",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6986748,
+    "lat": 3.7822865,
+    "elevasi_mdpl": 5.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6978444,
+     3.7820875
+    ]
+   },
+   "properties": {
+    "osm_id": "way/549599496",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6978444,
+    "lat": 3.7820875,
+    "elevasi_mdpl": 7.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6978353,
+     3.7821737
+    ]
+   },
+   "properties": {
+    "osm_id": "way/549599497",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6978353,
+    "lat": 3.7821737,
+    "elevasi_mdpl": 7.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6977567,
+     3.7821659
+    ]
+   },
+   "properties": {
+    "osm_id": "way/549599499",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6977567,
+    "lat": 3.7821659,
+    "elevasi_mdpl": 7.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6976773,
+     3.7821571
+    ]
+   },
+   "properties": {
+    "osm_id": "way/549599502",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6976773,
+    "lat": 3.7821571,
+    "elevasi_mdpl": 7.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6975958,
+     3.7821587
+    ]
+   },
+   "properties": {
+    "osm_id": "way/549599504",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6975958,
+    "lat": 3.7821587,
+    "elevasi_mdpl": 7.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6974989,
+     3.7821351
+    ]
+   },
+   "properties": {
+    "osm_id": "way/549599507",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6974989,
+    "lat": 3.7821351,
+    "elevasi_mdpl": 7.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6975804,
+     3.7820529
+    ]
+   },
+   "properties": {
+    "osm_id": "way/549599509",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6975804,
+    "lat": 3.7820529,
+    "elevasi_mdpl": 7.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6977098,
+     3.7820774
+    ]
+   },
+   "properties": {
+    "osm_id": "way/549599511",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6977098,
+    "lat": 3.7820774,
+    "elevasi_mdpl": 7.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6958746,
+     3.7835668
+    ]
+   },
+   "properties": {
+    "osm_id": "way/549599514",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6958746,
+    "lat": 3.7835668,
+    "elevasi_mdpl": 3.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6959674,
+     3.7835698
+    ]
+   },
+   "properties": {
+    "osm_id": "way/549599518",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6959674,
+    "lat": 3.7835698,
+    "elevasi_mdpl": 3.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6960409,
+     3.7835556
+    ]
+   },
+   "properties": {
+    "osm_id": "way/549599522",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6960409,
+    "lat": 3.7835556,
+    "elevasi_mdpl": 3.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6960442,
+     3.7836634
+    ]
+   },
+   "properties": {
+    "osm_id": "way/549599527",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6960442,
+    "lat": 3.7836634,
+    "elevasi_mdpl": 3.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.695959,
+     3.7836564
+    ]
+   },
+   "properties": {
+    "osm_id": "way/549599531",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.695959,
+    "lat": 3.7836564,
+    "elevasi_mdpl": 3.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6958712,
+     3.7836517
+    ]
+   },
+   "properties": {
+    "osm_id": "way/549599535",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6958712,
+    "lat": 3.7836517,
+    "elevasi_mdpl": 3.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6959399,
+     3.7837476
+    ]
+   },
+   "properties": {
+    "osm_id": "way/549599539",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6959399,
+    "lat": 3.7837476,
+    "elevasi_mdpl": 3.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.696034,
+     3.783751
+    ]
+   },
+   "properties": {
+    "osm_id": "way/549599543",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.696034,
+    "lat": 3.783751,
+    "elevasi_mdpl": 3.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.696121,
+     3.7837628
+    ]
+   },
+   "properties": {
+    "osm_id": "way/549599546",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.696121,
+    "lat": 3.7837628,
+    "elevasi_mdpl": 3.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6961998,
+     3.7837729
+    ]
+   },
+   "properties": {
+    "osm_id": "way/549599549",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6961998,
+    "lat": 3.7837729,
+    "elevasi_mdpl": 3.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6962788,
+     3.7837708
+    ]
+   },
+   "properties": {
+    "osm_id": "way/549599552",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6962788,
+    "lat": 3.7837708,
+    "elevasi_mdpl": 3.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.677402,
+     3.7561301
+    ]
+   },
+   "properties": {
+    "osm_id": "way/549604812",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.677402,
+    "lat": 3.7561301,
+    "elevasi_mdpl": 4.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6774714,
+     3.7562949
+    ]
+   },
+   "properties": {
+    "osm_id": "way/549604814",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6774714,
+    "lat": 3.7562949,
+    "elevasi_mdpl": 4.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6775908,
+     3.7563386
+    ]
+   },
+   "properties": {
+    "osm_id": "way/549604816",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6775908,
+    "lat": 3.7563386,
+    "elevasi_mdpl": 4.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.67763,
+     3.7562203
+    ]
+   },
+   "properties": {
+    "osm_id": "way/549604818",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.67763,
+    "lat": 3.7562203,
+    "elevasi_mdpl": 4.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6770305,
+     3.48063
+    ]
+   },
+   "properties": {
+    "osm_id": "way/549629992",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6770305,
+    "lat": 3.48063,
+    "elevasi_mdpl": 48.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6770724,
+     3.480625
+    ]
+   },
+   "properties": {
+    "osm_id": "way/549629993",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6770724,
+    "lat": 3.480625,
+    "elevasi_mdpl": 48.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6771176,
+     3.480619
+    ]
+   },
+   "properties": {
+    "osm_id": "way/549629994",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6771176,
+    "lat": 3.480619,
+    "elevasi_mdpl": 48.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6771626,
+     3.4806161
+    ]
+   },
+   "properties": {
+    "osm_id": "way/549629995",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6771626,
+    "lat": 3.4806161,
+    "elevasi_mdpl": 48.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.673119,
+     3.5657591
+    ]
+   },
+   "properties": {
+    "osm_id": "way/549716923",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.673119,
+    "lat": 3.5657591,
+    "elevasi_mdpl": 30.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6729969,
+     3.5658996
+    ]
+   },
+   "properties": {
+    "osm_id": "way/549716925",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6729969,
+    "lat": 3.5658996,
+    "elevasi_mdpl": 30.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6728905,
+     3.5660188
+    ]
+   },
+   "properties": {
+    "osm_id": "way/549716927",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6728905,
+    "lat": 3.5660188,
+    "elevasi_mdpl": 30.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7208174,
+     3.663697
+    ]
+   },
+   "properties": {
+    "osm_id": "way/635724341",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.7208174,
+    "lat": 3.663697,
+    "elevasi_mdpl": 8.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.736295,
+     3.6010329
+    ]
+   },
+   "properties": {
+    "osm_id": "way/687902549",
+    "osm_type": "way",
+    "name": "Sei Percut",
+    "kategori": "natural_water",
+    "lon": 98.736295,
+    "lat": 3.6010329,
+    "elevasi_mdpl": 20.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.5210066,
+     3.4770885
+    ]
+   },
+   "properties": {
+    "osm_id": "way/868981612",
+    "osm_type": "way",
+    "name": "embung",
+    "kategori": "natural_water",
+    "lon": 98.5210066,
+    "lat": 3.4770885,
+    "elevasi_mdpl": 110.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6949706,
+     3.7413963
+    ]
+   },
+   "properties": {
+    "osm_id": "way/945471121",
+    "osm_type": "way",
+    "name": "Sei Medangkita",
+    "kategori": "natural_water",
+    "lon": 98.6949706,
+    "lat": 3.7413963,
+    "elevasi_mdpl": 3.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.691929,
+     3.7433865
+    ]
+   },
+   "properties": {
+    "osm_id": "way/945471122",
+    "osm_type": "way",
+    "name": "Sei Cedong",
+    "kategori": "natural_water",
+    "lon": 98.691929,
+    "lat": 3.7433865,
+    "elevasi_mdpl": 3.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7076641,
+     3.7848426
+    ]
+   },
+   "properties": {
+    "osm_id": "way/970770403",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.7076641,
+    "lat": 3.7848426,
+    "elevasi_mdpl": 4.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7078573,
+     3.7846432
+    ]
+   },
+   "properties": {
+    "osm_id": "way/970770412",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.7078573,
+    "lat": 3.7846432,
+    "elevasi_mdpl": 4.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7080512,
+     3.7844323
+    ]
+   },
+   "properties": {
+    "osm_id": "way/970770413",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.7080512,
+    "lat": 3.7844323,
+    "elevasi_mdpl": 4.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7108167,
+     3.7834272
+    ]
+   },
+   "properties": {
+    "osm_id": "way/970770425",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.7108167,
+    "lat": 3.7834272,
+    "elevasi_mdpl": 3.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6714818,
+     3.7632281
+    ]
+   },
+   "properties": {
+    "osm_id": "way/971484416",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6714818,
+    "lat": 3.7632281,
+    "elevasi_mdpl": 3.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.67148,
+     3.7633045
+    ]
+   },
+   "properties": {
+    "osm_id": "way/971484417",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.67148,
+    "lat": 3.7633045,
+    "elevasi_mdpl": 3.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.671458,
+     3.7634287
+    ]
+   },
+   "properties": {
+    "osm_id": "way/971484418",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.671458,
+    "lat": 3.7634287,
+    "elevasi_mdpl": 3.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6714468,
+     3.7635103
+    ]
+   },
+   "properties": {
+    "osm_id": "way/971484419",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6714468,
+    "lat": 3.7635103,
+    "elevasi_mdpl": 3.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6714893,
+     3.7630261
+    ]
+   },
+   "properties": {
+    "osm_id": "way/971488586",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6714893,
+    "lat": 3.7630261,
+    "elevasi_mdpl": 3.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6704778,
+     3.7640702
+    ]
+   },
+   "properties": {
+    "osm_id": "way/971489264",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6704778,
+    "lat": 3.7640702,
+    "elevasi_mdpl": 4.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6984312,
+     3.7850572
+    ]
+   },
+   "properties": {
+    "osm_id": "way/971499779",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6984312,
+    "lat": 3.7850572,
+    "elevasi_mdpl": 4.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6954159,
+     3.7869911
+    ]
+   },
+   "properties": {
+    "osm_id": "way/971499785",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6954159,
+    "lat": 3.7869911,
+    "elevasi_mdpl": 4.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6953166,
+     3.7869811
+    ]
+   },
+   "properties": {
+    "osm_id": "way/971499786",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6953166,
+    "lat": 3.7869811,
+    "elevasi_mdpl": 4.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6952153,
+     3.7869771
+    ]
+   },
+   "properties": {
+    "osm_id": "way/971499787",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6952153,
+    "lat": 3.7869771,
+    "elevasi_mdpl": 4.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6951148,
+     3.786969
+    ]
+   },
+   "properties": {
+    "osm_id": "way/971499788",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6951148,
+    "lat": 3.786969,
+    "elevasi_mdpl": 4.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.694984,
+     3.7868078
+    ]
+   },
+   "properties": {
+    "osm_id": "way/971499789",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.694984,
+    "lat": 3.7868078,
+    "elevasi_mdpl": 3.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.694874,
+     3.7868057
+    ]
+   },
+   "properties": {
+    "osm_id": "way/971499790",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.694874,
+    "lat": 3.7868057,
+    "elevasi_mdpl": 3.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6947165,
+     3.7867843
+    ]
+   },
+   "properties": {
+    "osm_id": "way/971499791",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6947165,
+    "lat": 3.7867843,
+    "elevasi_mdpl": 3.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6946216,
+     3.7867835
+    ]
+   },
+   "properties": {
+    "osm_id": "way/971499792",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6946216,
+    "lat": 3.7867835,
+    "elevasi_mdpl": 3.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6943872,
+     3.7869121
+    ]
+   },
+   "properties": {
+    "osm_id": "way/971499793",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6943872,
+    "lat": 3.7869121,
+    "elevasi_mdpl": 3.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6928949,
+     3.7866564
+    ]
+   },
+   "properties": {
+    "osm_id": "way/971499794",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6928949,
+    "lat": 3.7866564,
+    "elevasi_mdpl": 5.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6927352,
+     3.7866541
+    ]
+   },
+   "properties": {
+    "osm_id": "way/971499795",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6927352,
+    "lat": 3.7866541,
+    "elevasi_mdpl": 5.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6926831,
+     3.7868008
+    ]
+   },
+   "properties": {
+    "osm_id": "way/971499796",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6926831,
+    "lat": 3.7868008,
+    "elevasi_mdpl": 4.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6937095,
+     3.7866966
+    ]
+   },
+   "properties": {
+    "osm_id": "way/971499797",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6937095,
+    "lat": 3.7866966,
+    "elevasi_mdpl": 3.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6935773,
+     3.7866895
+    ]
+   },
+   "properties": {
+    "osm_id": "way/971499798",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6935773,
+    "lat": 3.7866895,
+    "elevasi_mdpl": 3.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6937032,
+     3.7868634
+    ]
+   },
+   "properties": {
+    "osm_id": "way/971499799",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6937032,
+    "lat": 3.7868634,
+    "elevasi_mdpl": 3.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6935663,
+     3.7868555
+    ]
+   },
+   "properties": {
+    "osm_id": "way/971499800",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6935663,
+    "lat": 3.7868555,
+    "elevasi_mdpl": 3.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6937815,
+     3.7861355
+    ]
+   },
+   "properties": {
+    "osm_id": "way/971499801",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6937815,
+    "lat": 3.7861355,
+    "elevasi_mdpl": 4.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6941932,
+     3.7860126
+    ]
+   },
+   "properties": {
+    "osm_id": "way/971499802",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6941932,
+    "lat": 3.7860126,
+    "elevasi_mdpl": 5.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6939771,
+     3.786092
+    ]
+   },
+   "properties": {
+    "osm_id": "way/971499803",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6939771,
+    "lat": 3.786092,
+    "elevasi_mdpl": 4.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6941364,
+     3.7862088
+    ]
+   },
+   "properties": {
+    "osm_id": "way/971499804",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6941364,
+    "lat": 3.7862088,
+    "elevasi_mdpl": 4.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6941383,
+     3.7864112
+    ]
+   },
+   "properties": {
+    "osm_id": "way/971499805",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6941383,
+    "lat": 3.7864112,
+    "elevasi_mdpl": 4.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6660584,
+     3.7697766
+    ]
+   },
+   "properties": {
+    "osm_id": "way/971533957",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6660584,
+    "lat": 3.7697766,
+    "elevasi_mdpl": 4.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.666036,
+     3.7699156
+    ]
+   },
+   "properties": {
+    "osm_id": "way/971533958",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.666036,
+    "lat": 3.7699156,
+    "elevasi_mdpl": 4.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6661664,
+     3.7704029
+    ]
+   },
+   "properties": {
+    "osm_id": "way/971533959",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6661664,
+    "lat": 3.7704029,
+    "elevasi_mdpl": 2.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6662301,
+     3.7705394
+    ]
+   },
+   "properties": {
+    "osm_id": "way/971533960",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6662301,
+    "lat": 3.7705394,
+    "elevasi_mdpl": 2.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6659867,
+     3.7703608
+    ]
+   },
+   "properties": {
+    "osm_id": "way/971533961",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6659867,
+    "lat": 3.7703608,
+    "elevasi_mdpl": 2.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6660517,
+     3.7705053
+    ]
+   },
+   "properties": {
+    "osm_id": "way/971533962",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6660517,
+    "lat": 3.7705053,
+    "elevasi_mdpl": 2.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6661119,
+     3.7706432
+    ]
+   },
+   "properties": {
+    "osm_id": "way/971533963",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6661119,
+    "lat": 3.7706432,
+    "elevasi_mdpl": 2.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6774348,
+     3.7290014
+    ]
+   },
+   "properties": {
+    "osm_id": "way/971546459",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6774348,
+    "lat": 3.7290014,
+    "elevasi_mdpl": 5.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6712743,
+     3.7738729
+    ]
+   },
+   "properties": {
+    "osm_id": "way/971569975",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6712743,
+    "lat": 3.7738729,
+    "elevasi_mdpl": 7.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6713759,
+     3.7738906
+    ]
+   },
+   "properties": {
+    "osm_id": "way/971569976",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6713759,
+    "lat": 3.7738906,
+    "elevasi_mdpl": 7.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6713829,
+     3.7739923
+    ]
+   },
+   "properties": {
+    "osm_id": "way/971569977",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6713829,
+    "lat": 3.7739923,
+    "elevasi_mdpl": 7.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6714,
+     3.7740854
+    ]
+   },
+   "properties": {
+    "osm_id": "way/971569978",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6714,
+    "lat": 3.7740854,
+    "elevasi_mdpl": 7.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6712767,
+     3.7739863
+    ]
+   },
+   "properties": {
+    "osm_id": "way/971569979",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6712767,
+    "lat": 3.7739863,
+    "elevasi_mdpl": 7.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6711667,
+     3.7739512
+    ]
+   },
+   "properties": {
+    "osm_id": "way/971569980",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6711667,
+    "lat": 3.7739512,
+    "elevasi_mdpl": 7.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.671172,
+     3.7740549
+    ]
+   },
+   "properties": {
+    "osm_id": "way/971569981",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.671172,
+    "lat": 3.7740549,
+    "elevasi_mdpl": 7.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6712826,
+     3.774089
+    ]
+   },
+   "properties": {
+    "osm_id": "way/971569982",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6712826,
+    "lat": 3.774089,
+    "elevasi_mdpl": 7.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6685249,
+     3.7744569
+    ]
+   },
+   "properties": {
+    "osm_id": "way/971570036",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6685249,
+    "lat": 3.7744569,
+    "elevasi_mdpl": 6.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6682846,
+     3.7742038
+    ]
+   },
+   "properties": {
+    "osm_id": "way/971570037",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6682846,
+    "lat": 3.7742038,
+    "elevasi_mdpl": 4.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6682999,
+     3.7747472
+    ]
+   },
+   "properties": {
+    "osm_id": "way/971570038",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6682999,
+    "lat": 3.7747472,
+    "elevasi_mdpl": 4.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6703201,
+     3.7735216
+    ]
+   },
+   "properties": {
+    "osm_id": "way/971570039",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6703201,
+    "lat": 3.7735216,
+    "elevasi_mdpl": 7.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6703278,
+     3.7736157
+    ]
+   },
+   "properties": {
+    "osm_id": "way/971570040",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6703278,
+    "lat": 3.7736157,
+    "elevasi_mdpl": 7.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6697107,
+     3.7735459
+    ]
+   },
+   "properties": {
+    "osm_id": "way/971570041",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6697107,
+    "lat": 3.7735459,
+    "elevasi_mdpl": 6.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6697156,
+     3.7736424
+    ]
+   },
+   "properties": {
+    "osm_id": "way/971570042",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6697156,
+    "lat": 3.7736424,
+    "elevasi_mdpl": 6.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6694309,
+     3.7742898
+    ]
+   },
+   "properties": {
+    "osm_id": "way/971570043",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6694309,
+    "lat": 3.7742898,
+    "elevasi_mdpl": 5.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6694296,
+     3.774172
+    ]
+   },
+   "properties": {
+    "osm_id": "way/971570044",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6694296,
+    "lat": 3.774172,
+    "elevasi_mdpl": 5.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6694149,
+     3.7740552
+    ]
+   },
+   "properties": {
+    "osm_id": "way/971570045",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6694149,
+    "lat": 3.7740552,
+    "elevasi_mdpl": 6.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6693133,
+     3.7740579
+    ]
+   },
+   "properties": {
+    "osm_id": "way/971570046",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6693133,
+    "lat": 3.7740579,
+    "elevasi_mdpl": 6.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6693049,
+     3.7739679
+    ]
+   },
+   "properties": {
+    "osm_id": "way/971570047",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6693049,
+    "lat": 3.7739679,
+    "elevasi_mdpl": 6.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6782427,
+     3.7106952
+    ]
+   },
+   "properties": {
+    "osm_id": "way/971581307",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6782427,
+    "lat": 3.7106952,
+    "elevasi_mdpl": 5.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.678153,
+     3.7103683
+    ]
+   },
+   "properties": {
+    "osm_id": "way/971581308",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.678153,
+    "lat": 3.7103683,
+    "elevasi_mdpl": 5.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6780373,
+     3.7105952
+    ]
+   },
+   "properties": {
+    "osm_id": "way/971581309",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6780373,
+    "lat": 3.7105952,
+    "elevasi_mdpl": 5.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7042939,
+     3.7805063
+    ]
+   },
+   "properties": {
+    "osm_id": "way/971826129",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.7042939,
+    "lat": 3.7805063,
+    "elevasi_mdpl": 3.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7041556,
+     3.7806539
+    ]
+   },
+   "properties": {
+    "osm_id": "way/971826130",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.7041556,
+    "lat": 3.7806539,
+    "elevasi_mdpl": 3.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7042249,
+     3.7805813
+    ]
+   },
+   "properties": {
+    "osm_id": "way/971826131",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.7042249,
+    "lat": 3.7805813,
+    "elevasi_mdpl": 3.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7040109,
+     3.7808014
+    ]
+   },
+   "properties": {
+    "osm_id": "way/971826132",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.7040109,
+    "lat": 3.7808014,
+    "elevasi_mdpl": 2.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7040794,
+     3.780732
+    ]
+   },
+   "properties": {
+    "osm_id": "way/971826133",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.7040794,
+    "lat": 3.780732,
+    "elevasi_mdpl": 2.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.703906,
+     3.7804357
+    ]
+   },
+   "properties": {
+    "osm_id": "way/971826134",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.703906,
+    "lat": 3.7804357,
+    "elevasi_mdpl": 2.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6674705,
+     3.7736143
+    ]
+   },
+   "properties": {
+    "osm_id": "way/971840117",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6674705,
+    "lat": 3.7736143,
+    "elevasi_mdpl": 0.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6666305,
+     3.7753776
+    ]
+   },
+   "properties": {
+    "osm_id": "way/971840118",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6666305,
+    "lat": 3.7753776,
+    "elevasi_mdpl": 4.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6666091,
+     3.774841
+    ]
+   },
+   "properties": {
+    "osm_id": "way/971840119",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6666091,
+    "lat": 3.774841,
+    "elevasi_mdpl": 3.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6672512,
+     3.774267
+    ]
+   },
+   "properties": {
+    "osm_id": "way/971840127",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6672512,
+    "lat": 3.774267,
+    "elevasi_mdpl": 4.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6672699,
+     3.774809
+    ]
+   },
+   "properties": {
+    "osm_id": "way/971840128",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6672699,
+    "lat": 3.774809,
+    "elevasi_mdpl": 4.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6677756,
+     3.7742377
+    ]
+   },
+   "properties": {
+    "osm_id": "way/971840129",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6677756,
+    "lat": 3.7742377,
+    "elevasi_mdpl": 4.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6678064,
+     3.774789
+    ]
+   },
+   "properties": {
+    "osm_id": "way/971840130",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6678064,
+    "lat": 3.774789,
+    "elevasi_mdpl": 4.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6640223,
+     3.6768545
+    ]
+   },
+   "properties": {
+    "osm_id": "way/971860730",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6640223,
+    "lat": 3.6768545,
+    "elevasi_mdpl": 9.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6639916,
+     3.6769562
+    ]
+   },
+   "properties": {
+    "osm_id": "way/971860731",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6639916,
+    "lat": 3.6769562,
+    "elevasi_mdpl": 9.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6638088,
+     3.6768141
+    ]
+   },
+   "properties": {
+    "osm_id": "way/971860732",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6638088,
+    "lat": 3.6768141,
+    "elevasi_mdpl": 9.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6637047,
+     3.6767933
+    ]
+   },
+   "properties": {
+    "osm_id": "way/971860733",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6637047,
+    "lat": 3.6767933,
+    "elevasi_mdpl": 9.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6637905,
+     3.6766654
+    ]
+   },
+   "properties": {
+    "osm_id": "way/971860734",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6637905,
+    "lat": 3.6766654,
+    "elevasi_mdpl": 9.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6667686,
+     3.6681928
+    ]
+   },
+   "properties": {
+    "osm_id": "way/972157458",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6667686,
+    "lat": 3.6681928,
+    "elevasi_mdpl": 14.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6668396,
+     3.6681934
+    ]
+   },
+   "properties": {
+    "osm_id": "way/972157459",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6668396,
+    "lat": 3.6681934,
+    "elevasi_mdpl": 14.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6668461,
+     3.6682663
+    ]
+   },
+   "properties": {
+    "osm_id": "way/972157460",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6668461,
+    "lat": 3.6682663,
+    "elevasi_mdpl": 14.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6667797,
+     3.6682651
+    ]
+   },
+   "properties": {
+    "osm_id": "way/972157461",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6667797,
+    "lat": 3.6682651,
+    "elevasi_mdpl": 14.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6914093,
+     3.6596444
+    ]
+   },
+   "properties": {
+    "osm_id": "way/972175869",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6914093,
+    "lat": 3.6596444,
+    "elevasi_mdpl": 9.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6914569,
+     3.6594189
+    ]
+   },
+   "properties": {
+    "osm_id": "way/972175870",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6914569,
+    "lat": 3.6594189,
+    "elevasi_mdpl": 9.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6914489,
+     3.659297
+    ]
+   },
+   "properties": {
+    "osm_id": "way/972175871",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6914489,
+    "lat": 3.659297,
+    "elevasi_mdpl": 9.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6914489,
+     3.6591853
+    ]
+   },
+   "properties": {
+    "osm_id": "way/972175872",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6914489,
+    "lat": 3.6591853,
+    "elevasi_mdpl": 9.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6914375,
+     3.6590695
+    ]
+   },
+   "properties": {
+    "osm_id": "way/972175873",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6914375,
+    "lat": 3.6590695,
+    "elevasi_mdpl": 8.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6914362,
+     3.6589488
+    ]
+   },
+   "properties": {
+    "osm_id": "way/972175874",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6914362,
+    "lat": 3.6589488,
+    "elevasi_mdpl": 8.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6914696,
+     3.6582156
+    ]
+   },
+   "properties": {
+    "osm_id": "way/972175879",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6914696,
+    "lat": 3.6582156,
+    "elevasi_mdpl": 8.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6914023,
+     3.6582174
+    ]
+   },
+   "properties": {
+    "osm_id": "way/972175880",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6914023,
+    "lat": 3.6582174,
+    "elevasi_mdpl": 8.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6922247,
+     3.6576489
+    ]
+   },
+   "properties": {
+    "osm_id": "way/972175890",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6922247,
+    "lat": 3.6576489,
+    "elevasi_mdpl": 8.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6922188,
+     3.6575525
+    ]
+   },
+   "properties": {
+    "osm_id": "way/972175891",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6922188,
+    "lat": 3.6575525,
+    "elevasi_mdpl": 8.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6922139,
+     3.6574662
+    ]
+   },
+   "properties": {
+    "osm_id": "way/972175892",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6922139,
+    "lat": 3.6574662,
+    "elevasi_mdpl": 8.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6921995,
+     3.6573837
+    ]
+   },
+   "properties": {
+    "osm_id": "way/972175893",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6921995,
+    "lat": 3.6573837,
+    "elevasi_mdpl": 8.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6909424,
+     3.6597529
+    ]
+   },
+   "properties": {
+    "osm_id": "way/972200090",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6909424,
+    "lat": 3.6597529,
+    "elevasi_mdpl": 9.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6914039,
+     3.6595594
+    ]
+   },
+   "properties": {
+    "osm_id": "way/972200091",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6914039,
+    "lat": 3.6595594,
+    "elevasi_mdpl": 9.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6911837,
+     3.6595581
+    ]
+   },
+   "properties": {
+    "osm_id": "way/972200092",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6911837,
+    "lat": 3.6595581,
+    "elevasi_mdpl": 9.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6911186,
+     3.6595603
+    ]
+   },
+   "properties": {
+    "osm_id": "way/972200093",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6911186,
+    "lat": 3.6595603,
+    "elevasi_mdpl": 9.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6909367,
+     3.6596511
+    ]
+   },
+   "properties": {
+    "osm_id": "way/972200094",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6909367,
+    "lat": 3.6596511,
+    "elevasi_mdpl": 9.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6910277,
+     3.6599093
+    ]
+   },
+   "properties": {
+    "osm_id": "way/972200095",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6910277,
+    "lat": 3.6599093,
+    "elevasi_mdpl": 9.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6910311,
+     3.6598029
+    ]
+   },
+   "properties": {
+    "osm_id": "way/972200096",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6910311,
+    "lat": 3.6598029,
+    "elevasi_mdpl": 9.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.69118,
+     3.659894
+    ]
+   },
+   "properties": {
+    "osm_id": "way/972200097",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.69118,
+    "lat": 3.659894,
+    "elevasi_mdpl": 9.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6913128,
+     3.6598933
+    ]
+   },
+   "properties": {
+    "osm_id": "way/972200098",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6913128,
+    "lat": 3.6598933,
+    "elevasi_mdpl": 9.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6914482,
+     3.6598806
+    ]
+   },
+   "properties": {
+    "osm_id": "way/972200099",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6914482,
+    "lat": 3.6598806,
+    "elevasi_mdpl": 9.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.69131,
+     3.6597675
+    ]
+   },
+   "properties": {
+    "osm_id": "way/972200100",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.69131,
+    "lat": 3.6597675,
+    "elevasi_mdpl": 9.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6911746,
+     3.6597722
+    ]
+   },
+   "properties": {
+    "osm_id": "way/972200101",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6911746,
+    "lat": 3.6597722,
+    "elevasi_mdpl": 9.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6918773,
+     3.6595654
+    ]
+   },
+   "properties": {
+    "osm_id": "way/972200102",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6918773,
+    "lat": 3.6595654,
+    "elevasi_mdpl": 9.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6918833,
+     3.6597086
+    ]
+   },
+   "properties": {
+    "osm_id": "way/972200103",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6918833,
+    "lat": 3.6597086,
+    "elevasi_mdpl": 9.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6917392,
+     3.6598639
+    ]
+   },
+   "properties": {
+    "osm_id": "way/972200104",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6917392,
+    "lat": 3.6598639,
+    "elevasi_mdpl": 9.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6917372,
+     3.6597133
+    ]
+   },
+   "properties": {
+    "osm_id": "way/972200105",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6917372,
+    "lat": 3.6597133,
+    "elevasi_mdpl": 9.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6917305,
+     3.6595674
+    ]
+   },
+   "properties": {
+    "osm_id": "way/972200106",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6917305,
+    "lat": 3.6595674,
+    "elevasi_mdpl": 9.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6915917,
+     3.6598706
+    ]
+   },
+   "properties": {
+    "osm_id": "way/972200107",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6915917,
+    "lat": 3.6598706,
+    "elevasi_mdpl": 9.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6915863,
+     3.6597247
+    ]
+   },
+   "properties": {
+    "osm_id": "way/972200108",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6915863,
+    "lat": 3.6597247,
+    "elevasi_mdpl": 9.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6915829,
+     3.6595734
+    ]
+   },
+   "properties": {
+    "osm_id": "way/972200109",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6915829,
+    "lat": 3.6595734,
+    "elevasi_mdpl": 9.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6925451,
+     3.6596409
+    ]
+   },
+   "properties": {
+    "osm_id": "way/972200110",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6925451,
+    "lat": 3.6596409,
+    "elevasi_mdpl": 9.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6925364,
+     3.6595536
+    ]
+   },
+   "properties": {
+    "osm_id": "way/972200111",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6925364,
+    "lat": 3.6595536,
+    "elevasi_mdpl": 9.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6926231,
+     3.6598736
+    ]
+   },
+   "properties": {
+    "osm_id": "way/972200112",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6926231,
+    "lat": 3.6598736,
+    "elevasi_mdpl": 9.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6926209,
+     3.6598096
+    ]
+   },
+   "properties": {
+    "osm_id": "way/972200113",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6926209,
+    "lat": 3.6598096,
+    "elevasi_mdpl": 9.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6926207,
+     3.6597501
+    ]
+   },
+   "properties": {
+    "osm_id": "way/972200114",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6926207,
+    "lat": 3.6597501,
+    "elevasi_mdpl": 9.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6926163,
+     3.6596855
+    ]
+   },
+   "properties": {
+    "osm_id": "way/972200115",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6926163,
+    "lat": 3.6596855,
+    "elevasi_mdpl": 9.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6926127,
+     3.6596223
+    ]
+   },
+   "properties": {
+    "osm_id": "way/972200116",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6926127,
+    "lat": 3.6596223,
+    "elevasi_mdpl": 9.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6926112,
+     3.6595584
+    ]
+   },
+   "properties": {
+    "osm_id": "way/972200117",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6926112,
+    "lat": 3.6595584,
+    "elevasi_mdpl": 9.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6926061,
+     3.6594948
+    ]
+   },
+   "properties": {
+    "osm_id": "way/972200118",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6926061,
+    "lat": 3.6594948,
+    "elevasi_mdpl": 9.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6909037,
+     3.6593031
+    ]
+   },
+   "properties": {
+    "osm_id": "way/972200135",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6909037,
+    "lat": 3.6593031,
+    "elevasi_mdpl": 9.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6908978,
+     3.6591563
+    ]
+   },
+   "properties": {
+    "osm_id": "way/972200136",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6908978,
+    "lat": 3.6591563,
+    "elevasi_mdpl": 8.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6910362,
+     3.6594279
+    ]
+   },
+   "properties": {
+    "osm_id": "way/972200137",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6910362,
+    "lat": 3.6594279,
+    "elevasi_mdpl": 9.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6910324,
+     3.659297
+    ]
+   },
+   "properties": {
+    "osm_id": "way/972200138",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6910324,
+    "lat": 3.659297,
+    "elevasi_mdpl": 9.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6910304,
+     3.6591666
+    ]
+   },
+   "properties": {
+    "osm_id": "way/972200139",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6910304,
+    "lat": 3.6591666,
+    "elevasi_mdpl": 9.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6910242,
+     3.6590359
+    ]
+   },
+   "properties": {
+    "osm_id": "way/972200140",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6910242,
+    "lat": 3.6590359,
+    "elevasi_mdpl": 8.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6912745,
+     3.6595587
+    ]
+   },
+   "properties": {
+    "osm_id": "way/972200144",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6912745,
+    "lat": 3.6595587,
+    "elevasi_mdpl": 9.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6918831,
+     3.6593934
+    ]
+   },
+   "properties": {
+    "osm_id": "way/972200145",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6918831,
+    "lat": 3.6593934,
+    "elevasi_mdpl": 9.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6917859,
+     3.6593967
+    ]
+   },
+   "properties": {
+    "osm_id": "way/972200146",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6917859,
+    "lat": 3.6593967,
+    "elevasi_mdpl": 9.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6916832,
+     3.6593981
+    ]
+   },
+   "properties": {
+    "osm_id": "way/972200147",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6916832,
+    "lat": 3.6593981,
+    "elevasi_mdpl": 9.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6915831,
+     3.6594034
+    ]
+   },
+   "properties": {
+    "osm_id": "way/972200148",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6915831,
+    "lat": 3.6594034,
+    "elevasi_mdpl": 9.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6913577,
+     3.6594329
+    ]
+   },
+   "properties": {
+    "osm_id": "way/972200149",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6913577,
+    "lat": 3.6594329,
+    "elevasi_mdpl": 9.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.691353,
+     3.6593469
+    ]
+   },
+   "properties": {
+    "osm_id": "way/972200150",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.691353,
+    "lat": 3.6593469,
+    "elevasi_mdpl": 9.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6913511,
+     3.6592653
+    ]
+   },
+   "properties": {
+    "osm_id": "way/972200151",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6913511,
+    "lat": 3.6592653,
+    "elevasi_mdpl": 9.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6913456,
+     3.6591816
+    ]
+   },
+   "properties": {
+    "osm_id": "way/972200152",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6913456,
+    "lat": 3.6591816,
+    "elevasi_mdpl": 9.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6913409,
+     3.6590986
+    ]
+   },
+   "properties": {
+    "osm_id": "way/972200153",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6913409,
+    "lat": 3.6590986,
+    "elevasi_mdpl": 8.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6913392,
+     3.6590153
+    ]
+   },
+   "properties": {
+    "osm_id": "way/972200154",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6913392,
+    "lat": 3.6590153,
+    "elevasi_mdpl": 8.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.691336,
+     3.6589324
+    ]
+   },
+   "properties": {
+    "osm_id": "way/972200155",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.691336,
+    "lat": 3.6589324,
+    "elevasi_mdpl": 8.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6913337,
+     3.6588474
+    ]
+   },
+   "properties": {
+    "osm_id": "way/972200156",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6913337,
+    "lat": 3.6588474,
+    "elevasi_mdpl": 8.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6913318,
+     3.6587649
+    ]
+   },
+   "properties": {
+    "osm_id": "way/972200157",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6913318,
+    "lat": 3.6587649,
+    "elevasi_mdpl": 8.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6914147,
+     3.6597598
+    ]
+   },
+   "properties": {
+    "osm_id": "way/972200158",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6914147,
+    "lat": 3.6597598,
+    "elevasi_mdpl": 9.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6912775,
+     3.659655
+    ]
+   },
+   "properties": {
+    "osm_id": "way/972200159",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6912775,
+    "lat": 3.659655,
+    "elevasi_mdpl": 9.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6911501,
+     3.6596585
+    ]
+   },
+   "properties": {
+    "osm_id": "way/972200160",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6911501,
+    "lat": 3.6596585,
+    "elevasi_mdpl": 9.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6910224,
+     3.6596982
+    ]
+   },
+   "properties": {
+    "osm_id": "way/972200161",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6910224,
+    "lat": 3.6596982,
+    "elevasi_mdpl": 9.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6910214,
+     3.6595909
+    ]
+   },
+   "properties": {
+    "osm_id": "way/972200162",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6910214,
+    "lat": 3.6595909,
+    "elevasi_mdpl": 9.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6908886,
+     3.6594353
+    ]
+   },
+   "properties": {
+    "osm_id": "way/972200163",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6908886,
+    "lat": 3.6594353,
+    "elevasi_mdpl": 9.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6912561,
+     3.6594215
+    ]
+   },
+   "properties": {
+    "osm_id": "way/972200164",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6912561,
+    "lat": 3.6594215,
+    "elevasi_mdpl": 9.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6911387,
+     3.6594276
+    ]
+   },
+   "properties": {
+    "osm_id": "way/972200165",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6911387,
+    "lat": 3.6594276,
+    "elevasi_mdpl": 9.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.691134,
+     3.6593194
+    ]
+   },
+   "properties": {
+    "osm_id": "way/972200166",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.691134,
+    "lat": 3.6593194,
+    "elevasi_mdpl": 9.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6912491,
+     3.6593151
+    ]
+   },
+   "properties": {
+    "osm_id": "way/972200167",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6912491,
+    "lat": 3.6593151,
+    "elevasi_mdpl": 9.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6912444,
+     3.6592104
+    ]
+   },
+   "properties": {
+    "osm_id": "way/972200168",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6912444,
+    "lat": 3.6592104,
+    "elevasi_mdpl": 9.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.691131,
+     3.6592158
+    ]
+   },
+   "properties": {
+    "osm_id": "way/972200169",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.691131,
+    "lat": 3.6592158,
+    "elevasi_mdpl": 9.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6912326,
+     3.6587861
+    ]
+   },
+   "properties": {
+    "osm_id": "way/972200170",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6912326,
+    "lat": 3.6587861,
+    "elevasi_mdpl": 8.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6912339,
+     3.6588922
+    ]
+   },
+   "properties": {
+    "osm_id": "way/972200171",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6912339,
+    "lat": 3.6588922,
+    "elevasi_mdpl": 8.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6911283,
+     3.6591094
+    ]
+   },
+   "properties": {
+    "osm_id": "way/972200172",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6911283,
+    "lat": 3.6591094,
+    "elevasi_mdpl": 8.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.691243,
+     3.659104
+    ]
+   },
+   "properties": {
+    "osm_id": "way/972200173",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.691243,
+    "lat": 3.659104,
+    "elevasi_mdpl": 8.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6912387,
+     3.6589982
+    ]
+   },
+   "properties": {
+    "osm_id": "way/972200174",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6912387,
+    "lat": 3.6589982,
+    "elevasi_mdpl": 8.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6911257,
+     3.6590043
+    ]
+   },
+   "properties": {
+    "osm_id": "way/972200175",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6911257,
+    "lat": 3.6590043,
+    "elevasi_mdpl": 8.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.691122,
+     3.6588999
+    ]
+   },
+   "properties": {
+    "osm_id": "way/972200176",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.691122,
+    "lat": 3.6588999,
+    "elevasi_mdpl": 8.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6911163,
+     3.6587898
+    ]
+   },
+   "properties": {
+    "osm_id": "way/972200177",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6911163,
+    "lat": 3.6587898,
+    "elevasi_mdpl": 8.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6909999,
+     3.6589116
+    ]
+   },
+   "properties": {
+    "osm_id": "way/972200178",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6909999,
+    "lat": 3.6589116,
+    "elevasi_mdpl": 8.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.690995,
+     3.6587922
+    ]
+   },
+   "properties": {
+    "osm_id": "way/972200179",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.690995,
+    "lat": 3.6587922,
+    "elevasi_mdpl": 8.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6639318,
+     3.6771082
+    ]
+   },
+   "properties": {
+    "osm_id": "way/972404183",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6639318,
+    "lat": 3.6771082,
+    "elevasi_mdpl": 9.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6638714,
+     3.6770955
+    ]
+   },
+   "properties": {
+    "osm_id": "way/972404184",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6638714,
+    "lat": 3.6770955,
+    "elevasi_mdpl": 9.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.663917,
+     3.6771691
+    ]
+   },
+   "properties": {
+    "osm_id": "way/972404185",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.663917,
+    "lat": 3.6771691,
+    "elevasi_mdpl": 9.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6638573,
+     3.6771544
+    ]
+   },
+   "properties": {
+    "osm_id": "way/972404186",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6638573,
+    "lat": 3.6771544,
+    "elevasi_mdpl": 9.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6639023,
+     3.677229
+    ]
+   },
+   "properties": {
+    "osm_id": "way/972404187",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6639023,
+    "lat": 3.677229,
+    "elevasi_mdpl": 9.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6638403,
+     3.6772136
+    ]
+   },
+   "properties": {
+    "osm_id": "way/972404188",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6638403,
+    "lat": 3.6772136,
+    "elevasi_mdpl": 9.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6640797,
+     3.6769846
+    ]
+   },
+   "properties": {
+    "osm_id": "way/972405724",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6640797,
+    "lat": 3.6769846,
+    "elevasi_mdpl": 9.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6640942,
+     3.6769224
+    ]
+   },
+   "properties": {
+    "osm_id": "way/972405725",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6640942,
+    "lat": 3.6769224,
+    "elevasi_mdpl": 9.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.677605,
+     3.7460079
+    ]
+   },
+   "properties": {
+    "osm_id": "way/972418723",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.677605,
+    "lat": 3.7460079,
+    "elevasi_mdpl": 4.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6772399,
+     3.7460859
+    ]
+   },
+   "properties": {
+    "osm_id": "way/972418724",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6772399,
+    "lat": 3.7460859,
+    "elevasi_mdpl": 4.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6771891,
+     3.7458579
+    ]
+   },
+   "properties": {
+    "osm_id": "way/972418725",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6771891,
+    "lat": 3.7458579,
+    "elevasi_mdpl": 4.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6769254,
+     3.7459165
+    ]
+   },
+   "properties": {
+    "osm_id": "way/972418726",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6769254,
+    "lat": 3.7459165,
+    "elevasi_mdpl": 4.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6769764,
+     3.7461468
+    ]
+   },
+   "properties": {
+    "osm_id": "way/972418727",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6769764,
+    "lat": 3.7461468,
+    "elevasi_mdpl": 4.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6767216,
+     3.7462036
+    ]
+   },
+   "properties": {
+    "osm_id": "way/972418728",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6767216,
+    "lat": 3.7462036,
+    "elevasi_mdpl": 4.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6766681,
+     3.7459761
+    ]
+   },
+   "properties": {
+    "osm_id": "way/972418729",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6766681,
+    "lat": 3.7459761,
+    "elevasi_mdpl": 4.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6764414,
+     3.7460278
+    ]
+   },
+   "properties": {
+    "osm_id": "way/972418730",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6764414,
+    "lat": 3.7460278,
+    "elevasi_mdpl": 4.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6764919,
+     3.7462571
+    ]
+   },
+   "properties": {
+    "osm_id": "way/972418731",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6764919,
+    "lat": 3.7462571,
+    "elevasi_mdpl": 4.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.675999,
+     3.7463106
+    ]
+   },
+   "properties": {
+    "osm_id": "way/972418732",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.675999,
+    "lat": 3.7463106,
+    "elevasi_mdpl": 4.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6777828,
+     3.7441143
+    ]
+   },
+   "properties": {
+    "osm_id": "way/972418733",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6777828,
+    "lat": 3.7441143,
+    "elevasi_mdpl": 3.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6773509,
+     3.7442654
+    ]
+   },
+   "properties": {
+    "osm_id": "way/972418734",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6773509,
+    "lat": 3.7442654,
+    "elevasi_mdpl": 5.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6758571,
+     3.7447435
+    ]
+   },
+   "properties": {
+    "osm_id": "way/972418735",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6758571,
+    "lat": 3.7447435,
+    "elevasi_mdpl": 3.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7013989,
+     3.7873989
+    ]
+   },
+   "properties": {
+    "osm_id": "way/972427277",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.7013989,
+    "lat": 3.7873989,
+    "elevasi_mdpl": 7.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7015437,
+     3.787403
+    ]
+   },
+   "properties": {
+    "osm_id": "way/972427278",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.7015437,
+    "lat": 3.787403,
+    "elevasi_mdpl": 7.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7017114,
+     3.7874193
+    ]
+   },
+   "properties": {
+    "osm_id": "way/972427279",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.7017114,
+    "lat": 3.7874193,
+    "elevasi_mdpl": 8.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7018662,
+     3.7874314
+    ]
+   },
+   "properties": {
+    "osm_id": "way/972427280",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.7018662,
+    "lat": 3.7874314,
+    "elevasi_mdpl": 8.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7020138,
+     3.7874395
+    ]
+   },
+   "properties": {
+    "osm_id": "way/972427281",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.7020138,
+    "lat": 3.7874395,
+    "elevasi_mdpl": 8.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7020145,
+     3.7872966
+    ]
+   },
+   "properties": {
+    "osm_id": "way/972427285",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.7020145,
+    "lat": 3.7872966,
+    "elevasi_mdpl": 8.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7019122,
+     3.7872893
+    ]
+   },
+   "properties": {
+    "osm_id": "way/972427286",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.7019122,
+    "lat": 3.7872893,
+    "elevasi_mdpl": 8.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7018036,
+     3.7872882
+    ]
+   },
+   "properties": {
+    "osm_id": "way/972427287",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.7018036,
+    "lat": 3.7872882,
+    "elevasi_mdpl": 8.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7016993,
+     3.7872785
+    ]
+   },
+   "properties": {
+    "osm_id": "way/972427288",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.7016993,
+    "lat": 3.7872785,
+    "elevasi_mdpl": 8.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7015957,
+     3.7872664
+    ]
+   },
+   "properties": {
+    "osm_id": "way/972427289",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.7015957,
+    "lat": 3.7872664,
+    "elevasi_mdpl": 7.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7014854,
+     3.7872695
+    ]
+   },
+   "properties": {
+    "osm_id": "way/972427290",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.7014854,
+    "lat": 3.7872695,
+    "elevasi_mdpl": 7.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7013734,
+     3.7872504
+    ]
+   },
+   "properties": {
+    "osm_id": "way/972427291",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.7013734,
+    "lat": 3.7872504,
+    "elevasi_mdpl": 7.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7012396,
+     3.7872638
+    ]
+   },
+   "properties": {
+    "osm_id": "way/972427292",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.7012396,
+    "lat": 3.7872638,
+    "elevasi_mdpl": 7.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7010834,
+     3.7872544
+    ]
+   },
+   "properties": {
+    "osm_id": "way/972427293",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.7010834,
+    "lat": 3.7872544,
+    "elevasi_mdpl": 7.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7013995,
+     3.7868667
+    ]
+   },
+   "properties": {
+    "osm_id": "way/972427294",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.7013995,
+    "lat": 3.7868667,
+    "elevasi_mdpl": 7.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7015119,
+     3.7868687
+    ]
+   },
+   "properties": {
+    "osm_id": "way/972427295",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.7015119,
+    "lat": 3.7868687,
+    "elevasi_mdpl": 7.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7016268,
+     3.7868694
+    ]
+   },
+   "properties": {
+    "osm_id": "way/972427296",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.7016268,
+    "lat": 3.7868694,
+    "elevasi_mdpl": 7.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7019981,
+     3.7869939
+    ]
+   },
+   "properties": {
+    "osm_id": "way/972427300",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.7019981,
+    "lat": 3.7869939,
+    "elevasi_mdpl": 8.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.701771,
+     3.7869677
+    ]
+   },
+   "properties": {
+    "osm_id": "way/972427301",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.701771,
+    "lat": 3.7869677,
+    "elevasi_mdpl": 8.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7015625,
+     3.7870062
+    ]
+   },
+   "properties": {
+    "osm_id": "way/972427302",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.7015625,
+    "lat": 3.7870062,
+    "elevasi_mdpl": 7.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7013948,
+     3.7869995
+    ]
+   },
+   "properties": {
+    "osm_id": "way/972427303",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.7013948,
+    "lat": 3.7869995,
+    "elevasi_mdpl": 7.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7039288,
+     3.7865844
+    ]
+   },
+   "properties": {
+    "osm_id": "way/972427305",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.7039288,
+    "lat": 3.7865844,
+    "elevasi_mdpl": 4.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7038187,
+     3.7865734
+    ]
+   },
+   "properties": {
+    "osm_id": "way/972427306",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.7038187,
+    "lat": 3.7865734,
+    "elevasi_mdpl": 4.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7037034,
+     3.7865688
+    ]
+   },
+   "properties": {
+    "osm_id": "way/972427307",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.7037034,
+    "lat": 3.7865688,
+    "elevasi_mdpl": 4.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7039637,
+     3.7867252
+    ]
+   },
+   "properties": {
+    "osm_id": "way/972427309",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.7039637,
+    "lat": 3.7867252,
+    "elevasi_mdpl": 4.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7038376,
+     3.7867081
+    ]
+   },
+   "properties": {
+    "osm_id": "way/972427310",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.7038376,
+    "lat": 3.7867081,
+    "elevasi_mdpl": 4.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7037039,
+     3.7867071
+    ]
+   },
+   "properties": {
+    "osm_id": "way/972427311",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.7037039,
+    "lat": 3.7867071,
+    "elevasi_mdpl": 4.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7034863,
+     3.7865452
+    ]
+   },
+   "properties": {
+    "osm_id": "way/972427312",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.7034863,
+    "lat": 3.7865452,
+    "elevasi_mdpl": 4.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7033748,
+     3.786535
+    ]
+   },
+   "properties": {
+    "osm_id": "way/972427313",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.7033748,
+    "lat": 3.786535,
+    "elevasi_mdpl": 4.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.703262,
+     3.7865258
+    ]
+   },
+   "properties": {
+    "osm_id": "way/972427314",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.703262,
+    "lat": 3.7865258,
+    "elevasi_mdpl": 5.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.703155,
+     3.7865186
+    ]
+   },
+   "properties": {
+    "osm_id": "way/972427315",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.703155,
+    "lat": 3.7865186,
+    "elevasi_mdpl": 5.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7030432,
+     3.7865149
+    ]
+   },
+   "properties": {
+    "osm_id": "way/972427316",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.7030432,
+    "lat": 3.7865149,
+    "elevasi_mdpl": 5.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7029422,
+     3.7865083
+    ]
+   },
+   "properties": {
+    "osm_id": "way/972427317",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.7029422,
+    "lat": 3.7865083,
+    "elevasi_mdpl": 5.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7028399,
+     3.7865023
+    ]
+   },
+   "properties": {
+    "osm_id": "way/972427318",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.7028399,
+    "lat": 3.7865023,
+    "elevasi_mdpl": 5.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7027304,
+     3.7865019
+    ]
+   },
+   "properties": {
+    "osm_id": "way/972427319",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.7027304,
+    "lat": 3.7865019,
+    "elevasi_mdpl": 5.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7026135,
+     3.7864975
+    ]
+   },
+   "properties": {
+    "osm_id": "way/972427320",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.7026135,
+    "lat": 3.7864975,
+    "elevasi_mdpl": 5.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.702511,
+     3.7864904
+    ]
+   },
+   "properties": {
+    "osm_id": "way/972427321",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.702511,
+    "lat": 3.7864904,
+    "elevasi_mdpl": 5.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7023968,
+     3.7864693
+    ]
+   },
+   "properties": {
+    "osm_id": "way/972427322",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.7023968,
+    "lat": 3.7864693,
+    "elevasi_mdpl": 4.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7034598,
+     3.7866917
+    ]
+   },
+   "properties": {
+    "osm_id": "way/972427323",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.7034598,
+    "lat": 3.7866917,
+    "elevasi_mdpl": 4.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7033327,
+     3.7866817
+    ]
+   },
+   "properties": {
+    "osm_id": "way/972427324",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.7033327,
+    "lat": 3.7866817,
+    "elevasi_mdpl": 4.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7032026,
+     3.7866754
+    ]
+   },
+   "properties": {
+    "osm_id": "way/972427325",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.7032026,
+    "lat": 3.7866754,
+    "elevasi_mdpl": 4.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7030642,
+     3.7866408
+    ]
+   },
+   "properties": {
+    "osm_id": "way/972427326",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.7030642,
+    "lat": 3.7866408,
+    "elevasi_mdpl": 5.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7029009,
+     3.7866378
+    ]
+   },
+   "properties": {
+    "osm_id": "way/972427327",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.7029009,
+    "lat": 3.7866378,
+    "elevasi_mdpl": 5.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.702742,
+     3.7866238
+    ]
+   },
+   "properties": {
+    "osm_id": "way/972427328",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.702742,
+    "lat": 3.7866238,
+    "elevasi_mdpl": 5.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7025871,
+     3.7866248
+    ]
+   },
+   "properties": {
+    "osm_id": "way/972427329",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.7025871,
+    "lat": 3.7866248,
+    "elevasi_mdpl": 5.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7024221,
+     3.7866198
+    ]
+   },
+   "properties": {
+    "osm_id": "way/972427330",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.7024221,
+    "lat": 3.7866198,
+    "elevasi_mdpl": 4.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6776566,
+     3.7561316
+    ]
+   },
+   "properties": {
+    "osm_id": "way/972537332",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6776566,
+    "lat": 3.7561316,
+    "elevasi_mdpl": 4.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6773664,
+     3.7556435
+    ]
+   },
+   "properties": {
+    "osm_id": "way/972537335",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6773664,
+    "lat": 3.7556435,
+    "elevasi_mdpl": 4.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6772653,
+     3.7557749
+    ]
+   },
+   "properties": {
+    "osm_id": "way/972537336",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6772653,
+    "lat": 3.7557749,
+    "elevasi_mdpl": 4.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6615704,
+     3.6424321
+    ]
+   },
+   "properties": {
+    "osm_id": "way/990212113",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6615704,
+    "lat": 3.6424321,
+    "elevasi_mdpl": 15.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6615724,
+     3.642499
+    ]
+   },
+   "properties": {
+    "osm_id": "way/990212114",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6615724,
+    "lat": 3.642499,
+    "elevasi_mdpl": 15.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6615731,
+     3.6425495
+    ]
+   },
+   "properties": {
+    "osm_id": "way/990212115",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6615731,
+    "lat": 3.6425495,
+    "elevasi_mdpl": 15.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6617984,
+     3.6427413
+    ]
+   },
+   "properties": {
+    "osm_id": "way/990212116",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6617984,
+    "lat": 3.6427413,
+    "elevasi_mdpl": 15.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.661897,
+     3.6427614
+    ]
+   },
+   "properties": {
+    "osm_id": "way/990212117",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.661897,
+    "lat": 3.6427614,
+    "elevasi_mdpl": 15.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6620163,
+     3.6427687
+    ]
+   },
+   "properties": {
+    "osm_id": "way/990212118",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6620163,
+    "lat": 3.6427687,
+    "elevasi_mdpl": 15.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6619888,
+     3.6428798
+    ]
+   },
+   "properties": {
+    "osm_id": "way/990212119",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6619888,
+    "lat": 3.6428798,
+    "elevasi_mdpl": 15.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6618862,
+     3.6428711
+    ]
+   },
+   "properties": {
+    "osm_id": "way/990212120",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6618862,
+    "lat": 3.6428711,
+    "elevasi_mdpl": 15.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6617816,
+     3.6428597
+    ]
+   },
+   "properties": {
+    "osm_id": "way/990212121",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6617816,
+    "lat": 3.6428597,
+    "elevasi_mdpl": 15.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.661624,
+     3.6427091
+    ]
+   },
+   "properties": {
+    "osm_id": "way/990212122",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.661624,
+    "lat": 3.6427091,
+    "elevasi_mdpl": 15.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.661616,
+     3.6428319
+    ]
+   },
+   "properties": {
+    "osm_id": "way/990212123",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.661616,
+    "lat": 3.6428319,
+    "elevasi_mdpl": 15.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6618413,
+     3.6423719
+    ]
+   },
+   "properties": {
+    "osm_id": "way/990212124",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6618413,
+    "lat": 3.6423719,
+    "elevasi_mdpl": 17.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6616948,
+     3.6423572
+    ]
+   },
+   "properties": {
+    "osm_id": "way/990212125",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6616948,
+    "lat": 3.6423572,
+    "elevasi_mdpl": 17.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6998757,
+     3.6713497
+    ]
+   },
+   "properties": {
+    "osm_id": "way/991855440",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6998757,
+    "lat": 3.6713497,
+    "elevasi_mdpl": 7.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6997526,
+     3.6713486
+    ]
+   },
+   "properties": {
+    "osm_id": "way/991855441",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6997526,
+    "lat": 3.6713486,
+    "elevasi_mdpl": 7.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6996245,
+     3.671353
+    ]
+   },
+   "properties": {
+    "osm_id": "way/991855442",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6996245,
+    "lat": 3.671353,
+    "elevasi_mdpl": 7.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6994949,
+     3.6713614
+    ]
+   },
+   "properties": {
+    "osm_id": "way/991855443",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6994949,
+    "lat": 3.6713614,
+    "elevasi_mdpl": 7.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.699349,
+     3.6713634
+    ]
+   },
+   "properties": {
+    "osm_id": "way/991855444",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.699349,
+    "lat": 3.6713634,
+    "elevasi_mdpl": 7.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6998885,
+     3.6715096
+    ]
+   },
+   "properties": {
+    "osm_id": "way/991855445",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6998885,
+    "lat": 3.6715096,
+    "elevasi_mdpl": 7.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6997603,
+     3.6715076
+    ]
+   },
+   "properties": {
+    "osm_id": "way/991855446",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6997603,
+    "lat": 3.6715076,
+    "elevasi_mdpl": 7.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6996226,
+     3.6715139
+    ]
+   },
+   "properties": {
+    "osm_id": "way/991855447",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6996226,
+    "lat": 3.6715139,
+    "elevasi_mdpl": 7.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7014099,
+     3.6706661
+    ]
+   },
+   "properties": {
+    "osm_id": "way/991855448",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.7014099,
+    "lat": 3.6706661,
+    "elevasi_mdpl": 6.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7015611,
+     3.6707558
+    ]
+   },
+   "properties": {
+    "osm_id": "way/991855449",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.7015611,
+    "lat": 3.6707558,
+    "elevasi_mdpl": 6.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.701482,
+     3.6709867
+    ]
+   },
+   "properties": {
+    "osm_id": "way/991855450",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.701482,
+    "lat": 3.6709867,
+    "elevasi_mdpl": 6.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7005509,
+     3.6634995
+    ]
+   },
+   "properties": {
+    "osm_id": "way/991855452",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.7005509,
+    "lat": 3.6634995,
+    "elevasi_mdpl": 10.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7003732,
+     3.6635032
+    ]
+   },
+   "properties": {
+    "osm_id": "way/991855453",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.7003732,
+    "lat": 3.6635032,
+    "elevasi_mdpl": 10.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7001493,
+     3.6635102
+    ]
+   },
+   "properties": {
+    "osm_id": "way/991855454",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.7001493,
+    "lat": 3.6635102,
+    "elevasi_mdpl": 10.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6999692,
+     3.663529
+    ]
+   },
+   "properties": {
+    "osm_id": "way/991855455",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6999692,
+    "lat": 3.663529,
+    "elevasi_mdpl": 8.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.707994,
+     3.6675144
+    ]
+   },
+   "properties": {
+    "osm_id": "way/992099438",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.707994,
+    "lat": 3.6675144,
+    "elevasi_mdpl": 6.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7080098,
+     3.6677066
+    ]
+   },
+   "properties": {
+    "osm_id": "way/992099439",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.7080098,
+    "lat": 3.6677066,
+    "elevasi_mdpl": 6.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7080161,
+     3.6676122
+    ]
+   },
+   "properties": {
+    "osm_id": "way/992099440",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.7080161,
+    "lat": 3.6676122,
+    "elevasi_mdpl": 6.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7080122,
+     3.667424
+    ]
+   },
+   "properties": {
+    "osm_id": "way/992099441",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.7080122,
+    "lat": 3.667424,
+    "elevasi_mdpl": 6.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7081387,
+     3.667398
+    ]
+   },
+   "properties": {
+    "osm_id": "way/992099442",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.7081387,
+    "lat": 3.667398,
+    "elevasi_mdpl": 6.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7046561,
+     3.6656869
+    ]
+   },
+   "properties": {
+    "osm_id": "way/992099444",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.7046561,
+    "lat": 3.6656869,
+    "elevasi_mdpl": 5.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.70457,
+     3.6656982
+    ]
+   },
+   "properties": {
+    "osm_id": "way/992099445",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.70457,
+    "lat": 3.6656982,
+    "elevasi_mdpl": 5.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7044352,
+     3.6656982
+    ]
+   },
+   "properties": {
+    "osm_id": "way/992099446",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.7044352,
+    "lat": 3.6656982,
+    "elevasi_mdpl": 5.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7043389,
+     3.6656982
+    ]
+   },
+   "properties": {
+    "osm_id": "way/992099447",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.7043389,
+    "lat": 3.6656982,
+    "elevasi_mdpl": 5.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7042506,
+     3.6657027
+    ]
+   },
+   "properties": {
+    "osm_id": "way/992099448",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.7042506,
+    "lat": 3.6657027,
+    "elevasi_mdpl": 5.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7041305,
+     3.6657084
+    ]
+   },
+   "properties": {
+    "osm_id": "way/992099449",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.7041305,
+    "lat": 3.6657084,
+    "elevasi_mdpl": 6.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7041905,
+     3.6661301
+    ]
+   },
+   "properties": {
+    "osm_id": "way/992099450",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.7041905,
+    "lat": 3.6661301,
+    "elevasi_mdpl": 5.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7042811,
+     3.6661323
+    ]
+   },
+   "properties": {
+    "osm_id": "way/992099451",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.7042811,
+    "lat": 3.6661323,
+    "elevasi_mdpl": 5.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7043843,
+     3.6661278
+    ]
+   },
+   "properties": {
+    "osm_id": "way/992099452",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.7043843,
+    "lat": 3.6661278,
+    "elevasi_mdpl": 5.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7044896,
+     3.6661177
+    ]
+   },
+   "properties": {
+    "osm_id": "way/992099453",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.7044896,
+    "lat": 3.6661177,
+    "elevasi_mdpl": 5.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7045802,
+     3.6661233
+    ]
+   },
+   "properties": {
+    "osm_id": "way/992099454",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.7045802,
+    "lat": 3.6661233,
+    "elevasi_mdpl": 5.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7046754,
+     3.6661199
+    ]
+   },
+   "properties": {
+    "osm_id": "way/992099455",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.7046754,
+    "lat": 3.6661199,
+    "elevasi_mdpl": 5.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7046924,
+     3.6662273
+    ]
+   },
+   "properties": {
+    "osm_id": "way/992099456",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.7046924,
+    "lat": 3.6662273,
+    "elevasi_mdpl": 5.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7045893,
+     3.6662307
+    ]
+   },
+   "properties": {
+    "osm_id": "way/992099457",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.7045893,
+    "lat": 3.6662307,
+    "elevasi_mdpl": 5.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7045043,
+     3.6662352
+    ]
+   },
+   "properties": {
+    "osm_id": "way/992099458",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.7045043,
+    "lat": 3.6662352,
+    "elevasi_mdpl": 5.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7043888,
+     3.6662398
+    ]
+   },
+   "properties": {
+    "osm_id": "way/992099459",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.7043888,
+    "lat": 3.6662398,
+    "elevasi_mdpl": 5.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7042959,
+     3.6662398
+    ]
+   },
+   "properties": {
+    "osm_id": "way/992099460",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.7042959,
+    "lat": 3.6662398,
+    "elevasi_mdpl": 5.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7042024,
+     3.666246
+    ]
+   },
+   "properties": {
+    "osm_id": "way/992099461",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.7042024,
+    "lat": 3.666246,
+    "elevasi_mdpl": 5.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.704128,
+     3.6658386
+    ]
+   },
+   "properties": {
+    "osm_id": "way/992099462",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.704128,
+    "lat": 3.6658386,
+    "elevasi_mdpl": 5.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7042948,
+     3.6658339
+    ]
+   },
+   "properties": {
+    "osm_id": "way/992099463",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.7042948,
+    "lat": 3.6658339,
+    "elevasi_mdpl": 5.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7044738,
+     3.665826
+    ]
+   },
+   "properties": {
+    "osm_id": "way/992099464",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.7044738,
+    "lat": 3.665826,
+    "elevasi_mdpl": 5.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7046436,
+     3.6658169
+    ]
+   },
+   "properties": {
+    "osm_id": "way/992099465",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.7046436,
+    "lat": 3.6658169,
+    "elevasi_mdpl": 5.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7046482,
+     3.6659854
+    ]
+   },
+   "properties": {
+    "osm_id": "way/992099466",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.7046482,
+    "lat": 3.6659854,
+    "elevasi_mdpl": 5.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7044839,
+     3.6659865
+    ]
+   },
+   "properties": {
+    "osm_id": "way/992099467",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.7044839,
+    "lat": 3.6659865,
+    "elevasi_mdpl": 5.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7043106,
+     3.6659944
+    ]
+   },
+   "properties": {
+    "osm_id": "way/992099468",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.7043106,
+    "lat": 3.6659944,
+    "elevasi_mdpl": 5.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7041418,
+     3.6660046
+    ]
+   },
+   "properties": {
+    "osm_id": "way/992099469",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.7041418,
+    "lat": 3.6660046,
+    "elevasi_mdpl": 5.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7046562,
+     3.6663629
+    ]
+   },
+   "properties": {
+    "osm_id": "way/992099470",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.7046562,
+    "lat": 3.6663629,
+    "elevasi_mdpl": 5.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7044945,
+     3.6663742
+    ]
+   },
+   "properties": {
+    "osm_id": "way/992099471",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.7044945,
+    "lat": 3.6663742,
+    "elevasi_mdpl": 5.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7043276,
+     3.6663799
+    ]
+   },
+   "properties": {
+    "osm_id": "way/992099472",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.7043276,
+    "lat": 3.6663799,
+    "elevasi_mdpl": 5.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7041509,
+     3.6663889
+    ]
+   },
+   "properties": {
+    "osm_id": "way/992099473",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.7041509,
+    "lat": 3.6663889,
+    "elevasi_mdpl": 5.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.704152,
+     3.6665508
+    ]
+   },
+   "properties": {
+    "osm_id": "way/992099474",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.704152,
+    "lat": 3.6665508,
+    "elevasi_mdpl": 5.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7043151,
+     3.6665462
+    ]
+   },
+   "properties": {
+    "osm_id": "way/992099475",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.7043151,
+    "lat": 3.6665462,
+    "elevasi_mdpl": 5.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7044908,
+     3.6665348
+    ]
+   },
+   "properties": {
+    "osm_id": "way/992099476",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.7044908,
+    "lat": 3.6665348,
+    "elevasi_mdpl": 5.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.704655,
+     3.6665235
+    ]
+   },
+   "properties": {
+    "osm_id": "way/992099477",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.704655,
+    "lat": 3.6665235,
+    "elevasi_mdpl": 5.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7046675,
+     3.6666909
+    ]
+   },
+   "properties": {
+    "osm_id": "way/992099478",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.7046675,
+    "lat": 3.6666909,
+    "elevasi_mdpl": 5.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7045078,
+     3.6666909
+    ]
+   },
+   "properties": {
+    "osm_id": "way/992099479",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.7045078,
+    "lat": 3.6666909,
+    "elevasi_mdpl": 5.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7043298,
+     3.666701
+    ]
+   },
+   "properties": {
+    "osm_id": "way/992099480",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.7043298,
+    "lat": 3.666701,
+    "elevasi_mdpl": 5.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7041617,
+     3.6667106
+    ]
+   },
+   "properties": {
+    "osm_id": "way/992099481",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.7041617,
+    "lat": 3.6667106,
+    "elevasi_mdpl": 5.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7012191,
+     3.6662787
+    ]
+   },
+   "properties": {
+    "osm_id": "way/992099482",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.7012191,
+    "lat": 3.6662787,
+    "elevasi_mdpl": 7.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7013012,
+     3.6662697
+    ]
+   },
+   "properties": {
+    "osm_id": "way/992099483",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.7013012,
+    "lat": 3.6662697,
+    "elevasi_mdpl": 7.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7013737,
+     3.6662691
+    ]
+   },
+   "properties": {
+    "osm_id": "way/992099484",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.7013737,
+    "lat": 3.6662691,
+    "elevasi_mdpl": 7.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7014479,
+     3.6662652
+    ]
+   },
+   "properties": {
+    "osm_id": "way/992099485",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.7014479,
+    "lat": 3.6662652,
+    "elevasi_mdpl": 7.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7014457,
+     3.6663409
+    ]
+   },
+   "properties": {
+    "osm_id": "way/992099486",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.7014457,
+    "lat": 3.6663409,
+    "elevasi_mdpl": 7.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7013766,
+     3.6663415
+    ]
+   },
+   "properties": {
+    "osm_id": "way/992099487",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.7013766,
+    "lat": 3.6663415,
+    "elevasi_mdpl": 7.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7013052,
+     3.6663477
+    ]
+   },
+   "properties": {
+    "osm_id": "way/992099488",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.7013052,
+    "lat": 3.6663477,
+    "elevasi_mdpl": 7.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7012208,
+     3.6663469
+    ]
+   },
+   "properties": {
+    "osm_id": "way/992099489",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.7012208,
+    "lat": 3.6663469,
+    "elevasi_mdpl": 7.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.701457,
+     3.6664557
+    ]
+   },
+   "properties": {
+    "osm_id": "way/992099490",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.701457,
+    "lat": 3.6664557,
+    "elevasi_mdpl": 7.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7012996,
+     3.6664693
+    ]
+   },
+   "properties": {
+    "osm_id": "way/992099491",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.7012996,
+    "lat": 3.6664693,
+    "elevasi_mdpl": 7.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7011602,
+     3.6666252
+    ]
+   },
+   "properties": {
+    "osm_id": "way/992099492",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.7011602,
+    "lat": 3.6666252,
+    "elevasi_mdpl": 7.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7012996,
+     3.6666208
+    ]
+   },
+   "properties": {
+    "osm_id": "way/992099493",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.7012996,
+    "lat": 3.6666208,
+    "elevasi_mdpl": 7.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7014638,
+     3.6666139
+    ]
+   },
+   "properties": {
+    "osm_id": "way/992099494",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.7014638,
+    "lat": 3.6666139,
+    "elevasi_mdpl": 7.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7014706,
+     3.6667666
+    ]
+   },
+   "properties": {
+    "osm_id": "way/992099495",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.7014706,
+    "lat": 3.6667666,
+    "elevasi_mdpl": 7.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7013075,
+     3.6667745
+    ]
+   },
+   "properties": {
+    "osm_id": "way/992099496",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.7013075,
+    "lat": 3.6667745,
+    "elevasi_mdpl": 7.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7011495,
+     3.6667829
+    ]
+   },
+   "properties": {
+    "osm_id": "way/992099497",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.7011495,
+    "lat": 3.6667829,
+    "elevasi_mdpl": 7.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6713282,
+     3.7141605
+    ]
+   },
+   "properties": {
+    "osm_id": "way/992976727",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6713282,
+    "lat": 3.7141605,
+    "elevasi_mdpl": 5.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6711351,
+     3.714116
+    ]
+   },
+   "properties": {
+    "osm_id": "way/992976728",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6711351,
+    "lat": 3.714116,
+    "elevasi_mdpl": 5.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.671222,
+     3.7142402
+    ]
+   },
+   "properties": {
+    "osm_id": "way/994106096",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.671222,
+    "lat": 3.7142402,
+    "elevasi_mdpl": 5.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6711358,
+     3.7142739
+    ]
+   },
+   "properties": {
+    "osm_id": "way/994106097",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6711358,
+    "lat": 3.7142739,
+    "elevasi_mdpl": 5.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6713504,
+     3.71429
+    ]
+   },
+   "properties": {
+    "osm_id": "way/994106098",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6713504,
+    "lat": 3.71429,
+    "elevasi_mdpl": 5.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6712663,
+     3.7143252
+    ]
+   },
+   "properties": {
+    "osm_id": "way/994106099",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6712663,
+    "lat": 3.7143252,
+    "elevasi_mdpl": 5.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6711848,
+     3.7143907
+    ]
+   },
+   "properties": {
+    "osm_id": "way/994106100",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6711848,
+    "lat": 3.7143907,
+    "elevasi_mdpl": 5.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6716204,
+     3.6601596
+    ]
+   },
+   "properties": {
+    "osm_id": "way/998039275",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6716204,
+    "lat": 3.6601596,
+    "elevasi_mdpl": 15.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6719686,
+     3.6610526
+    ]
+   },
+   "properties": {
+    "osm_id": "way/998039276",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6719686,
+    "lat": 3.6610526,
+    "elevasi_mdpl": 12.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6720366,
+     3.6606785
+    ]
+   },
+   "properties": {
+    "osm_id": "way/998039277",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6720366,
+    "lat": 3.6606785,
+    "elevasi_mdpl": 11.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6720792,
+     3.6602013
+    ]
+   },
+   "properties": {
+    "osm_id": "way/998039278",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6720792,
+    "lat": 3.6602013,
+    "elevasi_mdpl": 11.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6730076,
+     3.6591387
+    ]
+   },
+   "properties": {
+    "osm_id": "way/998039279",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6730076,
+    "lat": 3.6591387,
+    "elevasi_mdpl": 16.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6601412,
+     3.6466276
+    ]
+   },
+   "properties": {
+    "osm_id": "way/998079764",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6601412,
+    "lat": 3.6466276,
+    "elevasi_mdpl": 14.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6603597,
+     3.6466159
+    ]
+   },
+   "properties": {
+    "osm_id": "way/998079765",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6603597,
+    "lat": 3.6466159,
+    "elevasi_mdpl": 14.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.660397,
+     3.6469205
+    ]
+   },
+   "properties": {
+    "osm_id": "way/998079766",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.660397,
+    "lat": 3.6469205,
+    "elevasi_mdpl": 16.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6279897,
+     3.7240164
+    ]
+   },
+   "properties": {
+    "osm_id": "way/1021605694",
+    "osm_type": "way",
+    "name": "Danau Buatan",
+    "kategori": "natural_water",
+    "lon": 98.6279897,
+    "lat": 3.7240164,
+    "elevasi_mdpl": 2.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6819163,
+     3.6747796
+    ]
+   },
+   "properties": {
+    "osm_id": "way/1041991363",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6819163,
+    "lat": 3.6747796,
+    "elevasi_mdpl": 10.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6820254,
+     3.6746771
+    ]
+   },
+   "properties": {
+    "osm_id": "way/1041991364",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6820254,
+    "lat": 3.6746771,
+    "elevasi_mdpl": 10.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6821273,
+     3.6745614
+    ]
+   },
+   "properties": {
+    "osm_id": "way/1041991365",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6821273,
+    "lat": 3.6745614,
+    "elevasi_mdpl": 10.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6243022,
+     3.5458241
+    ]
+   },
+   "properties": {
+    "osm_id": "way/1215707434",
+    "osm_type": "way",
+    "name": "kmkj",
+    "kategori": "natural_water",
+    "lon": 98.6243022,
+    "lat": 3.5458241,
+    "elevasi_mdpl": 37.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6567336,
+     3.5671937
+    ]
+   },
+   "properties": {
+    "osm_id": "way/1330877387",
+    "osm_type": "way",
+    "name": "KOLAM RETENSI USU",
+    "kategori": "natural_water",
+    "lon": 98.6567336,
+    "lat": 3.5671937,
+    "elevasi_mdpl": 31.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6919399,
+     3.6968403
+    ]
+   },
+   "properties": {
+    "osm_id": "way/1393445375",
+    "osm_type": "way",
+    "name": "Kolam Retensi Martubung",
+    "kategori": "natural_water",
+    "lon": 98.6919399,
+    "lat": 3.6968403,
+    "elevasi_mdpl": 5.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6917014,
+     3.6962061
+    ]
+   },
+   "properties": {
+    "osm_id": "way/1393445377",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "water_utility",
+    "lon": 98.6917014,
+    "lat": 3.6962061,
+    "elevasi_mdpl": 3.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.4807842,
+     3.4546423
+    ]
+   },
+   "properties": {
+    "osm_id": "way/1458884381",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.4807842,
+    "lat": 3.4546423,
+    "elevasi_mdpl": 141.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.5920911,
+     3.8364384
+    ]
+   },
+   "properties": {
+    "osm_id": "way/1476547517",
+    "osm_type": "way",
+    "name": "Sungai Karanggading",
+    "kategori": "natural_water",
+    "lon": 98.5920911,
+    "lat": 3.8364384,
+    "elevasi_mdpl": 2.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.5282325,
+     3.7029836
+    ]
+   },
+   "properties": {
+    "osm_id": "way/1497606558",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.5282325,
+    "lat": 3.7029836,
+    "elevasi_mdpl": 14.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.5282853,
+     3.702887
+    ]
+   },
+   "properties": {
+    "osm_id": "way/1497606559",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.5282853,
+    "lat": 3.702887,
+    "elevasi_mdpl": 14.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.5282681,
+     3.7029133
+    ]
+   },
+   "properties": {
+    "osm_id": "way/1497606560",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.5282681,
+    "lat": 3.7029133,
+    "elevasi_mdpl": 14.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.5347407,
+     3.7006814
+    ]
+   },
+   "properties": {
+    "osm_id": "way/1497626556",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.5347407,
+    "lat": 3.7006814,
+    "elevasi_mdpl": 14.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6777785,
+     3.7466298
+    ]
+   },
+   "properties": {
+    "osm_id": "way/1517671366",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6777785,
+    "lat": 3.7466298,
+    "elevasi_mdpl": 4.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6778724,
+     3.7470415
+    ]
+   },
+   "properties": {
+    "osm_id": "way/1517671367",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6778724,
+    "lat": 3.7470415,
+    "elevasi_mdpl": 4.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6779658,
+     3.7474534
+    ]
+   },
+   "properties": {
+    "osm_id": "way/1517671368",
+    "osm_type": "way",
+    "name": "",
+    "kategori": "storage_tank",
+    "lon": 98.6779658,
+    "lat": 3.7474534,
+    "elevasi_mdpl": 4.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.33546,
+     3.7161579
+    ]
+   },
+   "properties": {
+    "osm_id": "relation/8593713",
+    "osm_type": "relation",
+    "name": "Sei Wampu",
+    "kategori": "natural_water",
+    "lon": 98.33546,
+    "lat": 3.7161579,
+    "elevasi_mdpl": 13.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6063429,
+     3.6501259
+    ]
+   },
+   "properties": {
+    "osm_id": "relation/9543924",
+    "osm_type": "relation",
+    "name": "Sei Belawan",
+    "kategori": "natural_water",
+    "lon": 98.6063429,
+    "lat": 3.6501259,
+    "elevasi_mdpl": 20.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.4409728,
+     3.5732286
+    ]
+   },
+   "properties": {
+    "osm_id": "relation/9643625",
+    "osm_type": "relation",
+    "name": "Sei Bingai",
+    "kategori": "natural_water",
+    "lon": 98.4409728,
+    "lat": 3.5732286,
+    "elevasi_mdpl": 46.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6597218,
+     3.7273512
+    ]
+   },
+   "properties": {
+    "osm_id": "relation/10369190",
+    "osm_type": "relation",
+    "name": "Danau Siombak",
+    "kategori": "natural_water",
+    "lon": 98.6597218,
+    "lat": 3.7273512,
+    "elevasi_mdpl": 1.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6385721,
+     3.6976386
+    ]
+   },
+   "properties": {
+    "osm_id": "relation/10374614",
+    "osm_type": "relation",
+    "name": "Sei Berderak",
+    "kategori": "natural_water",
+    "lon": 98.6385721,
+    "lat": 3.6976386,
+    "elevasi_mdpl": 6.0
+   }
+  }
+ ]
+}

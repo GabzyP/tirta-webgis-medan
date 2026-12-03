@@ -1,0 +1,408 @@
+/* TIRTA — Gaya untuk halaman Evaluasi Kualitas (evaluasi.html) & Data/Dokumentasi (dokumentasi.html).
+   Memakai design token dari style.css. */
+
+/* ---------------- Baris Kartu Metrik Atas (4 Kartu) ---------------- */
+.kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.kpi-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-card);
+  padding: 18px 20px;
+  box-shadow: var(--shadow);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.kpi-label {
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--text-muted);
+}
+
+.kpi-value {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+  font-size: 1.7rem;
+  font-weight: 800;
+  color: var(--text);
+  line-height: 1.15;
+}
+
+.kpi-sub {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+/* ---------------- Grid Dua Kolom ---------------- */
+.two-col {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+  align-items: start;
+}
+
+/* ---------------- Kartu Metrik Detail ---------------- */
+.kartu-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 16px;
+}
+
+.kartu-metrik {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 16px 18px;
+}
+
+.kartu-metrik h3 {
+  margin: 0 0 10px;
+  font-size: 0.95rem;
+  color: var(--text);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.metrik-baris {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 6px 0;
+  border-bottom: 1px dashed var(--border);
+  font-size: 0.85rem;
+}
+
+.metrik-baris:last-child { border-bottom: none; }
+.metrik-baris .m-label { color: var(--text-muted); }
+.metrik-baris .m-nilai {
+  color: var(--text);
+  font-weight: 700;
+  font-family: var(--font-mono);
+  text-align: right;
+}
+
+.metrik-catatan {
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  line-height: 1.5;
+  margin-top: 8px;
+}
+
+/* ---------------- Lencana Status ---------------- */
+.lencana {
+  display: inline-block;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  padding: 3px 9px;
+  border-radius: var(--radius-pill);
+  white-space: nowrap;
+}
+
+.lencana.lulus { background: var(--success-bg); color: var(--success); border: 1px solid var(--success-border); }
+.lencana.gagal { background: var(--danger-bg); color: var(--danger); border: 1px solid var(--danger-border); }
+.lencana.peringatan { background: var(--warning-bg); color: var(--warning); border: 1px solid var(--warning-border); }
+.lencana.netral { background: var(--primary-soft); color: var(--primary); border: 1px solid #bae6fd; }
+
+/* ---------------- Tabel Umum & Matriks Konfusi ---------------- */
+.tabel-umum {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.84rem;
+  margin: 6px 0;
+}
+
+.tabel-umum th, .tabel-umum td {
+  border: 1px solid var(--border);
+  padding: 8px 10px;
+  text-align: left;
+  color: var(--text);
+}
+
+.tabel-umum th {
+  background: var(--surface);
+  color: var(--text-muted);
+  font-weight: 700;
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+.tabel-umum td.angka, .tabel-umum th.angka {
+  text-align: right;
+  font-family: var(--font-mono);
+}
+
+.tabel-umum tbody tr:hover td { background: #f1f5f9; }
+
+.tabel-matriks td.sel {
+  text-align: center;
+  font-family: var(--font-mono);
+  font-weight: 700;
+}
+
+.tabel-matriks td.diag {
+  background: var(--success-bg);
+  color: var(--success);
+}
+
+.tabel-matriks td.salah {
+  background: var(--danger-bg);
+  color: var(--danger);
+}
+
+.tabel-atribut tbody tr.klik-baris { cursor: pointer; }
+.tabel-atribut tbody tr.klik-baris:hover td {
+  background: var(--primary-soft);
+}
+
+/* ---------------- Grafik Canvas di Evaluasi ---------------- */
+.eval-canvas {
+  width: 100%;
+  height: 210px;
+  display: block;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  margin: 10px 0;
+}
+
+.mini-stats {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+  margin: 10px 0;
+}
+
+.mini-stat {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 10px 12px;
+}
+
+.mini-stat .ms-lbl {
+  font-size: 0.72rem;
+  color: var(--text-muted);
+  display: block;
+}
+
+.mini-stat .ms-val {
+  font-family: var(--font-mono);
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--primary);
+}
+
+/* ---------------- Batang Skor Audit 7 Dimensi ---------------- */
+.audit-baris {
+  display: grid;
+  grid-template-columns: 145px 1fr 75px;
+  align-items: center;
+  gap: 12px;
+  padding: 8px 0;
+  border-bottom: 1px dashed var(--border);
+  font-size: 0.86rem;
+}
+
+.audit-baris:last-child { border-bottom: none; }
+.audit-nama { color: var(--text); font-weight: 600; text-transform: capitalize; }
+.audit-track {
+  height: 10px;
+  background: var(--surface);
+  border-radius: var(--radius-pill);
+  overflow: hidden;
+  border: 1px solid var(--border);
+}
+.audit-fill { height: 100%; background: linear-gradient(90deg, var(--primary), var(--teal)); }
+.audit-fill.rendah { background: linear-gradient(90deg, var(--danger), #f87171); }
+.audit-skor { text-align: right; font-weight: 700; font-family: var(--font-mono); color: var(--text); }
+
+.audit-total {
+  margin-top: 12px;
+  padding: 14px 18px;
+  background: var(--primary-soft);
+  border: 1px solid #bae6fd;
+  border-radius: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.audit-total strong {
+  font-size: 1.4rem;
+  font-family: var(--font-mono);
+  color: var(--primary);
+}
+
+/* ---------------- Lab Kualitas Interaktif ---------------- */
+.lab-kontrol {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+  margin: 10px 0 14px;
+}
+
+.lab-kontrol select, .filter-input {
+  background: var(--surface);
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 9px 12px;
+  font-size: 0.88rem;
+  font-family: inherit;
+}
+
+.lab-kontrol select:focus, .filter-input:focus {
+  outline: none;
+  border-color: var(--primary);
+}
+
+.btn-lab {
+  background: var(--primary);
+  color: #ffffff;
+  border: 1px solid var(--primary);
+  border-radius: var(--radius-pill);
+  padding: 9px 20px;
+  font-size: 0.86rem;
+  font-weight: 700;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.btn-lab:hover { background: var(--primary-light); }
+
+/* ---------------- Grid Kartu Dataset (Dokumentasi) ---------------- */
+.dataset-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+  gap: 14px;
+  margin-top: 12px;
+}
+
+.dataset-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 14px 16px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.dataset-card-head {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.dataset-num {
+  width: 26px;
+  height: 26px;
+  border-radius: 8px;
+  background: var(--primary-soft);
+  color: var(--primary);
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  font-weight: 800;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+}
+
+.dataset-title {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--text);
+  margin: 0;
+}
+
+.dataset-desc {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  margin: 4px 0 0;
+}
+
+.dataset-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.btn-unduh {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  border-radius: var(--radius-pill);
+  background: var(--card);
+  border: 1px solid var(--border);
+  color: var(--primary);
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.btn-unduh:hover {
+  background: var(--primary);
+  border-color: var(--primary);
+  color: #ffffff;
+}
+
+.format-pill {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 6px;
+  background: var(--card);
+  border: 1px solid var(--border);
+  color: var(--text-muted);
+}
+
+/* ---------------- Footer Halaman ---------------- */
+.halaman-kaki {
+  margin-top: 8px;
+  padding: 18px 22px;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-card);
+  font-size: 0.82rem;
+  color: var(--text-muted);
+  box-shadow: var(--shadow);
+}
+
+/* ---------------- Responsif ---------------- */
+@media (max-width: 1199px) {
+  .kpi-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .two-col { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 767px) {
+  .kpi-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+  .kpi-card { padding: 14px; }
+  .kpi-value { font-size: 1.35rem; }
+  .mini-stats { grid-template-columns: 1fr; }
+  .audit-baris { grid-template-columns: 110px 1fr 62px; font-size: 0.8rem; }
+}

@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TIRTA — WebGIS SDG 6 Kota Medan</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="brand-bar">
+      <div class="brand-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <polygon points="3 6 9 3 15 6 21 3 21 18 15 21 9 18 3 21"></polygon>
+          <line x1="9" y1="3" x2="9" y2="18"></line>
+          <line x1="15" y1="6" x2="15" y2="21"></line>
+        </svg>
+      </div>
+      <div class="brand-text">
+        <h1 class="brand-title">TIRTA</h1>
+        <p class="brand-sub">WebGIS &amp; Evaluasi Kualitas Data Spasial &mdash; SDG 6 Air Bersih Kota Medan</p>
+      </div>
+    </div>
+    <nav class="nav-pills" aria-label="Navigasi halaman">
+      <a href="index.html" class="aktif">Peta WebGIS</a>
+      <a href="evaluasi.html">Evaluasi Kualitas &amp; Lab</a>
+      <a href="dokumentasi.html">Data &amp; Dokumentasi</a>
+    </nav>
+  </div>
+</header>
+
+<main class="page-wrap">
+
+  <!-- ================= KARTU RINGKASAN SPASIAL ================= -->
+  <section class="card summary-bar" aria-label="Ringkasan Spasial">
+    <div class="summary-problem">
+      <span class="badge-sdg">SDG 6 &mdash; Air Bersih dan Sanitasi Layak (Target 6.1)</span>
+      <p>
+        Data jaringan air Kota Medan dari era datum <strong>ID74</strong> (arsip 1990-an) dan
+        pengukuran modern <strong>WGS 84</strong> belum terintegrasi secara terdokumentasi,
+        sehingga posisi dan ketinggian fasilitas tidak andal untuk digabungkan bagi
+        perencanaan layanan air bersih.
+        <span class="petunjuk">
+          Pergeseran datum rata-rata: <strong id="masalah-geser">&mdash;</strong>
+          <span id="masalah-geser-ket">(dihitung dari data fasilitas_id74 saat termuat)</span>
+        </span>
+      </p>
+    </div>
+
+    <div class="chips" id="chips-stat">
+      <div class="chip">
+        <span class="chip-angka" id="chip-fasilitas">&mdash;</span>
+        <span class="chip-label">Fasilitas air</span>
+      </div>
+      <div class="chip">
+        <span class="chip-angka" id="chip-jalur">&mdash;</span>
+        <span class="chip-label">Panjang jalur (km)</span>
+      </div>
+      <div class="chip">
+        <span class="chip-angka" id="chip-elevasi">&mdash;</span>
+        <span class="chip-label">Rentang elevasi (m dpl)</span>
+      </div>
+      <div class="chip">
+        <span class="chip-angka" id="chip-geser">&mdash;</span>
+        <span class="chip-label">Rata-rata geser datum (m)</span>
+      </div>
+      <div class="chip">
+        <span class="chip-angka" id="chip-layer">&mdash;</span>
+        <span class="chip-label">Layer data termuat</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= BADAN DUA KOLOM: PETA + DIREKTORI ================= -->
+  <section class="map-workspace" aria-label="Peta Interaktif dan Direktori Fasilitas">
+
+    <div class="map-column">
+      <div class="mode-bar">
+        <div class="mode-pills">
+          <button id="btn-eksplorasi" class="btn-mode aktif" type="button">Eksplorasi</button>
+          <button id="btn-ukur" class="btn-mode" type="button">Ukur Jarak</button>
+          <button id="btn-lokasi" class="btn-mode" type="button">Lokasi Saya</button>
+          <button id="btn-hapus-ukur" class="btn-mode" type="button">Reset Ukur</button>
+        </div>
+        <p id="info-ukur" class="petunjuk">
+          Aktifkan &ldquo;Ukur Jarak&rdquo;, lalu klik titik-titik di peta untuk mengukur.
+        </p>
+      </div>
+
+      <div class="map-card">
+        <div id="map"></div>
+        <div id="status-data" class="status-data">Memuat data&hellip;</div>
+      </div>
+    </div>
+
+    <aside class="directory-column">
+      <div class="card dir-card">
+        <h2>
+          <span>Direktori Fasilitas</span>
+          <span id="hasil-cari" class="count-pill">Memuat&hellip;</span>
+        </h2>
+        <input type="search" id="cari" placeholder="Cari nama fasilitas&hellip;" autocomplete="off">
+        <div id="filter-kategori" class="filter-list">
+          <p class="petunjuk">Memuat data fasilitas&hellip;</p>
+        </div>
+        <ul id="daftar-fasilitas" class="daftar">
+          <li class="petunjuk">Memuat data fasilitas&hellip;</li>
+        </ul>
+      </div>
+
+      <div class="card dir-card">
+        <h2>Layer Tematik &amp; Sumber Data</h2>
+        <ul class="layer-list" id="layer-tematik-list">
+          <li class="layer-item">
+            <label><input type="checkbox" data-layer-key="fasilitas" checked> Fasilitas Air Bersih</label>
+            <span class="geom-badge">Point</span>
+          </li>
+          <li class="layer-item">
+            <label><input type="checkbox" data-layer-key="jalur" checked> Jalur Pemodelan (OSRM)</label>
+            <span class="geom-badge">Line</span>
+          </li>
+          <li class="layer-item">
+            <label><input type="checkbox" data-layer-key="batas" checked> Batas Kota Medan</label>
+            <span class="geom-badge">Polygon</span>
+          </li>
+          <li class="layer-item">
+            <label><input type="checkbox" data-layer-key="sungai" checked> Sungai</label>
+            <span class="geom-badge">Line</span>
+          </li>
+          <li class="layer-item">
+            <label><input type="checkbox" data-layer-key="kecamatan"> Kecamatan</label>
+            <span class="geom-badge">Polygon</span>
+          </li>
+          <li class="layer-item">
+            <label><input type="checkbox" data-layer-key="tutupan"> Tutupan Lahan</label>
+            <span class="geom-badge">Polygon</span>
+          </li>
+          <li class="layer-item">
+            <label><input type="checkbox" data-layer-key="validasi"> Titik Validasi Klasifikasi</label>
+            <span class="geom-badge">Point</span>
+          </li>
+        </ul>
+      </div>
+    </aside>
+
+  </section>
+
+  <!-- ================= PANEL DETAIL (GRID DUA KOLOM) ================= -->
+  <section class="detail-grid" aria-label="Analisis, Masalah, dan Evaluasi Kualitas">
+
+    <!-- Identifikasi Masalah & Rencana Metode -->
+    <article class="card">
+      <h2>Identifikasi Masalah &amp; Rencana Metode</h2>
+
+      <h3>Gejala yang Teramati</h3>
+      <ul class="daftar-gejala">
+        <li>Peta jaringan pipa lama tidak cocok dengan posisi hasil pengukuran GPS di lapangan.</li>
+        <li>Data fasilitas air tersebar dari berbagai sumber dengan datum dan format yang berbeda-beda.</li>
+        <li>Ketinggian titik-titik jaringan untuk analisis tekanan air belum terpetakan secara andal.</li>
+      </ul>
+
+      <h3>Kerangka 5W + 1H + Where</h3>
+      <table class="tabel-lab">
+        <tr><th>What</th><td>Integrasi data jaringan air bersih yang berasal dari datum berbeda (ID74 dan WGS 84) ke satu referensi terpadu.</td></tr>
+        <tr><th>Who</th><td>Penduduk wilayah layanan PDAM Tirtanadi, operator jaringan, dan Pemerintah Kota Medan sebagai perencana layanan.</td></tr>
+        <tr><th>Where</th><td>Kota Medan dan lingkar metropolitan Sunggal&ndash;Delitua.</td></tr>
+        <tr><th>When</th><td>Arsip jaringan era 1990-an dibandingkan dengan data pengukuran dan citra 2021&ndash;2026.</td></tr>
+        <tr><th>Why</th><td>Perbedaan datum ID74 vs WGS 84 dan ellipsoid acuannya menimbulkan pergeseran posisi sistematis, ditambah sumber data yang tidak harmonis.</td></tr>
+        <tr><th>How</th><td>Transformasi Helmert 7-parameter resmi BIG (EPSG:1833) dan harmonisasi multi-sumber di QGIS/WebGIS, lalu diuji kualitasnya secara terdokumentasi.</td></tr>
+      </table>
+
+      <h3>Pertanyaan Spasial</h3>
+      <ol class="daftar-tanya">
+        <li><span class="q-kode">Q1</span> Seberapa besar pergeseran datum ID74 &rarr; WGS 84 di Medan, dan apakah polanya sistematis (bias datum) atau acak?
+          <span class="q-metode">Transformasi Datum &middot; Uji Posisi</span></li>
+        <li><span class="q-kode">Q2</span> Bagaimana sebaran fasilitas air bersih terhadap sungai dan tutupan lahan di sekitarnya?
+          <span class="q-metode">Overlay / Intersect</span></li>
+        <li><span class="q-kode">Q3</span> Sejauh mana cakupan radius layanan fasilitas air bersih menjangkau kawasan permukiman?
+          <span class="q-metode">Buffer &amp; Proximity</span></li>
+        <li><span class="q-kode">Q4</span> Bagaimana profil elevasi sepanjang jalur jaringan, dan apa artinya bagi tekanan gravitasi aliran air?
+          <span class="q-metode">Analisis Jaringan + DEM</span></li>
+      </ol>
+
+      <h3>Wilayah &amp; Unit Analisis</h3>
+      <p>
+        Wilayah kajian: <strong>Kota Medan</strong> dan lingkar Sunggal&ndash;Delitua.
+        Unit analisis: <strong>kelurahan/kecamatan</strong>.
+        Skala induk 1:50.000, skala detail 1:25.000.
+      </p>
+
+      <h3>Rencana Metode</h3>
+      <div class="metode-grid">
+        <div class="kartu metode">
+          <h4>Buffer &amp; Proximity</h4>
+          <p>Menjawab Q3 &mdash; radius jangkauan layanan tiap fasilitas dan kedekatannya dengan permukiman serta sungai.</p>
+        </div>
+        <div class="kartu metode">
+          <h4>Overlay / Intersect</h4>
+          <p>Menjawab Q2 &mdash; menumpangsusunkan fasilitas dengan sungai, batas wilayah, dan tutupan lahan.</p>
+        </div>
+        <div class="kartu metode">
+          <h4>Analisis Jaringan</h4>
+          <p>Menjawab Q4 &mdash; menelusuri jalur antar fasilitas dan membaca profil elevasinya dari DEM untuk tekanan gravitasi.</p>
+        </div>
+        <div class="kartu metode">
+          <h4>Transformasi Datum</h4>
+          <p>Menjawab Q1 &mdash; memindahkan arsip ID74 ke WGS 84 dengan Helmert 7-parameter BIG (EPSG:1833) dan mengukur pergeserannya.</p>
+        </div>
+      </div>
+    </article>
+
+    <!-- Evaluasi Kualitas Ringkas -->
+    <article class="card">
+      <h2>Evaluasi Kualitas Data</h2>
+      <p class="petunjuk">
+        Metrik pada panel ini <strong>dihitung oleh skrip dari data uji independen</strong>
+        (ESA WorldCover 2021 &amp; SRTM90) dan disimpan di
+        <code>data/hasil_kualitas.json</code> &mdash; satu-satunya sumber angka kualitas proyek ini.
+      </p>
+      <div id="kualitas-isi" style="margin-top:12px;">
+        <p class="belum-tersedia">Hasil uji kualitas sedang dihitung dari data uji independen &mdash; belum tersedia.</p>
+      </div>
+      <p style="margin-top:14px;">
+        <a href="evaluasi.html">Buka halaman Evaluasi Kualitas &amp; Lab lengkap &rarr;</a>
+      </p>
+    </article>
+
+    <!-- Footer Sumber Data & Keterbatasan -->
+    <footer class="card card-full sumber">
+      <h2>Sumber Data &amp; Keterbatasan</h2>
+      <ul>
+        <li>OpenStreetMap (via Overpass API) &mdash; fasilitas air, batas kota, kecamatan, sungai, tutupan lahan</li>
+        <li>OSRM &mdash; jalur pemodelan mengikuti jaringan jalan</li>
+        <li>BIG &mdash; parameter transformasi EPSG:1833, kecamatan RBI, rujukan wilayah &amp; DEMNAS</li>
+        <li>Copernicus DEM &amp; SRTM90 &mdash; elevasi fasilitas dan uji konsistensi vertikal</li>
+        <li>ESA WorldCover 2021 &mdash; referensi independen uji klasifikasi tutupan lahan</li>
+      </ul>
+      <p class="keterbatasan">
+        <strong>Keterbatasan:</strong> jalur pada peta ini adalah <em>pemodelan</em> mengikuti
+        jaringan jalan, <strong>bukan data resmi PDAM Tirtanadi</strong>. Referensi uji klasifikasi
+        berasal dari ESA WorldCover 2021, bukan survei lapangan.
+      </p>
+      <p class="atribusi">&copy; Kontributor OpenStreetMap &middot; TIRTA &mdash; Proyek SIG Web SDG 6, Universitas Sumatera Utara</p>
+    </footer>
+
+  </section>
+
+</main>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

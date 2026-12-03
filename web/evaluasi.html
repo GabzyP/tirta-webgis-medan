@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TIRTA — Evaluasi Kualitas Data</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/halaman.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="brand-bar">
+      <div class="brand-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <polygon points="3 6 9 3 15 6 21 3 21 18 15 21 9 18 3 21"></polygon>
+          <line x1="9" y1="3" x2="9" y2="18"></line>
+          <line x1="15" y1="6" x2="15" y2="21"></line>
+        </svg>
+      </div>
+      <div class="brand-text">
+        <h1 class="brand-title">TIRTA</h1>
+        <p class="brand-sub">WebGIS &amp; Evaluasi Kualitas Data Spasial &mdash; SDG 6 Air Bersih Kota Medan</p>
+      </div>
+    </div>
+    <nav class="nav-pills" aria-label="Navigasi halaman">
+      <a href="index.html">Peta WebGIS</a>
+      <a href="evaluasi.html" class="aktif">Evaluasi Kualitas &amp; Lab</a>
+      <a href="dokumentasi.html">Data &amp; Dokumentasi</a>
+    </nav>
+  </div>
+</header>
+
+<main class="page-wrap">
+
+  <!-- ================= PENGANTAR ================= -->
+  <section class="card">
+    <h2>Evaluasi Kualitas Data</h2>
+    <p>
+      Halaman ini menampilkan hasil evaluasi kualitas dataset TIRTA apa adanya dari
+      berkas <code>data/hasil_kualitas.json</code> &mdash; satu-satunya sumber angka
+      kualitas proyek ini. Seluruh metrik dihitung oleh skrip dari data uji, lalu
+      dibaca dan ditampilkan di sini saat halaman dimuat; tidak ada angka yang
+      ditulis tangan ke halaman ini.
+    </p>
+    <p id="ev-meta" class="petunjuk">Memuat hasil evaluasi&hellip;</p>
+  </section>
+
+  <!-- ================= BARIS EMPAT KARTU METRIK ================= -->
+  <section class="kpi-grid" aria-label="Ringkasan Metrik Kualitas">
+    <div class="kpi-card">
+      <span class="kpi-label">Akurasi Klasifikasi</span>
+      <span class="kpi-value" id="kpi-kla-val">&mdash;</span>
+      <span class="kpi-sub" id="kpi-kla-sub">Memuat&hellip;</span>
+    </div>
+    <div class="kpi-card">
+      <span class="kpi-label">Kelengkapan Wajib</span>
+      <span class="kpi-value" id="kpi-kel-val">&mdash;</span>
+      <span class="kpi-sub" id="kpi-kel-sub">Memuat&hellip;</span>
+    </div>
+    <div class="kpi-card">
+      <span class="kpi-label">Konsistensi Vertikal DEM</span>
+      <span class="kpi-value" id="kpi-ver-val">&mdash;</span>
+      <span class="kpi-sub" id="kpi-ver-sub">Memuat&hellip;</span>
+    </div>
+    <div class="kpi-card">
+      <span class="kpi-label">Audit 7 Dimensi</span>
+      <span class="kpi-value" id="kpi-aud-val">&mdash;</span>
+      <span class="kpi-sub" id="kpi-aud-sub">Memuat&hellip;</span>
+    </div>
+  </section>
+
+  <!-- ================= DUA KOLOM: UJI POSISI & MATRIKS KONFUSI ================= -->
+  <section class="two-col" aria-label="Uji Posisi dan Matriks Konfusi">
+
+    <article class="card">
+      <h2>Uji Posisi &amp; Konsistensi Datum (ID74 &rarr; WGS 84)</h2>
+      <p class="petunjuk">
+        Sebaran pergeseran 2D (&Delta;E, &Delta;N) dan residu <em>round-trip</em> per fasilitas
+        dari <code>data/fasilitas_id74.geojson</code> dan <code>hasil_kualitas.json</code>.
+        Proyek ini tidak memiliki CE90 dari titik kontrol lapangan independen.
+      </p>
+      <div id="ev-posisi-stats" class="mini-stats"></div>
+      <canvas id="ev-scatter-datum" class="eval-canvas"></canvas>
+      <p id="ev-scatter-info" class="petunjuk">Memuat sebaran pergeseran datum&hellip;</p>
+      <div id="ev-posisi-tabel" class="tabel-scroll" style="margin-top:10px;">
+        <p class="belum-tersedia">Memuat tabel titik uji datum&hellip;</p>
+      </div>
+    </article>
+
+    <article class="card">
+      <h2>Klasifikasi Tutupan Lahan &mdash; Matriks Konfusi &amp; Kappa</h2>
+      <p class="petunjuk">
+        Baris = kelas prediksi dari poligon OpenStreetMap; kolom = kelas referensi
+        independen dari ESA WorldCover. Sel diagonal (hijau) adalah titik yang
+        prediksinya cocok dengan referensi.
+      </p>
+      <div id="ev-matriks">
+        <p class="belum-tersedia">Matriks konfusi belum tersedia.</p>
+      </div>
+      <div id="ev-klasifikasi-angka" style="margin-top:10px;"></div>
+      <h3>Grafik Producer&rsquo;s vs User&rsquo;s Accuracy</h3>
+      <canvas id="ev-bar-paua" class="eval-canvas"></canvas>
+    </article>
+
+  </section>
+
+  <!-- ================= GERBANG & METRIK PER BAGIAN ================= -->
+  <section class="two-col">
+    <article class="card">
+      <h2>Ringkasan Gerbang Kualitas</h2>
+      <div id="ev-gerbang">
+        <p class="belum-tersedia">Hasil uji kualitas belum tersedia.</p>
+      </div>
+    </article>
+
+    <article class="card">
+      <h2>Audit 7 Dimensi Kualitas</h2>
+      <div id="ev-audit">
+        <p class="belum-tersedia">Audit 7 dimensi belum tersedia.</p>
+      </div>
+    </article>
+  </section>
+
+  <section class="card">
+    <h2>Metrik Rinci per Bagian</h2>
+    <div class="kartu-grid" id="ev-kartu">
+      <p class="belum-tersedia">Hasil uji kualitas belum tersedia.</p>
+    </div>
+  </section>
+
+  <!-- ================= INTERPRETASI & TINDAKAN ================= -->
+  <section class="card">
+    <h2>Interpretasi &amp; Tindakan</h2>
+    <p>
+      <strong>Apa yang tidak lulus &mdash; dan apa yang lulus.</strong> Gerbang yang
+      tidak terpenuhi pada evaluasi ini adalah gerbang <em>klasifikasi tutupan
+      lahan</em>: keandalan poligon tutupan lahan OpenStreetMap ketika diuji
+      terhadap referensi independen ESA WorldCover. Uji itu menilai layer
+      konteks pihak ketiga &mdash; ia <strong>bukan</strong> uji atas dataset inti
+      proyek ini. Dataset inti TIRTA &mdash; titik fasilitas air dan jalur
+      pemodelan &mdash; lulus gerbang yang relevan untuknya: kelengkapan properti
+      wajib, keunikan identitas, konsistensi transformasi datum, dan konsistensi
+      vertikal antar-sumber DEM, sebagaimana ditunjukkan kartu-kartu metrik di
+      atas.
+    </p>
+    <p>
+      <strong>Pola kesalahan dan penyebab yang masuk akal.</strong> Ketidakcocokan
+      klasifikasi terkonsentrasi pada kelas Vegetasi: sebagian titik yang
+      diprediksi sebagai badan air &amp; lahan terbuka ternyata berlabel vegetasi
+      pada referensi. Penyebab yang masuk akal: (i) poligon
+      <em>landuse</em>/<em>natural</em> OpenStreetMap digambar kasar dan tidak
+      selalu mutakhir; (ii) perbedaan tahun antara referensi WorldCover dan
+      perolehan data OSM, sehingga perubahan tutupan lahan yang nyata ikut
+      terbaca sebagai ketidaksepakatan; (iii) vegetasi dan mangrove pesisir Medan
+      yang pada poligon OSM kerap tercatat sebagai lahan terbuka atau badan air.
+      Referensi WorldCover sendiri adalah produk klasifikasi global &mdash;
+      independen dari OSM, tetapi bukan survei lapangan.
+    </p>
+    <p>
+      <strong>Tindakan yang diambil.</strong> Sesuai prinsip evaluasi kualitas
+      data, hasil di bawah ambang <strong>didiagnosis dan ditindaklanjuti, bukan
+      diutak-atik</strong>:
+    </p>
+    <ol>
+      <li>Tutupan lahan OpenStreetMap <strong>diturunkan statusnya menjadi layer
+        konteks saja</strong> di aplikasi web &mdash; tidak dipakai sebagai dasar
+        analisis apa pun dalam proyek ini, dan statusnya dinyatakan terbuka.</li>
+      <li>Temuan dilaporkan apa adanya: matriks konfusi, akurasi keseluruhan,
+        akurasi produsen/pengguna, dan Kappa pada halaman ini adalah angka hasil
+        perhitungan pertama dan satu-satunya.</li>
+      <li><strong>Titik uji dan label tidak diubah setelah hasil diketahui.</strong>
+        Tidak ada titik yang digeser, dibuang, atau dilabeli ulang untuk menaikkan
+        nilai; berkas titik validasi dan berkas hasil kualitas adalah berkas asli
+        hasil perhitungan.</li>
+      <li>Perbaikan yang benar &mdash; bila dikerjakan &mdash; adalah mengganti
+        sumber tutupan lahan (misalnya klasifikasi terbimbing dari citra dengan
+        sampel lapangan) sebagai pekerjaan terpisah dengan uji baru, bukan
+        menyunting uji yang sudah berjalan.</li>
+    </ol>
+  </section>
+
+  <!-- ================= LAB KUALITAS INTERAKTIF ================= -->
+  <section class="card">
+    <h2>Lab Kualitas Data</h2>
+    <p>
+      Ruang eksplorasi kualitas dataset proyek ini. Berbeda dengan panel hasil di
+      atas (yang membaca berkas hasil perhitungan skrip), lab ini
+      <strong>menghitung langsung dari berkas data</strong> yang Anda pilih saat
+      tombol dijalankan &mdash; hasilnya dapat berbeda dari berkas hasil bila data
+      telah berubah sejak perhitungan terakhir.
+    </p>
+
+    <h3>Pilih Dataset</h3>
+    <div class="lab-kontrol">
+      <select id="lab-dataset">
+        <option value="fasilitas">Fasilitas Air</option>
+        <option value="jalur">Jalur Pemodelan</option>
+        <option value="validasi">Titik Validasi Klasifikasi</option>
+        <option value="tutupan">Tutupan Lahan</option>
+      </select>
+      <button id="lab-uji" class="btn-lab" type="button">Jalankan Uji Cacat</button>
+    </div>
+
+    <h3>Eksplorasi Dataset</h3>
+    <div id="lab-eksplorasi">
+      <p class="petunjuk">Memuat dataset&hellip;</p>
+    </div>
+
+    <h3>Hasil Uji Cacat</h3>
+    <div id="lab-hasil-uji">
+      <p class="petunjuk">Pilih dataset, lalu klik &ldquo;Jalankan Uji Cacat&rdquo;.</p>
+    </div>
+  </section>
+
+  <footer class="halaman-kaki">
+    TIRTA &mdash; Proyek SIG Web SDG 6, Universitas Sumatera Utara. Angka pada
+    halaman ini dibaca dari <code>data/hasil_kualitas.json</code> dan berkas data
+    proyek saat halaman dimuat.
+  </footer>
+
+</main>
+
+<script src="js/evaluasi.js"></script>
+</body>
+</html>

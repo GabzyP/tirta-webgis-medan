@@ -1,0 +1,3533 @@
+{
+ "proyek": "TIRTA — Transformasi, Integrasi, dan Referensi Terpadu Air Bersih Kota Medan (SDG 6)",
+ "tahap": "Tahap 3 — Evaluasi Kualitas Data (Sub-CPMK 8)",
+ "dihitung_oleh": "scripts/hitung_kualitas.py (semua angka dihitung dari data, bukan ditulis tangan)",
+ "ambang_materi": {
+  "overall_accuracy_persen": 85,
+  "cohen_kappa": 0.8,
+  "kelengkapan_persen": 95,
+  "error_topologi": 0,
+  "rumus_ce90": "CE90 = 1,5175 x RMSE_2D"
+ },
+ "kelengkapan": {
+  "status": "terhitung",
+  "sumber_data": "data/fasilitas_air.geojson (OpenStreetMap via Overpass API)",
+  "total_fitur": 558,
+  "fitur_dengan_name_terisi": 51,
+  "persen_name_terisi": 9.14,
+  "properti_wajib": [
+   "osm_id",
+   "kategori",
+   "lon",
+   "lat"
+  ],
+  "persen_properti_wajib_terisi": 100.0,
+  "jumlah_per_kategori": {
+   "water_tower": 5,
+   "drinking_water": 3,
+   "reservoir_covered": 4,
+   "water_works": 1,
+   "natural_water": 44,
+   "storage_tank": 500,
+   "water_utility": 1
+  },
+  "ambang_kelengkapan_persen": 95,
+  "lulus_ambang": true,
+  "catatan": "name kosong apa adanya dari OSM (umum untuk reservoir_covered) — dicatat, tidak diisi karangan."
+ },
+ "keunikan": {
+  "status": "terhitung",
+  "total_fitur": 558,
+  "osm_id_unik": 558,
+  "osm_id_duplikat": 0,
+  "lulus": true
+ },
+ "konsistensi_topologi": {
+  "status": "terhitung",
+  "bbox_wilayah_kajian": {
+   "lat_min": 3.3,
+   "lat_max": 3.85,
+   "lon_min": 98.4,
+   "lon_max": 99.0
+  },
+  "titik_di_luar_bbox": [
+   "relation/8593713"
+  ],
+  "jumlah_titik_di_luar_bbox": 1,
+  "segmen_rute_dicek": 1567,
+  "segmen_rute_rusak": 0,
+  "error_topologi": 1,
+  "ambang_error_topologi": 0,
+  "lulus_ambang": false,
+  "catatan": "Error topologi di sini = titik di luar bbox wilayah kajian Medan metropolitan (kajian diperluas mengikuti pengayaan dataset) + segmen rute nol/rusak; ambang materi = 0."
+ },
+ "uji_posisi": {
+  "status": "terhitung",
+  "jenis": "konsistensi round-trip transformasi datum ID74 <-> WGS 84",
+  "sumber_data": "data/uji_posisi.csv (agent geodesi)",
+  "jumlah_titik": 558,
+  "geser_datum_2d_mean_m": 28.447,
+  "geser_datum_2d_min_m": 28.377,
+  "geser_datum_2d_max_m": 28.486,
+  "residu_roundtrip_mean_m": 4e-06,
+  "residu_roundtrip_maks_m": 4e-06,
+  "catatan": "Residu round-trip ~0 membuktikan transformasi bolak-balik konsisten secara numerik. Ini BUKAN akurasi posisi: belum ada titik kontrol independen (GCP/citra) untuk RMSE/CE90 posisi, jadi akurasi posisi independen statusnya tetap belum tersedia dan tidak dikarang.",
+  "akurasi_posisi_independen": "belum tersedia"
+ },
+ "konsistensi_vertikal": {
+  "status": "terhitung",
+  "label": "KONSISTENSI VERTIKAL ANTAR-SUMBER DEM — selisih elevasi Copernicus/Open-Meteo vs SRTM90 pada titik yang sama. Ini BUKAN akurasi absolut terhadap titik kontrol lapangan.",
+  "sumber_pembanding": "SRTM90 via OpenTopodata API (api.opentopodata.org/v1/srtm90m)",
+  "jumlah_titik_terbanding": 558,
+  "titik_gagal_terbaca": 0,
+  "mean_selisih_m": 0.143,
+  "rmse_selisih_m": 1.866,
+  "selisih_maks_abs_m": 14.0,
+  "rincian": [
+   {
+    "osm_id": "node/3226574159",
+    "elevasi_sumber_mdpl": 32.0,
+    "elevasi_srtm90_mdpl": 30.0,
+    "selisih_m": 2.0
+   },
+   {
+    "osm_id": "node/3229825528",
+    "elevasi_sumber_mdpl": 23.0,
+    "elevasi_srtm90_mdpl": 20.0,
+    "selisih_m": 3.0
+   },
+   {
+    "osm_id": "node/5344544523",
+    "elevasi_sumber_mdpl": 77.0,
+    "elevasi_srtm90_mdpl": 79.0,
+    "selisih_m": -2.0
+   },
+   {
+    "osm_id": "node/12299689796",
+    "elevasi_sumber_mdpl": 31.0,
+    "elevasi_srtm90_mdpl": 29.0,
+    "selisih_m": 2.0
+   },
+   {
+    "osm_id": "node/12299713775",
+    "elevasi_sumber_mdpl": 31.0,
+    "elevasi_srtm90_mdpl": 28.0,
+    "selisih_m": 3.0
+   },
+   {
+    "osm_id": "way/289693004",
+    "elevasi_sumber_mdpl": 31.0,
+    "elevasi_srtm90_mdpl": 30.0,
+    "selisih_m": 1.0
+   },
+   {
+    "osm_id": "way/867621618",
+    "elevasi_sumber_mdpl": 34.0,
+    "elevasi_srtm90_mdpl": 33.0,
+    "selisih_m": 1.0
+   },
+   {
+    "osm_id": "way/867621619",
+    "elevasi_sumber_mdpl": 34.0,
+    "elevasi_srtm90_mdpl": 33.0,
+    "selisih_m": 1.0
+   },
+   {
+    "osm_id": "way/867621658",
+    "elevasi_sumber_mdpl": 34.0,
+    "elevasi_srtm90_mdpl": 32.0,
+    "selisih_m": 2.0
+   },
+   {
+    "osm_id": "way/868045725",
+    "elevasi_sumber_mdpl": 18.0,
+    "elevasi_srtm90_mdpl": 17.0,
+    "selisih_m": 1.0
+   },
+   {
+    "osm_id": "node/4969673316",
+    "elevasi_sumber_mdpl": 38.0,
+    "elevasi_srtm90_mdpl": 42.0,
+    "selisih_m": -4.0
+   },
+   {
+    "osm_id": "node/9613412104",
+    "elevasi_sumber_mdpl": 5.0,
+    "elevasi_srtm90_mdpl": 5.0,
+    "selisih_m": 0.0
+   },
+   {
+    "osm_id": "node/13063091301",
+    "elevasi_sumber_mdpl": 6.0,
+    "elevasi_srtm90_mdpl": 8.0,
+    "selisih_m": -2.0
+   },
+   {
+    "osm_id": "way/60137194",
+    "elevasi_sumber_mdpl": 1.0,
+    "elevasi_srtm90_mdpl": 2.0,
+    "selisih_m": -1.0
+   },
+   {
+    "osm_id": "way/60146386",
+    "elevasi_sumber_mdpl": 5.0,
+    "elevasi_srtm90_mdpl": 6.0,
+    "selisih_m": -1.0
+   },
+   {
+    "osm_id": "way/60146387",
+    "elevasi_sumber_mdpl": 5.0,
+    "elevasi_srtm90_mdpl": 5.0,
+    "selisih_m": 0.0
+   },
+   {
+    "osm_id": "way/60146388",
+    "elevasi_sumber_mdpl": 4.0,
+    "elevasi_srtm90_mdpl": 6.0,
+    "selisih_m": -2.0
+   },
+   {
+    "osm_id": "way/60146389",
+    "elevasi_sumber_mdpl": 4.0,
+    "elevasi_srtm90_mdpl": 6.0,
+    "selisih_m": -2.0
+   },
+   {
+    "osm_id": "way/60146390",
+    "elevasi_sumber_mdpl": 4.0,
+    "elevasi_srtm90_mdpl": 5.0,
+    "selisih_m": -1.0
+   },
+   {
+    "osm_id": "way/60146391",
+    "elevasi_sumber_mdpl": 5.0,
+    "elevasi_srtm90_mdpl": 6.0,
+    "selisih_m": -1.0
+   },
+   {
+    "osm_id": "way/60146392",
+    "elevasi_sumber_mdpl": 3.0,
+    "elevasi_srtm90_mdpl": 4.0,
+    "selisih_m": -1.0
+   },
+   {
+    "osm_id": "way/60146393",
+    "elevasi_sumber_mdpl": 5.0,
+    "elevasi_srtm90_mdpl": 5.0,
+    "selisih_m": 0.0
+   },
+   {
+    "osm_id": "way/60146394",
+    "elevasi_sumber_mdpl": 4.0,
+    "elevasi_srtm90_mdpl": 6.0,
+    "selisih_m": -2.0
+   },
+   {
+    "osm_id": "way/60146395",
+    "elevasi_sumber_mdpl": 3.0,
+    "elevasi_srtm90_mdpl": 5.0,
+    "selisih_m": -2.0
+   },
+   {
+    "osm_id": "way/60146396",
+    "elevasi_sumber_mdpl": 4.0,
+    "elevasi_srtm90_mdpl": 5.0,
+    "selisih_m": -1.0
+   },
+   {
+    "osm_id": "way/60146397",
+    "elevasi_sumber_mdpl": 4.0,
+    "elevasi_srtm90_mdpl": 5.0,
+    "selisih_m": -1.0
+   },
+   {
+    "osm_id": "way/60290215",
+    "elevasi_sumber_mdpl": 4.0,
+    "elevasi_srtm90_mdpl": 3.0,
+    "selisih_m": 1.0
+   },
+   {
+    "osm_id": "way/60672648",
+    "elevasi_sumber_mdpl": 2.0,
+    "elevasi_srtm90_mdpl": 2.0,
+    "selisih_m": 0.0
+   },
+   {
+    "osm_id": "way/60695873",
+    "elevasi_sumber_mdpl": 4.0,
+    "elevasi_srtm90_mdpl": 3.0,
+    "selisih_m": 1.0
+   },
+   {
+    "osm_id": "way/60695874",
+    "elevasi_sumber_mdpl": 3.0,
+    "elevasi_srtm90_mdpl": 3.0,
+    "selisih_m": 0.0
+   },
+   {
+    "osm_id": "way/60695875",
+    "elevasi_sumber_mdpl": 4.0,
+    "elevasi_srtm90_mdpl": 3.0,
+    "selisih_m": 1.0
+   },
+   {
+    "osm_id": "way/60695877",
+    "elevasi_sumber_mdpl": 4.0,
+    "elevasi_srtm90_mdpl": 3.0,
+    "selisih_m": 1.0
+   },
+   {
+    "osm_id": "way/60695878",
+    "elevasi_sumber_mdpl": 3.0,
+    "elevasi_srtm90_mdpl": 3.0,
+    "selisih_m": 0.0
+   },
+   {
+    "osm_id": "way/60695879",
+    "elevasi_sumber_mdpl": 3.0,
+    "elevasi_srtm90_mdpl": 3.0,
+    "selisih_m": 0.0
+   },
+   {
+    "osm_id": "way/60695880",
+    "elevasi_sumber_mdpl": 4.0,
+    "elevasi_srtm90_mdpl": 3.0,
+    "selisih_m": 1.0
+   },
+   {
+    "osm_id": "way/60695881",
+    "elevasi_sumber_mdpl": 3.0,
+    "elevasi_srtm90_mdpl": 3.0,
+    "selisih_m": 0.0
+   },
+   {
+    "osm_id": "way/60695883",
+    "elevasi_sumber_mdpl": 3.0,
+    "elevasi_srtm90_mdpl": 3.0,
+    "selisih_m": 0.0
+   },
+   {
+    "osm_id": "way/60695884",
+    "elevasi_sumber_mdpl": 3.0,
+    "elevasi_srtm90_mdpl": 3.0,
+    "selisih_m": 0.0
+   },
+   {
+    "osm_id": "way/60695885",
+    "elevasi_sumber_mdpl": 3.0,
+    "elevasi_srtm90_mdpl": 3.0,
+    "selisih_m": 0.0
+   },
+   {
+    "osm_id": "way/60767447",
+    "elevasi_sumber_mdpl": 2.0,
+    "elevasi_srtm90_mdpl": 2.0,
+    "selisih_m": 0.0
+   },
+   {
+    "osm_id": "way/61122145",
+    "elevasi_sumber_mdpl": 2.0,
+    "elevasi_srtm90_mdpl": 4.0,
+    "selisih_m": -2.0
+   },
+   {
+    "osm_id": "way/61125746",
+    "elevasi_sumber_mdpl": 11.0,
+    "elevasi_srtm90_mdpl": 7.0,
+    "selisih_m": 4.0
+   },
+   {
+    "osm_id": "way/61125748",
+    "elevasi_sumber_mdpl": 9.0,
+    "elevasi_srtm90_mdpl": 7.0,
+    "selisih_m": 2.0
+   },
+   {
+    "osm_id": "way/61125760",
+    "elevasi_sumber_mdpl": 11.0,
+    "elevasi_srtm90_mdpl": 7.0,
+    "selisih_m": 4.0
+   },
+   {
+    "osm_id": "way/169536813",
+    "elevasi_sumber_mdpl": 5.0,
+    "elevasi_srtm90_mdpl": 10.0,
+    "selisih_m": -5.0
+   },
+   {
+    "osm_id": "way/169536814",
+    "elevasi_sumber_mdpl": 5.0,
+    "elevasi_srtm90_mdpl": 6.0,
+    "selisih_m": -1.0
+   },
+   {
+    "osm_id": "way/169536815",
+    "elevasi_sumber_mdpl": 5.0,
+    "elevasi_srtm90_mdpl": 10.0,
+    "selisih_m": -5.0
+   },
+   {
+    "osm_id": "way/169536816",
+    "elevasi_sumber_mdpl": 5.0,
+    "elevasi_srtm90_mdpl": 11.0,
+    "selisih_m": -6.0
+   },
+   {
+    "osm_id": "way/169536817",
+    "elevasi_sumber_mdpl": 5.0,
+    "elevasi_srtm90_mdpl": 10.0,
+    "selisih_m": -5.0
+   },
+   {
+    "osm_id": "way/169536818",
+    "elevasi_sumber_mdpl": 5.0,
+    "elevasi_srtm90_mdpl": 12.0,
+    "selisih_m": -7.0
+   },
+   {
+    "osm_id": "way/229736528",
+    "elevasi_sumber_mdpl": 45.0,
+    "elevasi_srtm90_mdpl": 46.0,
+    "selisih_m": -1.0
+   },
+   {
+    "osm_id": "way/316839957",
+    "elevasi_sumber_mdpl": 1.0,
+    "elevasi_srtm90_mdpl": 3.0,
+    "selisih_m": -2.0
+   },
+   {
+    "osm_id": "way/316839958",
+    "elevasi_sumber_mdpl": 1.0,
+    "elevasi_srtm90_mdpl": 2.0,
+    "selisih_m": -1.0
+   },
+   {
+    "osm_id": "way/316839959",
+    "elevasi_sumber_mdpl": 1.0,
+    "elevasi_srtm90_mdpl": 2.0,
+    "selisih_m": -1.0
+   },
+   {
+    "osm_id": "way/316839975",
+    "elevasi_sumber_mdpl": 2.0,
+    "elevasi_srtm90_mdpl": 2.0,
+    "selisih_m": 0.0
+   },
+   {
+    "osm_id": "way/316839976",
+    "elevasi_sumber_mdpl": 3.0,
+    "elevasi_srtm90_mdpl": 3.0,
+    "selisih_m": 0.0
+   },
+   {
+    "osm_id": "way/316839977",
+    "elevasi_sumber_mdpl": 1.0,
+    "elevasi_srtm90_mdpl": 3.0,
+    "selisih_m": -2.0
+   },
+   {
+    "osm_id": "way/316839978",
+    "elevasi_sumber_mdpl": 1.0,
+    "elevasi_srtm90_mdpl": 2.0,
+    "selisih_m": -1.0
+   },
+   {
+    "osm_id": "way/316839979",
+    "elevasi_sumber_mdpl": 1.0,
+    "elevasi_srtm90_mdpl": 3.0,
+    "selisih_m": -2.0
+   },
+   {
+    "osm_id": "way/316839980",
+    "elevasi_sumber_mdpl": 2.0,
+    "elevasi_srtm90_mdpl": 3.0,
+    "selisih_m": -1.0
+   },
+   {
+    "osm_id": "way/316839981",
+    "elevasi_sumber_mdpl": 2.0,
+    "elevasi_srtm90_mdpl": 3.0,
+    "selisih_m": -1.0
+   },
+   {
+    "osm_id": "way/316839982",
+    "elevasi_sumber_mdpl": 2.0,
+    "elevasi_srtm90_mdpl": 3.0,
+    "selisih_m": -1.0
+   },
+   {
+    "osm_id": "way/316839983",
+    "elevasi_sumber_mdpl": 2.0,
+    "elevasi_srtm90_mdpl": 3.0,
+    "selisih_m": -1.0
+   },
+   {
+    "osm_id": "way/316839984",
+    "elevasi_sumber_mdpl": 2.0,
+    "elevasi_srtm90_mdpl": 5.0,
+    "selisih_m": -3.0
+   },
+   {
+    "osm_id": "way/316839985",
+    "elevasi_sumber_mdpl": 2.0,
+    "elevasi_srtm90_mdpl": 2.0,
+    "selisih_m": 0.0
+   },
+   {
+    "osm_id": "way/316839987",
+    "elevasi_sumber_mdpl": 2.0,
+    "elevasi_srtm90_mdpl": 3.0,
+    "selisih_m": -1.0
+   },
+   {
+    "osm_id": "way/316839988",
+    "elevasi_sumber_mdpl": 2.0,
+    "elevasi_srtm90_mdpl": 4.0,
+    "selisih_m": -2.0
+   },
+   {
+    "osm_id": "way/316839989",
+    "elevasi_sumber_mdpl": 2.0,
+    "elevasi_srtm90_mdpl": 3.0,
+    "selisih_m": -1.0
+   },
+   {
+    "osm_id": "way/316839990",
+    "elevasi_sumber_mdpl": 2.0,
+    "elevasi_srtm90_mdpl": 3.0,
+    "selisih_m": -1.0
+   },
+   {
+    "osm_id": "way/316839991",
+    "elevasi_sumber_mdpl": 2.0,
+    "elevasi_srtm90_mdpl": 3.0,
+    "selisih_m": -1.0
+   },
+   {
+    "osm_id": "way/427989437",
+    "elevasi_sumber_mdpl": 31.0,
+    "elevasi_srtm90_mdpl": 32.0,
+    "selisih_m": -1.0
+   },
+   {
+    "osm_id": "way/439901284",
+    "elevasi_sumber_mdpl": 3.0,
+    "elevasi_srtm90_mdpl": 3.0,
+    "selisih_m": 0.0
+   },
+   {
+    "osm_id": "way/518352014",
+    "elevasi_sumber_mdpl": 4.0,
+    "elevasi_srtm90_mdpl": 2.0,
+    "selisih_m": 2.0
+   },
+   {
+    "osm_id": "way/518619687",
+    "elevasi_sumber_mdpl": 6.0,
+    "elevasi_srtm90_mdpl": 8.0,
+    "selisih_m": -2.0
+   },
+   {
+    "osm_id": "way/518619688",
+    "elevasi_sumber_mdpl": 6.0,
+    "elevasi_srtm90_mdpl": 8.0,
+    "selisih_m": -2.0
+   },
+   {
+    "osm_id": "way/547967103",
+    "elevasi_sumber_mdpl": 42.0,
+    "elevasi_srtm90_mdpl": 41.0,
+    "selisih_m": 1.0
+   },
+   {
+    "osm_id": "way/547967105",
+    "elevasi_sumber_mdpl": 43.0,
+    "elevasi_srtm90_mdpl": 42.0,
+    "selisih_m": 1.0
+   },
+   {
+    "osm_id": "way/547967107",
+    "elevasi_sumber_mdpl": 41.0,
+    "elevasi_srtm90_mdpl": 41.0,
+    "selisih_m": 0.0
+   },
+   {
+    "osm_id": "way/547967109",
+    "elevasi_sumber_mdpl": 43.0,
+    "elevasi_srtm90_mdpl": 41.0,
+    "selisih_m": 2.0
+   },
+   {
+    "osm_id": "way/547967112",
+    "elevasi_sumber_mdpl": 43.0,
+    "elevasi_srtm90_mdpl": 42.0,
+    "selisih_m": 1.0
+   },
+   {
+    "osm_id": "way/547967114",
+    "elevasi_sumber_mdpl": 43.0,
+    "elevasi_srtm90_mdpl": 41.0,
+    "selisih_m": 2.0
+   },
+   {
+    "osm_id": "way/547967116",
+    "elevasi_sumber_mdpl": 43.0,
+    "elevasi_srtm90_mdpl": 42.0,
+    "selisih_m": 1.0
+   },
+   {
+    "osm_id": "way/547967118",
+    "elevasi_sumber_mdpl": 40.0,
+    "elevasi_srtm90_mdpl": 40.0,
+    "selisih_m": 0.0
+   },
+   {
+    "osm_id": "way/548465443",
+    "elevasi_sumber_mdpl": 48.0,
+    "elevasi_srtm90_mdpl": 46.0,
+    "selisih_m": 2.0
+   },
+   {
+    "osm_id": "way/548465444",
+    "elevasi_sumber_mdpl": 48.0,
+    "elevasi_srtm90_mdpl": 46.0,
+    "selisih_m": 2.0
+   },
+   {
+    "osm_id": "way/549158730",
+    "elevasi_sumber_mdpl": 42.0,
+    "elevasi_srtm90_mdpl": 43.0,
+    "selisih_m": -1.0
+   },
+   {
+    "osm_id": "way/549158731",
+    "elevasi_sumber_mdpl": 42.0,
+    "elevasi_srtm90_mdpl": 44.0,
+    "selisih_m": -2.0
+   },
+   {
+    "osm_id": "way/549158732",
+    "elevasi_sumber_mdpl": 42.0,
+    "elevasi_srtm90_mdpl": 43.0,
+    "selisih_m": -1.0
+   },
+   {
+    "osm_id": "way/549158733",
+    "elevasi_sumber_mdpl": 43.0,
+    "elevasi_srtm90_mdpl": 44.0,
+    "selisih_m": -1.0
+   },
+   {
+    "osm_id": "way/549158734",
+    "elevasi_sumber_mdpl": 41.0,
+    "elevasi_srtm90_mdpl": 43.0,
+    "selisih_m": -2.0
+   },
+   {
+    "osm_id": "way/549158735",
+    "elevasi_sumber_mdpl": 41.0,
+    "elevasi_srtm90_mdpl": 44.0,
+    "selisih_m": -3.0
+   },
+   {
+    "osm_id": "way/549158736",
+    "elevasi_sumber_mdpl": 46.0,
+    "elevasi_srtm90_mdpl": 44.0,
+    "selisih_m": 2.0
+   },
+   {
+    "osm_id": "way/549158737",
+    "elevasi_sumber_mdpl": 41.0,
+    "elevasi_srtm90_mdpl": 43.0,
+    "selisih_m": -2.0
+   },
+   {
+    "osm_id": "way/549158738",
+    "elevasi_sumber_mdpl": 41.0,
+    "elevasi_srtm90_mdpl": 44.0,
+    "selisih_m": -3.0
+   },
+   {
+    "osm_id": "way/549158739",
+    "elevasi_sumber_mdpl": 46.0,
+    "elevasi_srtm90_mdpl": 44.0,
+    "selisih_m": 2.0
+   },
+   {
+    "osm_id": "way/549158740",
+    "elevasi_sumber_mdpl": 41.0,
+    "elevasi_srtm90_mdpl": 43.0,
+    "selisih_m": -2.0
+   },
+   {
+    "osm_id": "way/549158741",
+    "elevasi_sumber_mdpl": 41.0,
+    "elevasi_srtm90_mdpl": 44.0,
+    "selisih_m": -3.0
+   },
+   {
+    "osm_id": "way/549158742",
+    "elevasi_sumber_mdpl": 41.0,
+    "elevasi_srtm90_mdpl": 44.0,
+    "selisih_m": -3.0
+   },
+   {
+    "osm_id": "way/549158743",
+    "elevasi_sumber_mdpl": 46.0,
+    "elevasi_srtm90_mdpl": 44.0,
+    "selisih_m": 2.0
+   },
+   {
+    "osm_id": "way/549161420",
+    "elevasi_sumber_mdpl": 36.0,
+    "elevasi_srtm90_mdpl": 35.0,
+    "selisih_m": 1.0
+   },
+   {
+    "osm_id": "way/549161423",
+    "elevasi_sumber_mdpl": 39.0,
+    "elevasi_srtm90_mdpl": 36.0,
+    "selisih_m": 3.0
+   },
+   {
+    "osm_id": "way/549161425",
+    "elevasi_sumber_mdpl": 39.0,
+    "elevasi_srtm90_mdpl": 36.0,
+    "selisih_m": 3.0
+   },
+   {
+    "osm_id": "way/549161427",
+    "elevasi_sumber_mdpl": 39.0,
+    "elevasi_srtm90_mdpl": 37.0,
+    "selisih_m": 2.0
+   },
+   {
+    "osm_id": "way/549161429",
+    "elevasi_sumber_mdpl": 39.0,
+    "elevasi_srtm90_mdpl": 37.0,
+    "selisih_m": 2.0
+   },
+   {
+    "osm_id": "way/549595109",
+    "elevasi_sumber_mdpl": 3.0,
+    "elevasi_srtm90_mdpl": 3.0,
+    "selisih_m": 0.0
+   },
+   {
+    "osm_id": "way/549595110",
+    "elevasi_sumber_mdpl": 4.0,
+    "elevasi_srtm90_mdpl": 3.0,
+    "selisih_m": 1.0
+   },
+   {
+    "osm_id": "way/549595111",
+    "elevasi_sumber_mdpl": 4.0,
+    "elevasi_srtm90_mdpl": 3.0,
+    "selisih_m": 1.0
+   },
+   {
+    "osm_id": "way/549597154",
+    "elevasi_sumber_mdpl": 3.0,
+    "elevasi_srtm90_mdpl": 5.0,
+    "selisih_m": -2.0
+   },
+   {
+    "osm_id": "way/549597155",
+    "elevasi_sumber_mdpl": 3.0,
+    "elevasi_srtm90_mdpl": 4.0,
+    "selisih_m": -1.0
+   },
+   {
+    "osm_id": "way/549597156",
+    "elevasi_sumber_mdpl": 3.0,
+    "elevasi_srtm90_mdpl": 4.0,
+    "selisih_m": -1.0
+   },
+   {
+    "osm_id": "way/549597157",
+    "elevasi_sumber_mdpl": 3.0,
+    "elevasi_srtm90_mdpl": 4.0,
+    "selisih_m": -1.0
+   },
+   {
+    "osm_id": "way/549597160",
+    "elevasi_sumber_mdpl": 4.0,
+    "elevasi_srtm90_mdpl": 5.0,
+    "selisih_m": -1.0
+   },
+   {
+    "osm_id": "way/549597161",
+    "elevasi_sumber_mdpl": 3.0,
+    "elevasi_srtm90_mdpl": 5.0,
+    "selisih_m": -2.0
+   },
+   {
+    "osm_id": "way/549597162",
+    "elevasi_sumber_mdpl": 3.0,
+    "elevasi_srtm90_mdpl": 5.0,
+    "selisih_m": -2.0
+   },
+   {
+    "osm_id": "way/549597163",
+    "elevasi_sumber_mdpl": 4.0,
+    "elevasi_srtm90_mdpl": 5.0,
+    "selisih_m": -1.0
+   },
+   {
+    "osm_id": "way/549597164",
+    "elevasi_sumber_mdpl": 3.0,
+    "elevasi_srtm90_mdpl": 4.0,
+    "selisih_m": -1.0
+   },
+   {
+    "osm_id": "way/549597165",
+    "elevasi_sumber_mdpl": 3.0,
+    "elevasi_srtm90_mdpl": 4.0,
+    "selisih_m": -1.0
+   },
+   {
+    "osm_id": "way/549597166",
+    "elevasi_sumber_mdpl": 3.0,
+    "elevasi_srtm90_mdpl": 4.0,
+    "selisih_m": -1.0
+   },
+   {
+    "osm_id": "way/549597167",
+    "elevasi_sumber_mdpl": 4.0,
+    "elevasi_srtm90_mdpl": 4.0,
+    "selisih_m": 0.0
+   },
+   {
+    "osm_id": "way/549597168",
+    "elevasi_sumber_mdpl": 3.0,
+    "elevasi_srtm90_mdpl": 4.0,
+    "selisih_m": -1.0
+   },
+   {
+    "osm_id": "way/549597169",
+    "elevasi_sumber_mdpl": 3.0,
+    "elevasi_srtm90_mdpl": 4.0,
+    "selisih_m": -1.0
+   },
+   {
+    "osm_id": "way/549597170",
+    "elevasi_sumber_mdpl": 3.0,
+    "elevasi_srtm90_mdpl": 5.0,
+    "selisih_m": -2.0
+   },
+   {
+    "osm_id": "way/549597171",
+    "elevasi_sumber_mdpl": 3.0,
+    "elevasi_srtm90_mdpl": 5.0,
+    "selisih_m": -2.0
+   },
+   {
+    "osm_id": "way/549597172",
+    "elevasi_sumber_mdpl": 3.0,
+    "elevasi_srtm90_mdpl": 6.0,
+    "selisih_m": -3.0
+   },
+   {
+    "osm_id": "way/549597173",
+    "elevasi_sumber_mdpl": 3.0,
+    "elevasi_srtm90_mdpl": 6.0,
+    "selisih_m": -3.0
+   },
+   {
+    "osm_id": "way/549597174",
+    "elevasi_sumber_mdpl": 3.0,
+    "elevasi_srtm90_mdpl": 6.0,
+    "selisih_m": -3.0
+   },
+   {
+    "osm_id": "way/549597175",
+    "elevasi_sumber_mdpl": 3.0,
+    "elevasi_srtm90_mdpl": 6.0,
+    "selisih_m": -3.0
+   },
+   {
+    "osm_id": "way/549597176",
+    "elevasi_sumber_mdpl": 4.0,
+    "elevasi_srtm90_mdpl": 6.0,
+    "selisih_m": -2.0
+   },
+   {
+    "osm_id": "way/549597177",
+    "elevasi_sumber_mdpl": 4.0,
+    "elevasi_srtm90_mdpl": 6.0,
+    "selisih_m": -2.0
+   },
+   {
+    "osm_id": "way/549597178",
+    "elevasi_sumber_mdpl": 3.0,
+    "elevasi_srtm90_mdpl": 6.0,
+    "selisih_m": -3.0
+   },
+   {
+    "osm_id": "way/549597179",
+    "elevasi_sumber_mdpl": 3.0,
+    "elevasi_srtm90_mdpl": 6.0,
+    "selisih_m": -3.0
+   },
+   {
+    "osm_id": "way/549597180",
+    "elevasi_sumber_mdpl": 4.0,
+    "elevasi_srtm90_mdpl": 6.0,
+    "selisih_m": -2.0
+   },
+   {
+    "osm_id": "way/549599432",
+    "elevasi_sumber_mdpl": 4.0,
+    "elevasi_srtm90_mdpl": 6.0,
+    "selisih_m": -2.0
+   },
+   {
+    "osm_id": "way/549599433",
+    "elevasi_sumber_mdpl": 3.0,
+    "elevasi_srtm90_mdpl": 5.0,
+    "selisih_m": -2.0
+   },
+   {
+    "osm_id": "way/549599434",
+    "elevasi_sumber_mdpl": 3.0,
+    "elevasi_srtm90_mdpl": 5.0,
+    "selisih_m": -2.0
+   },
+   {
+    "osm_id": "way/549599435",
+    "elevasi_sumber_mdpl": 3.0,
+    "elevasi_srtm90_mdpl": 5.0,
+    "selisih_m": -2.0
+   },
+   {
+    "osm_id": "way/549599436",
+    "elevasi_sumber_mdpl": 3.0,
+    "elevasi_srtm90_mdpl": 5.0,
+    "selisih_m": -2.0
+   },
+   {
+    "osm_id": "way/549599437",
+    "elevasi_sumber_mdpl": 3.0,
+    "elevasi_srtm90_mdpl": 5.0,
+    "selisih_m": -2.0
+   },
+   {
+    "osm_id": "way/549599442",
+    "elevasi_sumber_mdpl": 4.0,
+    "elevasi_srtm90_mdpl": 5.0,
+    "selisih_m": -1.0
+   },
+   {
+    "osm_id": "way/549599443",
+    "elevasi_sumber_mdpl": 3.0,
+    "elevasi_srtm90_mdpl": 4.0,
+    "selisih_m": -1.0
+   },
+   {
+    "osm_id": "way/549599444",
+    "elevasi_sumber_mdpl": 3.0,
+    "elevasi_srtm90_mdpl": 4.0,
+    "selisih_m": -1.0
+   },
+   {
+    "osm_id": "way/549599445",
+    "elevasi_sumber_mdpl": 3.0,
+    "elevasi_srtm90_mdpl": 5.0,
+    "selisih_m": -2.0
+   },
+   {
+    "osm_id": "way/549599446",
+    "elevasi_sumber_mdpl": 3.0,
+    "elevasi_srtm90_mdpl": 5.0,
+    "selisih_m": -2.0
+   },
+   {
+    "osm_id": "way/549599447",
+    "elevasi_sumber_mdpl": 3.0,
+    "elevasi_srtm90_mdpl": 5.0,
+    "selisih_m": -2.0
+   },
+   {
+    "osm_id": "way/549599448",
+    "elevasi_sumber_mdpl": 3.0,
+    "elevasi_srtm90_mdpl": 5.0,
+    "selisih_m": -2.0
+   },
+   {
+    "osm_id": "way/549599449",
+    "elevasi_sumber_mdpl": 3.0,
+    "elevasi_srtm90_mdpl": 5.0,
+    "selisih_m": -2.0
+   },
+   {
+    "osm_id": "way/549599450",
+    "elevasi_sumber_mdpl": 4.0,
+    "elevasi_srtm90_mdpl": 3.0,
+    "selisih_m": 1.0
+   },
+   {
+    "osm_id": "way/549599451",
+    "elevasi_sumber_mdpl": 4.0,
+    "elevasi_srtm90_mdpl": 3.0,
+    "selisih_m": 1.0
+   },
+   {
+    "osm_id": "way/549599452",
+    "elevasi_sumber_mdpl": 3.0,
+    "elevasi_srtm90_mdpl": 3.0,
+    "selisih_m": 0.0
+   },
+   {
+    "osm_id": "way/549599454",
+    "elevasi_sumber_mdpl": 5.0,
+    "elevasi_srtm90_mdpl": 3.0,
+    "selisih_m": 2.0
+   },
+   {
+    "osm_id": "way/549599457",
+    "elevasi_sumber_mdpl": 5.0,
+    "elevasi_srtm90_mdpl": 3.0,
+    "selisih_m": 2.0
+   },
+   {
+    "osm_id": "way/549599460",
+    "elevasi_sumber_mdpl": 5.0,
+    "elevasi_srtm90_mdpl": 3.0,
+    "selisih_m": 2.0
+   },
+   {
+    "osm_id": "way/549599462",
+    "elevasi_sumber_mdpl": 5.0,
+    "elevasi_srtm90_mdpl": 3.0,
+    "selisih_m": 2.0
+   },
+   {
+    "osm_id": "way/549599465",
+    "elevasi_sumber_mdpl": 5.0,
+    "elevasi_srtm90_mdpl": 3.0,
+    "selisih_m": 2.0
+   },
+   {
+    "osm_id": "way/549599467",
+    "elevasi_sumber_mdpl": 5.0,
+    "elevasi_srtm90_mdpl": 3.0,
+    "selisih_m": 2.0
+   },
+   {
+    "osm_id": "way/549599472",
+    "elevasi_sumber_mdpl": 5.0,
+    "elevasi_srtm90_mdpl": 3.0,
+    "selisih_m": 2.0
+   },
+   {
+    "osm_id": "way/549599475",
+    "elevasi_sumber_mdpl": 7.0,
+    "elevasi_srtm90_mdpl": 4.0,
+    "selisih_m": 3.0
+   },
+   {
+    "osm_id": "way/549599478",
+    "elevasi_sumber_mdpl": 5.0,
+    "elevasi_srtm90_mdpl": 3.0,
+    "selisih_m": 2.0
+   },
+   {
+    "osm_id": "way/549599481",
+    "elevasi_sumber_mdpl": 5.0,
+    "elevasi_srtm90_mdpl": 3.0,
+    "selisih_m": 2.0
+   },
+   {
+    "osm_id": "way/549599484",
+    "elevasi_sumber_mdpl": 5.0,
+    "elevasi_srtm90_mdpl": 3.0,
+    "selisih_m": 2.0
+   },
+   {
+    "osm_id": "way/549599488",
+    "elevasi_sumber_mdpl": 5.0,
+    "elevasi_srtm90_mdpl": 3.0,
+    "selisih_m": 2.0
+   },
+   {
+    "osm_id": "way/549599496",
+    "elevasi_sumber_mdpl": 7.0,
+    "elevasi_srtm90_mdpl": 4.0,
+    "selisih_m": 3.0
+   },
+   {
+    "osm_id": "way/549599497",
+    "elevasi_sumber_mdpl": 7.0,
+    "elevasi_srtm90_mdpl": 5.0,
+    "selisih_m": 2.0
+   },
+   {
+    "osm_id": "way/549599499",
+    "elevasi_sumber_mdpl": 7.0,
+    "elevasi_srtm90_mdpl": 5.0,
+    "selisih_m": 2.0
+   },
+   {
+    "osm_id": "way/549599502",
+    "elevasi_sumber_mdpl": 7.0,
+    "elevasi_srtm90_mdpl": 5.0,
+    "selisih_m": 2.0
+   },
+   {
+    "osm_id": "way/549599504",
+    "elevasi_sumber_mdpl": 7.0,
+    "elevasi_srtm90_mdpl": 5.0,
+    "selisih_m": 2.0
+   },
+   {
+    "osm_id": "way/549599507",
+    "elevasi_sumber_mdpl": 7.0,
+    "elevasi_srtm90_mdpl": 6.0,
+    "selisih_m": 1.0
+   },
+   {
+    "osm_id": "way/549599509",
+    "elevasi_sumber_mdpl": 7.0,
+    "elevasi_srtm90_mdpl": 5.0,
+    "selisih_m": 2.0
+   },
+   {
+    "osm_id": "way/549599511",
+    "elevasi_sumber_mdpl": 7.0,
+    "elevasi_srtm90_mdpl": 5.0,
+    "selisih_m": 2.0
+   },
+   {
+    "osm_id": "way/549599514",
+    "elevasi_sumber_mdpl": 3.0,
+    "elevasi_srtm90_mdpl": 4.0,
+    "selisih_m": -1.0
+   },
+   {
+    "osm_id": "way/549599518",
+    "elevasi_sumber_mdpl": 3.0,
+    "elevasi_srtm90_mdpl": 4.0,
+    "selisih_m": -1.0
+   },
+   {
+    "osm_id": "way/549599522",
+    "elevasi_sumber_mdpl": 3.0,
+    "elevasi_srtm90_mdpl": 4.0,
+    "selisih_m": -1.0
+   },
+   {
+    "osm_id": "way/549599527",
+    "elevasi_sumber_mdpl": 3.0,
+    "elevasi_srtm90_mdpl": 4.0,
+    "selisih_m": -1.0
+   },
+   {
+    "osm_id": "way/549599531",
+    "elevasi_sumber_mdpl": 3.0,
+    "elevasi_srtm90_mdpl": 4.0,
+    "selisih_m": -1.0
+   },
+   {
+    "osm_id": "way/549599535",
+    "elevasi_sumber_mdpl": 3.0,
+    "elevasi_srtm90_mdpl": 4.0,
+    "selisih_m": -1.0
+   },
+   {
+    "osm_id": "way/549599539",
+    "elevasi_sumber_mdpl": 3.0,
+    "elevasi_srtm90_mdpl": 4.0,
+    "selisih_m": -1.0
+   },
+   {
+    "osm_id": "way/549599543",
+    "elevasi_sumber_mdpl": 3.0,
+    "elevasi_srtm90_mdpl": 4.0,
+    "selisih_m": -1.0
+   },
+   {
+    "osm_id": "way/549599546",
+    "elevasi_sumber_mdpl": 3.0,
+    "elevasi_srtm90_mdpl": 4.0,
+    "selisih_m": -1.0
+   },
+   {
+    "osm_id": "way/549599549",
+    "elevasi_sumber_mdpl": 3.0,
+    "elevasi_srtm90_mdpl": 4.0,
+    "selisih_m": -1.0
+   },
+   {
+    "osm_id": "way/549599552",
+    "elevasi_sumber_mdpl": 3.0,
+    "elevasi_srtm90_mdpl": 4.0,
+    "selisih_m": -1.0
+   },
+   {
+    "osm_id": "way/549604812",
+    "elevasi_sumber_mdpl": 4.0,
+    "elevasi_srtm90_mdpl": 4.0,
+    "selisih_m": 0.0
+   },
+   {
+    "osm_id": "way/549604814",
+    "elevasi_sumber_mdpl": 4.0,
+    "elevasi_srtm90_mdpl": 4.0,
+    "selisih_m": 0.0
+   },
+   {
+    "osm_id": "way/549604816",
+    "elevasi_sumber_mdpl": 4.0,
+    "elevasi_srtm90_mdpl": 4.0,
+    "selisih_m": 0.0
+   },
+   {
+    "osm_id": "way/549604818",
+    "elevasi_sumber_mdpl": 4.0,
+    "elevasi_srtm90_mdpl": 4.0,
+    "selisih_m": 0.0
+   },
+   {
+    "osm_id": "way/549629992",
+    "elevasi_sumber_mdpl": 48.0,
+    "elevasi_srtm90_mdpl": 47.0,
+    "selisih_m": 1.0
+   },
+   {
+    "osm_id": "way/549629993",
+    "elevasi_sumber_mdpl": 48.0,
+    "elevasi_srtm90_mdpl": 47.0,
+    "selisih_m": 1.0
+   },
+   {
+    "osm_id": "way/549629994",
+    "elevasi_sumber_mdpl": 48.0,
+    "elevasi_srtm90_mdpl": 47.0,
+    "selisih_m": 1.0
+   },
+   {
+    "osm_id": "way/549629995",
+    "elevasi_sumber_mdpl": 48.0,
+    "elevasi_srtm90_mdpl": 47.0,
+    "selisih_m": 1.0
+   },
+   {
+    "osm_id": "way/549716923",
+    "elevasi_sumber_mdpl": 30.0,
+    "elevasi_srtm90_mdpl": 27.0,
+    "selisih_m": 3.0
+   },
+   {
+    "osm_id": "way/549716925",
+    "elevasi_sumber_mdpl": 30.0,
+    "elevasi_srtm90_mdpl": 27.0,
+    "selisih_m": 3.0
+   },
+   {
+    "osm_id": "way/549716927",
+    "elevasi_sumber_mdpl": 30.0,
+    "elevasi_srtm90_mdpl": 27.0,
+    "selisih_m": 3.0
+   },
+   {
+    "osm_id": "way/635724341",
+    "elevasi_sumber_mdpl": 8.0,
+    "elevasi_srtm90_mdpl": 8.0,
+    "selisih_m": 0.0
+   },
+   {
+    "osm_id": "way/687902549",
+    "elevasi_sumber_mdpl": 20.0,
+    "elevasi_srtm90_mdpl": 20.0,
+    "selisih_m": 0.0
+   },
+   {
+    "osm_id": "way/868981612",
+    "elevasi_sumber_mdpl": 110.0,
+    "elevasi_srtm90_mdpl": 111.0,
+    "selisih_m": -1.0
+   },
+   {
+    "osm_id": "way/945471121",
+    "elevasi_sumber_mdpl": 3.0,
+    "elevasi_srtm90_mdpl": 2.0,
+    "selisih_m": 1.0
+   },
+   {
+    "osm_id": "way/945471122",
+    "elevasi_sumber_mdpl": 3.0,
+    "elevasi_srtm90_mdpl": 2.0,
+    "selisih_m": 1.0
+   },
+   {
+    "osm_id": "way/970770403",
+    "elevasi_sumber_mdpl": 4.0,
+    "elevasi_srtm90_mdpl": 4.0,
+    "selisih_m": 0.0
+   },
+   {
+    "osm_id": "way/970770412",
+    "elevasi_sumber_mdpl": 4.0,
+    "elevasi_srtm90_mdpl": 4.0,
+    "selisih_m": 0.0
+   },
+   {
+    "osm_id": "way/970770413",
+    "elevasi_sumber_mdpl": 4.0,
+    "elevasi_srtm90_mdpl": 4.0,
+    "selisih_m": 0.0
+   },
+   {
+    "osm_id": "way/970770425",
+    "elevasi_sumber_mdpl": 3.0,
+    "elevasi_srtm90_mdpl": 3.0,
+    "selisih_m": 0.0
+   },
+   {
+    "osm_id": "way/971484416",
+    "elevasi_sumber_mdpl": 3.0,
+    "elevasi_srtm90_mdpl": 2.0,
+    "selisih_m": 1.0
+   },
+   {
+    "osm_id": "way/971484417",
+    "elevasi_sumber_mdpl": 3.0,
+    "elevasi_srtm90_mdpl": 3.0,
+    "selisih_m": 0.0
+   },
+   {
+    "osm_id": "way/971484418",
+    "elevasi_sumber_mdpl": 3.0,
+    "elevasi_srtm90_mdpl": 3.0,
+    "selisih_m": 0.0
+   },
+   {
+    "osm_id": "way/971484419",
+    "elevasi_sumber_mdpl": 3.0,
+    "elevasi_srtm90_mdpl": 3.0,
+    "selisih_m": 0.0
+   },
+   {
+    "osm_id": "way/971488586",
+    "elevasi_sumber_mdpl": 3.0,
+    "elevasi_srtm90_mdpl": 2.0,
+    "selisih_m": 1.0
+   },
+   {
+    "osm_id": "way/971489264",
+    "elevasi_sumber_mdpl": 4.0,
+    "elevasi_srtm90_mdpl": 2.0,
+    "selisih_m": 2.0
+   },
+   {
+    "osm_id": "way/971499779",
+    "elevasi_sumber_mdpl": 4.0,
+    "elevasi_srtm90_mdpl": 5.0,
+    "selisih_m": -1.0
+   },
+   {
+    "osm_id": "way/971499785",
+    "elevasi_sumber_mdpl": 4.0,
+    "elevasi_srtm90_mdpl": 6.0,
+    "selisih_m": -2.0
+   },
+   {
+    "osm_id": "way/971499786",
+    "elevasi_sumber_mdpl": 4.0,
+    "elevasi_srtm90_mdpl": 6.0,
+    "selisih_m": -2.0
+   },
+   {
+    "osm_id": "way/971499787",
+    "elevasi_sumber_mdpl": 4.0,
+    "elevasi_srtm90_mdpl": 6.0,
+    "selisih_m": -2.0
+   },
+   {
+    "osm_id": "way/971499788",
+    "elevasi_sumber_mdpl": 4.0,
+    "elevasi_srtm90_mdpl": 5.0,
+    "selisih_m": -1.0
+   },
+   {
+    "osm_id": "way/971499789",
+    "elevasi_sumber_mdpl": 3.0,
+    "elevasi_srtm90_mdpl": 5.0,
+    "selisih_m": -2.0
+   },
+   {
+    "osm_id": "way/971499790",
+    "elevasi_sumber_mdpl": 3.0,
+    "elevasi_srtm90_mdpl": 5.0,
+    "selisih_m": -2.0
+   },
+   {
+    "osm_id": "way/971499791",
+    "elevasi_sumber_mdpl": 3.0,
+    "elevasi_srtm90_mdpl": 5.0,
+    "selisih_m": -2.0
+   },
+   {
+    "osm_id": "way/971499792",
+    "elevasi_sumber_mdpl": 3.0,
+    "elevasi_srtm90_mdpl": 5.0,
+    "selisih_m": -2.0
+   },
+   {
+    "osm_id": "way/971499793",
+    "elevasi_sumber_mdpl": 3.0,
+    "elevasi_srtm90_mdpl": 6.0,
+    "selisih_m": -3.0
+   },
+   {
+    "osm_id": "way/971499794",
+    "elevasi_sumber_mdpl": 5.0,
+    "elevasi_srtm90_mdpl": 3.0,
+    "selisih_m": 2.0
+   },
+   {
+    "osm_id": "way/971499795",
+    "elevasi_sumber_mdpl": 5.0,
+    "elevasi_srtm90_mdpl": 3.0,
+    "selisih_m": 2.0
+   },
+   {
+    "osm_id": "way/971499796",
+    "elevasi_sumber_mdpl": 4.0,
+    "elevasi_srtm90_mdpl": 3.0,
+    "selisih_m": 1.0
+   },
+   {
+    "osm_id": "way/971499797",
+    "elevasi_sumber_mdpl": 3.0,
+    "elevasi_srtm90_mdpl": 5.0,
+    "selisih_m": -2.0
+   },
+   {
+    "osm_id": "way/971499798",
+    "elevasi_sumber_mdpl": 3.0,
+    "elevasi_srtm90_mdpl": 5.0,
+    "selisih_m": -2.0
+   },
+   {
+    "osm_id": "way/971499799",
+    "elevasi_sumber_mdpl": 3.0,
+    "elevasi_srtm90_mdpl": 5.0,
+    "selisih_m": -2.0
+   },
+   {
+    "osm_id": "way/971499800",
+    "elevasi_sumber_mdpl": 3.0,
+    "elevasi_srtm90_mdpl": 5.0,
+    "selisih_m": -2.0
+   },
+   {
+    "osm_id": "way/971499801",
+    "elevasi_sumber_mdpl": 4.0,
+    "elevasi_srtm90_mdpl": 5.0,
+    "selisih_m": -1.0
+   },
+   {
+    "osm_id": "way/971499802",
+    "elevasi_sumber_mdpl": 5.0,
+    "elevasi_srtm90_mdpl": 6.0,
+    "selisih_m": -1.0
+   },
+   {
+    "osm_id": "way/971499803",
+    "elevasi_sumber_mdpl": 4.0,
+    "elevasi_srtm90_mdpl": 5.0,
+    "selisih_m": -1.0
+   },
+   {
+    "osm_id": "way/971499804",
+    "elevasi_sumber_mdpl": 4.0,
+    "elevasi_srtm90_mdpl": 6.0,
+    "selisih_m": -2.0
+   },
+   {
+    "osm_id": "way/971499805",
+    "elevasi_sumber_mdpl": 4.0,
+    "elevasi_srtm90_mdpl": 6.0,
+    "selisih_m": -2.0
+   },
+   {
+    "osm_id": "way/971533957",
+    "elevasi_sumber_mdpl": 4.0,
+    "elevasi_srtm90_mdpl": 1.0,
+    "selisih_m": 3.0
+   },
+   {
+    "osm_id": "way/971533958",
+    "elevasi_sumber_mdpl": 4.0,
+    "elevasi_srtm90_mdpl": 1.0,
+    "selisih_m": 3.0
+   },
+   {
+    "osm_id": "way/971533959",
+    "elevasi_sumber_mdpl": 2.0,
+    "elevasi_srtm90_mdpl": 2.0,
+    "selisih_m": 0.0
+   },
+   {
+    "osm_id": "way/971533960",
+    "elevasi_sumber_mdpl": 2.0,
+    "elevasi_srtm90_mdpl": 2.0,
+    "selisih_m": 0.0
+   },
+   {
+    "osm_id": "way/971533961",
+    "elevasi_sumber_mdpl": 2.0,
+    "elevasi_srtm90_mdpl": 1.0,
+    "selisih_m": 1.0
+   },
+   {
+    "osm_id": "way/971533962",
+    "elevasi_sumber_mdpl": 2.0,
+    "elevasi_srtm90_mdpl": 1.0,
+    "selisih_m": 1.0
+   },
+   {
+    "osm_id": "way/971533963",
+    "elevasi_sumber_mdpl": 2.0,
+    "elevasi_srtm90_mdpl": 2.0,
+    "selisih_m": 0.0
+   },
+   {
+    "osm_id": "way/971546459",
+    "elevasi_sumber_mdpl": 5.0,
+    "elevasi_srtm90_mdpl": 5.0,
+    "selisih_m": 0.0
+   },
+   {
+    "osm_id": "way/971569975",
+    "elevasi_sumber_mdpl": 7.0,
+    "elevasi_srtm90_mdpl": 6.0,
+    "selisih_m": 1.0
+   },
+   {
+    "osm_id": "way/971569976",
+    "elevasi_sumber_mdpl": 7.0,
+    "elevasi_srtm90_mdpl": 6.0,
+    "selisih_m": 1.0
+   },
+   {
+    "osm_id": "way/971569977",
+    "elevasi_sumber_mdpl": 7.0,
+    "elevasi_srtm90_mdpl": 6.0,
+    "selisih_m": 1.0
+   },
+   {
+    "osm_id": "way/971569978",
+    "elevasi_sumber_mdpl": 7.0,
+    "elevasi_srtm90_mdpl": 6.0,
+    "selisih_m": 1.0
+   },
+   {
+    "osm_id": "way/971569979",
+    "elevasi_sumber_mdpl": 7.0,
+    "elevasi_srtm90_mdpl": 6.0,
+    "selisih_m": 1.0
+   },
+   {
+    "osm_id": "way/971569980",
+    "elevasi_sumber_mdpl": 7.0,
+    "elevasi_srtm90_mdpl": 6.0,
+    "selisih_m": 1.0
+   },
+   {
+    "osm_id": "way/971569981",
+    "elevasi_sumber_mdpl": 7.0,
+    "elevasi_srtm90_mdpl": 6.0,
+    "selisih_m": 1.0
+   },
+   {
+    "osm_id": "way/971569982",
+    "elevasi_sumber_mdpl": 7.0,
+    "elevasi_srtm90_mdpl": 6.0,
+    "selisih_m": 1.0
+   },
+   {
+    "osm_id": "way/971570036",
+    "elevasi_sumber_mdpl": 6.0,
+    "elevasi_srtm90_mdpl": 6.0,
+    "selisih_m": 0.0
+   },
+   {
+    "osm_id": "way/971570037",
+    "elevasi_sumber_mdpl": 4.0,
+    "elevasi_srtm90_mdpl": 6.0,
+    "selisih_m": -2.0
+   },
+   {
+    "osm_id": "way/971570038",
+    "elevasi_sumber_mdpl": 4.0,
+    "elevasi_srtm90_mdpl": 5.0,
+    "selisih_m": -1.0
+   },
+   {
+    "osm_id": "way/971570039",
+    "elevasi_sumber_mdpl": 7.0,
+    "elevasi_srtm90_mdpl": 6.0,
+    "selisih_m": 1.0
+   },
+   {
+    "osm_id": "way/971570040",
+    "elevasi_sumber_mdpl": 7.0,
+    "elevasi_srtm90_mdpl": 6.0,
+    "selisih_m": 1.0
+   },
+   {
+    "osm_id": "way/971570041",
+    "elevasi_sumber_mdpl": 6.0,
+    "elevasi_srtm90_mdpl": 6.0,
+    "selisih_m": 0.0
+   },
+   {
+    "osm_id": "way/971570042",
+    "elevasi_sumber_mdpl": 6.0,
+    "elevasi_srtm90_mdpl": 6.0,
+    "selisih_m": 0.0
+   },
+   {
+    "osm_id": "way/971570043",
+    "elevasi_sumber_mdpl": 5.0,
+    "elevasi_srtm90_mdpl": 7.0,
+    "selisih_m": -2.0
+   },
+   {
+    "osm_id": "way/971570044",
+    "elevasi_sumber_mdpl": 5.0,
+    "elevasi_srtm90_mdpl": 7.0,
+    "selisih_m": -2.0
+   },
+   {
+    "osm_id": "way/971570045",
+    "elevasi_sumber_mdpl": 6.0,
+    "elevasi_srtm90_mdpl": 7.0,
+    "selisih_m": -1.0
+   },
+   {
+    "osm_id": "way/971570046",
+    "elevasi_sumber_mdpl": 6.0,
+    "elevasi_srtm90_mdpl": 7.0,
+    "selisih_m": -1.0
+   },
+   {
+    "osm_id": "way/971570047",
+    "elevasi_sumber_mdpl": 6.0,
+    "elevasi_srtm90_mdpl": 7.0,
+    "selisih_m": -1.0
+   },
+   {
+    "osm_id": "way/971581307",
+    "elevasi_sumber_mdpl": 5.0,
+    "elevasi_srtm90_mdpl": 7.0,
+    "selisih_m": -2.0
+   },
+   {
+    "osm_id": "way/971581308",
+    "elevasi_sumber_mdpl": 5.0,
+    "elevasi_srtm90_mdpl": 7.0,
+    "selisih_m": -2.0
+   },
+   {
+    "osm_id": "way/971581309",
+    "elevasi_sumber_mdpl": 5.0,
+    "elevasi_srtm90_mdpl": 7.0,
+    "selisih_m": -2.0
+   },
+   {
+    "osm_id": "way/971826129",
+    "elevasi_sumber_mdpl": 3.0,
+    "elevasi_srtm90_mdpl": 4.0,
+    "selisih_m": -1.0
+   },
+   {
+    "osm_id": "way/971826130",
+    "elevasi_sumber_mdpl": 3.0,
+    "elevasi_srtm90_mdpl": 5.0,
+    "selisih_m": -2.0
+   },
+   {
+    "osm_id": "way/971826131",
+    "elevasi_sumber_mdpl": 3.0,
+    "elevasi_srtm90_mdpl": 4.0,
+    "selisih_m": -1.0
+   },
+   {
+    "osm_id": "way/971826132",
+    "elevasi_sumber_mdpl": 2.0,
+    "elevasi_srtm90_mdpl": 5.0,
+    "selisih_m": -3.0
+   },
+   {
+    "osm_id": "way/971826133",
+    "elevasi_sumber_mdpl": 2.0,
+    "elevasi_srtm90_mdpl": 5.0,
+    "selisih_m": -3.0
+   },
+   {
+    "osm_id": "way/971826134",
+    "elevasi_sumber_mdpl": 2.0,
+    "elevasi_srtm90_mdpl": 4.0,
+    "selisih_m": -2.0
+   },
+   {
+    "osm_id": "way/971840117",
+    "elevasi_sumber_mdpl": 0.0,
+    "elevasi_srtm90_mdpl": 4.0,
+    "selisih_m": -4.0
+   },
+   {
+    "osm_id": "way/971840118",
+    "elevasi_sumber_mdpl": 4.0,
+    "elevasi_srtm90_mdpl": 4.0,
+    "selisih_m": 0.0
+   },
+   {
+    "osm_id": "way/971840119",
+    "elevasi_sumber_mdpl": 3.0,
+    "elevasi_srtm90_mdpl": 4.0,
+    "selisih_m": -1.0
+   },
+   {
+    "osm_id": "way/971840127",
+    "elevasi_sumber_mdpl": 4.0,
+    "elevasi_srtm90_mdpl": 4.0,
+    "selisih_m": 0.0
+   },
+   {
+    "osm_id": "way/971840128",
+    "elevasi_sumber_mdpl": 4.0,
+    "elevasi_srtm90_mdpl": 5.0,
+    "selisih_m": -1.0
+   },
+   {
+    "osm_id": "way/971840129",
+    "elevasi_sumber_mdpl": 4.0,
+    "elevasi_srtm90_mdpl": 5.0,
+    "selisih_m": -1.0
+   },
+   {
+    "osm_id": "way/971840130",
+    "elevasi_sumber_mdpl": 4.0,
+    "elevasi_srtm90_mdpl": 5.0,
+    "selisih_m": -1.0
+   },
+   {
+    "osm_id": "way/971860730",
+    "elevasi_sumber_mdpl": 9.0,
+    "elevasi_srtm90_mdpl": 12.0,
+    "selisih_m": -3.0
+   },
+   {
+    "osm_id": "way/971860731",
+    "elevasi_sumber_mdpl": 9.0,
+    "elevasi_srtm90_mdpl": 12.0,
+    "selisih_m": -3.0
+   },
+   {
+    "osm_id": "way/971860732",
+    "elevasi_sumber_mdpl": 9.0,
+    "elevasi_srtm90_mdpl": 12.0,
+    "selisih_m": -3.0
+   },
+   {
+    "osm_id": "way/971860733",
+    "elevasi_sumber_mdpl": 9.0,
+    "elevasi_srtm90_mdpl": 12.0,
+    "selisih_m": -3.0
+   },
+   {
+    "osm_id": "way/971860734",
+    "elevasi_sumber_mdpl": 9.0,
+    "elevasi_srtm90_mdpl": 12.0,
+    "selisih_m": -3.0
+   },
+   {
+    "osm_id": "way/972157458",
+    "elevasi_sumber_mdpl": 14.0,
+    "elevasi_srtm90_mdpl": 14.0,
+    "selisih_m": 0.0
+   },
+   {
+    "osm_id": "way/972157459",
+    "elevasi_sumber_mdpl": 14.0,
+    "elevasi_srtm90_mdpl": 13.0,
+    "selisih_m": 1.0
+   },
+   {
+    "osm_id": "way/972157460",
+    "elevasi_sumber_mdpl": 14.0,
+    "elevasi_srtm90_mdpl": 14.0,
+    "selisih_m": 0.0
+   },
+   {
+    "osm_id": "way/972157461",
+    "elevasi_sumber_mdpl": 14.0,
+    "elevasi_srtm90_mdpl": 14.0,
+    "selisih_m": 0.0
+   },
+   {
+    "osm_id": "way/972175869",
+    "elevasi_sumber_mdpl": 9.0,
+    "elevasi_srtm90_mdpl": 8.0,
+    "selisih_m": 1.0
+   },
+   {
+    "osm_id": "way/972175870",
+    "elevasi_sumber_mdpl": 9.0,
+    "elevasi_srtm90_mdpl": 8.0,
+    "selisih_m": 1.0
+   },
+   {
+    "osm_id": "way/972175871",
+    "elevasi_sumber_mdpl": 9.0,
+    "elevasi_srtm90_mdpl": 8.0,
+    "selisih_m": 1.0
+   },
+   {
+    "osm_id": "way/972175872",
+    "elevasi_sumber_mdpl": 9.0,
+    "elevasi_srtm90_mdpl": 8.0,
+    "selisih_m": 1.0
+   },
+   {
+    "osm_id": "way/972175873",
+    "elevasi_sumber_mdpl": 8.0,
+    "elevasi_srtm90_mdpl": 8.0,
+    "selisih_m": 0.0
+   },
+   {
+    "osm_id": "way/972175874",
+    "elevasi_sumber_mdpl": 8.0,
+    "elevasi_srtm90_mdpl": 8.0,
+    "selisih_m": 0.0
+   },
+   {
+    "osm_id": "way/972175879",
+    "elevasi_sumber_mdpl": 8.0,
+    "elevasi_srtm90_mdpl": 7.0,
+    "selisih_m": 1.0
+   },
+   {
+    "osm_id": "way/972175880",
+    "elevasi_sumber_mdpl": 8.0,
+    "elevasi_srtm90_mdpl": 7.0,
+    "selisih_m": 1.0
+   },
+   {
+    "osm_id": "way/972175890",
+    "elevasi_sumber_mdpl": 8.0,
+    "elevasi_srtm90_mdpl": 8.0,
+    "selisih_m": 0.0
+   },
+   {
+    "osm_id": "way/972175891",
+    "elevasi_sumber_mdpl": 8.0,
+    "elevasi_srtm90_mdpl": 8.0,
+    "selisih_m": 0.0
+   },
+   {
+    "osm_id": "way/972175892",
+    "elevasi_sumber_mdpl": 8.0,
+    "elevasi_srtm90_mdpl": 8.0,
+    "selisih_m": 0.0
+   },
+   {
+    "osm_id": "way/972175893",
+    "elevasi_sumber_mdpl": 8.0,
+    "elevasi_srtm90_mdpl": 8.0,
+    "selisih_m": 0.0
+   },
+   {
+    "osm_id": "way/972200090",
+    "elevasi_sumber_mdpl": 9.0,
+    "elevasi_srtm90_mdpl": 8.0,
+    "selisih_m": 1.0
+   },
+   {
+    "osm_id": "way/972200091",
+    "elevasi_sumber_mdpl": 9.0,
+    "elevasi_srtm90_mdpl": 8.0,
+    "selisih_m": 1.0
+   },
+   {
+    "osm_id": "way/972200092",
+    "elevasi_sumber_mdpl": 9.0,
+    "elevasi_srtm90_mdpl": 8.0,
+    "selisih_m": 1.0
+   },
+   {
+    "osm_id": "way/972200093",
+    "elevasi_sumber_mdpl": 9.0,
+    "elevasi_srtm90_mdpl": 8.0,
+    "selisih_m": 1.0
+   },
+   {
+    "osm_id": "way/972200094",
+    "elevasi_sumber_mdpl": 9.0,
+    "elevasi_srtm90_mdpl": 8.0,
+    "selisih_m": 1.0
+   },
+   {
+    "osm_id": "way/972200095",
+    "elevasi_sumber_mdpl": 9.0,
+    "elevasi_srtm90_mdpl": 8.0,
+    "selisih_m": 1.0
+   },
+   {
+    "osm_id": "way/972200096",
+    "elevasi_sumber_mdpl": 9.0,
+    "elevasi_srtm90_mdpl": 8.0,
+    "selisih_m": 1.0
+   },
+   {
+    "osm_id": "way/972200097",
+    "elevasi_sumber_mdpl": 9.0,
+    "elevasi_srtm90_mdpl": 8.0,
+    "selisih_m": 1.0
+   },
+   {
+    "osm_id": "way/972200098",
+    "elevasi_sumber_mdpl": 9.0,
+    "elevasi_srtm90_mdpl": 8.0,
+    "selisih_m": 1.0
+   },
+   {
+    "osm_id": "way/972200099",
+    "elevasi_sumber_mdpl": 9.0,
+    "elevasi_srtm90_mdpl": 8.0,
+    "selisih_m": 1.0
+   },
+   {
+    "osm_id": "way/972200100",
+    "elevasi_sumber_mdpl": 9.0,
+    "elevasi_srtm90_mdpl": 8.0,
+    "selisih_m": 1.0
+   },
+   {
+    "osm_id": "way/972200101",
+    "elevasi_sumber_mdpl": 9.0,
+    "elevasi_srtm90_mdpl": 8.0,
+    "selisih_m": 1.0
+   },
+   {
+    "osm_id": "way/972200102",
+    "elevasi_sumber_mdpl": 9.0,
+    "elevasi_srtm90_mdpl": 8.0,
+    "selisih_m": 1.0
+   },
+   {
+    "osm_id": "way/972200103",
+    "elevasi_sumber_mdpl": 9.0,
+    "elevasi_srtm90_mdpl": 8.0,
+    "selisih_m": 1.0
+   },
+   {
+    "osm_id": "way/972200104",
+    "elevasi_sumber_mdpl": 9.0,
+    "elevasi_srtm90_mdpl": 8.0,
+    "selisih_m": 1.0
+   },
+   {
+    "osm_id": "way/972200105",
+    "elevasi_sumber_mdpl": 9.0,
+    "elevasi_srtm90_mdpl": 8.0,
+    "selisih_m": 1.0
+   },
+   {
+    "osm_id": "way/972200106",
+    "elevasi_sumber_mdpl": 9.0,
+    "elevasi_srtm90_mdpl": 8.0,
+    "selisih_m": 1.0
+   },
+   {
+    "osm_id": "way/972200107",
+    "elevasi_sumber_mdpl": 9.0,
+    "elevasi_srtm90_mdpl": 8.0,
+    "selisih_m": 1.0
+   },
+   {
+    "osm_id": "way/972200108",
+    "elevasi_sumber_mdpl": 9.0,
+    "elevasi_srtm90_mdpl": 8.0,
+    "selisih_m": 1.0
+   },
+   {
+    "osm_id": "way/972200109",
+    "elevasi_sumber_mdpl": 9.0,
+    "elevasi_srtm90_mdpl": 8.0,
+    "selisih_m": 1.0
+   },
+   {
+    "osm_id": "way/972200110",
+    "elevasi_sumber_mdpl": 9.0,
+    "elevasi_srtm90_mdpl": 8.0,
+    "selisih_m": 1.0
+   },
+   {
+    "osm_id": "way/972200111",
+    "elevasi_sumber_mdpl": 9.0,
+    "elevasi_srtm90_mdpl": 8.0,
+    "selisih_m": 1.0
+   },
+   {
+    "osm_id": "way/972200112",
+    "elevasi_sumber_mdpl": 9.0,
+    "elevasi_srtm90_mdpl": 8.0,
+    "selisih_m": 1.0
+   },
+   {
+    "osm_id": "way/972200113",
+    "elevasi_sumber_mdpl": 9.0,
+    "elevasi_srtm90_mdpl": 8.0,
+    "selisih_m": 1.0
+   },
+   {
+    "osm_id": "way/972200114",
+    "elevasi_sumber_mdpl": 9.0,
+    "elevasi_srtm90_mdpl": 8.0,
+    "selisih_m": 1.0
+   },
+   {
+    "osm_id": "way/972200115",
+    "elevasi_sumber_mdpl": 9.0,
+    "elevasi_srtm90_mdpl": 8.0,
+    "selisih_m": 1.0
+   },
+   {
+    "osm_id": "way/972200116",
+    "elevasi_sumber_mdpl": 9.0,
+    "elevasi_srtm90_mdpl": 8.0,
+    "selisih_m": 1.0
+   },
+   {
+    "osm_id": "way/972200117",
+    "elevasi_sumber_mdpl": 9.0,
+    "elevasi_srtm90_mdpl": 8.0,
+    "selisih_m": 1.0
+   },
+   {
+    "osm_id": "way/972200118",
+    "elevasi_sumber_mdpl": 9.0,
+    "elevasi_srtm90_mdpl": 8.0,
+    "selisih_m": 1.0
+   },
+   {
+    "osm_id": "way/972200135",
+    "elevasi_sumber_mdpl": 9.0,
+    "elevasi_srtm90_mdpl": 9.0,
+    "selisih_m": 0.0
+   },
+   {
+    "osm_id": "way/972200136",
+    "elevasi_sumber_mdpl": 8.0,
+    "elevasi_srtm90_mdpl": 9.0,
+    "selisih_m": -1.0
+   },
+   {
+    "osm_id": "way/972200137",
+    "elevasi_sumber_mdpl": 9.0,
+    "elevasi_srtm90_mdpl": 9.0,
+    "selisih_m": 0.0
+   },
+   {
+    "osm_id": "way/972200138",
+    "elevasi_sumber_mdpl": 9.0,
+    "elevasi_srtm90_mdpl": 9.0,
+    "selisih_m": 0.0
+   },
+   {
+    "osm_id": "way/972200139",
+    "elevasi_sumber_mdpl": 9.0,
+    "elevasi_srtm90_mdpl": 9.0,
+    "selisih_m": 0.0
+   },
+   {
+    "osm_id": "way/972200140",
+    "elevasi_sumber_mdpl": 8.0,
+    "elevasi_srtm90_mdpl": 8.0,
+    "selisih_m": 0.0
+   },
+   {
+    "osm_id": "way/972200144",
+    "elevasi_sumber_mdpl": 9.0,
+    "elevasi_srtm90_mdpl": 8.0,
+    "selisih_m": 1.0
+   },
+   {
+    "osm_id": "way/972200145",
+    "elevasi_sumber_mdpl": 9.0,
+    "elevasi_srtm90_mdpl": 8.0,
+    "selisih_m": 1.0
+   },
+   {
+    "osm_id": "way/972200146",
+    "elevasi_sumber_mdpl": 9.0,
+    "elevasi_srtm90_mdpl": 8.0,
+    "selisih_m": 1.0
+   },
+   {
+    "osm_id": "way/972200147",
+    "elevasi_sumber_mdpl": 9.0,
+    "elevasi_srtm90_mdpl": 8.0,
+    "selisih_m": 1.0
+   },
+   {
+    "osm_id": "way/972200148",
+    "elevasi_sumber_mdpl": 9.0,
+    "elevasi_srtm90_mdpl": 8.0,
+    "selisih_m": 1.0
+   },
+   {
+    "osm_id": "way/972200149",
+    "elevasi_sumber_mdpl": 9.0,
+    "elevasi_srtm90_mdpl": 8.0,
+    "selisih_m": 1.0
+   },
+   {
+    "osm_id": "way/972200150",
+    "elevasi_sumber_mdpl": 9.0,
+    "elevasi_srtm90_mdpl": 8.0,
+    "selisih_m": 1.0
+   },
+   {
+    "osm_id": "way/972200151",
+    "elevasi_sumber_mdpl": 9.0,
+    "elevasi_srtm90_mdpl": 8.0,
+    "selisih_m": 1.0
+   },
+   {
+    "osm_id": "way/972200152",
+    "elevasi_sumber_mdpl": 9.0,
+    "elevasi_srtm90_mdpl": 8.0,
+    "selisih_m": 1.0
+   },
+   {
+    "osm_id": "way/972200153",
+    "elevasi_sumber_mdpl": 8.0,
+    "elevasi_srtm90_mdpl": 8.0,
+    "selisih_m": 0.0
+   },
+   {
+    "osm_id": "way/972200154",
+    "elevasi_sumber_mdpl": 8.0,
+    "elevasi_srtm90_mdpl": 8.0,
+    "selisih_m": 0.0
+   },
+   {
+    "osm_id": "way/972200155",
+    "elevasi_sumber_mdpl": 8.0,
+    "elevasi_srtm90_mdpl": 8.0,
+    "selisih_m": 0.0
+   },
+   {
+    "osm_id": "way/972200156",
+    "elevasi_sumber_mdpl": 8.0,
+    "elevasi_srtm90_mdpl": 8.0,
+    "selisih_m": 0.0
+   },
+   {
+    "osm_id": "way/972200157",
+    "elevasi_sumber_mdpl": 8.0,
+    "elevasi_srtm90_mdpl": 8.0,
+    "selisih_m": 0.0
+   },
+   {
+    "osm_id": "way/972200158",
+    "elevasi_sumber_mdpl": 9.0,
+    "elevasi_srtm90_mdpl": 8.0,
+    "selisih_m": 1.0
+   },
+   {
+    "osm_id": "way/972200159",
+    "elevasi_sumber_mdpl": 9.0,
+    "elevasi_srtm90_mdpl": 8.0,
+    "selisih_m": 1.0
+   },
+   {
+    "osm_id": "way/972200160",
+    "elevasi_sumber_mdpl": 9.0,
+    "elevasi_srtm90_mdpl": 8.0,
+    "selisih_m": 1.0
+   },
+   {
+    "osm_id": "way/972200161",
+    "elevasi_sumber_mdpl": 9.0,
+    "elevasi_srtm90_mdpl": 8.0,
+    "selisih_m": 1.0
+   },
+   {
+    "osm_id": "way/972200162",
+    "elevasi_sumber_mdpl": 9.0,
+    "elevasi_srtm90_mdpl": 8.0,
+    "selisih_m": 1.0
+   },
+   {
+    "osm_id": "way/972200163",
+    "elevasi_sumber_mdpl": 9.0,
+    "elevasi_srtm90_mdpl": 9.0,
+    "selisih_m": 0.0
+   },
+   {
+    "osm_id": "way/972200164",
+    "elevasi_sumber_mdpl": 9.0,
+    "elevasi_srtm90_mdpl": 8.0,
+    "selisih_m": 1.0
+   },
+   {
+    "osm_id": "way/972200165",
+    "elevasi_sumber_mdpl": 9.0,
+    "elevasi_srtm90_mdpl": 8.0,
+    "selisih_m": 1.0
+   },
+   {
+    "osm_id": "way/972200166",
+    "elevasi_sumber_mdpl": 9.0,
+    "elevasi_srtm90_mdpl": 9.0,
+    "selisih_m": 0.0
+   },
+   {
+    "osm_id": "way/972200167",
+    "elevasi_sumber_mdpl": 9.0,
+    "elevasi_srtm90_mdpl": 8.0,
+    "selisih_m": 1.0
+   },
+   {
+    "osm_id": "way/972200168",
+    "elevasi_sumber_mdpl": 9.0,
+    "elevasi_srtm90_mdpl": 8.0,
+    "selisih_m": 1.0
+   },
+   {
+    "osm_id": "way/972200169",
+    "elevasi_sumber_mdpl": 9.0,
+    "elevasi_srtm90_mdpl": 9.0,
+    "selisih_m": 0.0
+   },
+   {
+    "osm_id": "way/972200170",
+    "elevasi_sumber_mdpl": 8.0,
+    "elevasi_srtm90_mdpl": 8.0,
+    "selisih_m": 0.0
+   },
+   {
+    "osm_id": "way/972200171",
+    "elevasi_sumber_mdpl": 8.0,
+    "elevasi_srtm90_mdpl": 8.0,
+    "selisih_m": 0.0
+   },
+   {
+    "osm_id": "way/972200172",
+    "elevasi_sumber_mdpl": 8.0,
+    "elevasi_srtm90_mdpl": 8.0,
+    "selisih_m": 0.0
+   },
+   {
+    "osm_id": "way/972200173",
+    "elevasi_sumber_mdpl": 8.0,
+    "elevasi_srtm90_mdpl": 8.0,
+    "selisih_m": 0.0
+   },
+   {
+    "osm_id": "way/972200174",
+    "elevasi_sumber_mdpl": 8.0,
+    "elevasi_srtm90_mdpl": 8.0,
+    "selisih_m": 0.0
+   },
+   {
+    "osm_id": "way/972200175",
+    "elevasi_sumber_mdpl": 8.0,
+    "elevasi_srtm90_mdpl": 8.0,
+    "selisih_m": 0.0
+   },
+   {
+    "osm_id": "way/972200176",
+    "elevasi_sumber_mdpl": 8.0,
+    "elevasi_srtm90_mdpl": 8.0,
+    "selisih_m": 0.0
+   },
+   {
+    "osm_id": "way/972200177",
+    "elevasi_sumber_mdpl": 8.0,
+    "elevasi_srtm90_mdpl": 8.0,
+    "selisih_m": 0.0
+   },
+   {
+    "osm_id": "way/972200178",
+    "elevasi_sumber_mdpl": 8.0,
+    "elevasi_srtm90_mdpl": 8.0,
+    "selisih_m": 0.0
+   },
+   {
+    "osm_id": "way/972200179",
+    "elevasi_sumber_mdpl": 8.0,
+    "elevasi_srtm90_mdpl": 8.0,
+    "selisih_m": 0.0
+   },
+   {
+    "osm_id": "way/972404183",
+    "elevasi_sumber_mdpl": 9.0,
+    "elevasi_srtm90_mdpl": 12.0,
+    "selisih_m": -3.0
+   },
+   {
+    "osm_id": "way/972404184",
+    "elevasi_sumber_mdpl": 9.0,
+    "elevasi_srtm90_mdpl": 12.0,
+    "selisih_m": -3.0
+   },
+   {
+    "osm_id": "way/972404185",
+    "elevasi_sumber_mdpl": 9.0,
+    "elevasi_srtm90_mdpl": 12.0,
+    "selisih_m": -3.0
+   },
+   {
+    "osm_id": "way/972404186",
+    "elevasi_sumber_mdpl": 9.0,
+    "elevasi_srtm90_mdpl": 12.0,
+    "selisih_m": -3.0
+   },
+   {
+    "osm_id": "way/972404187",
+    "elevasi_sumber_mdpl": 9.0,
+    "elevasi_srtm90_mdpl": 12.0,
+    "selisih_m": -3.0
+   },
+   {
+    "osm_id": "way/972404188",
+    "elevasi_sumber_mdpl": 9.0,
+    "elevasi_srtm90_mdpl": 12.0,
+    "selisih_m": -3.0
+   },
+   {
+    "osm_id": "way/972405724",
+    "elevasi_sumber_mdpl": 9.0,
+    "elevasi_srtm90_mdpl": 12.0,
+    "selisih_m": -3.0
+   },
+   {
+    "osm_id": "way/972405725",
+    "elevasi_sumber_mdpl": 9.0,
+    "elevasi_srtm90_mdpl": 12.0,
+    "selisih_m": -3.0
+   },
+   {
+    "osm_id": "way/972418723",
+    "elevasi_sumber_mdpl": 4.0,
+    "elevasi_srtm90_mdpl": 4.0,
+    "selisih_m": 0.0
+   },
+   {
+    "osm_id": "way/972418724",
+    "elevasi_sumber_mdpl": 4.0,
+    "elevasi_srtm90_mdpl": 5.0,
+    "selisih_m": -1.0
+   },
+   {
+    "osm_id": "way/972418725",
+    "elevasi_sumber_mdpl": 4.0,
+    "elevasi_srtm90_mdpl": 5.0,
+    "selisih_m": -1.0
+   },
+   {
+    "osm_id": "way/972418726",
+    "elevasi_sumber_mdpl": 4.0,
+    "elevasi_srtm90_mdpl": 5.0,
+    "selisih_m": -1.0
+   },
+   {
+    "osm_id": "way/972418727",
+    "elevasi_sumber_mdpl": 4.0,
+    "elevasi_srtm90_mdpl": 5.0,
+    "selisih_m": -1.0
+   },
+   {
+    "osm_id": "way/972418728",
+    "elevasi_sumber_mdpl": 4.0,
+    "elevasi_srtm90_mdpl": 5.0,
+    "selisih_m": -1.0
+   },
+   {
+    "osm_id": "way/972418729",
+    "elevasi_sumber_mdpl": 4.0,
+    "elevasi_srtm90_mdpl": 6.0,
+    "selisih_m": -2.0
+   },
+   {
+    "osm_id": "way/972418730",
+    "elevasi_sumber_mdpl": 4.0,
+    "elevasi_srtm90_mdpl": 6.0,
+    "selisih_m": -2.0
+   },
+   {
+    "osm_id": "way/972418731",
+    "elevasi_sumber_mdpl": 4.0,
+    "elevasi_srtm90_mdpl": 5.0,
+    "selisih_m": -1.0
+   },
+   {
+    "osm_id": "way/972418732",
+    "elevasi_sumber_mdpl": 4.0,
+    "elevasi_srtm90_mdpl": 5.0,
+    "selisih_m": -1.0
+   },
+   {
+    "osm_id": "way/972418733",
+    "elevasi_sumber_mdpl": 3.0,
+    "elevasi_srtm90_mdpl": 2.0,
+    "selisih_m": 1.0
+   },
+   {
+    "osm_id": "way/972418734",
+    "elevasi_sumber_mdpl": 5.0,
+    "elevasi_srtm90_mdpl": 3.0,
+    "selisih_m": 2.0
+   },
+   {
+    "osm_id": "way/972418735",
+    "elevasi_sumber_mdpl": 3.0,
+    "elevasi_srtm90_mdpl": 4.0,
+    "selisih_m": -1.0
+   },
+   {
+    "osm_id": "way/972427277",
+    "elevasi_sumber_mdpl": 7.0,
+    "elevasi_srtm90_mdpl": 5.0,
+    "selisih_m": 2.0
+   },
+   {
+    "osm_id": "way/972427278",
+    "elevasi_sumber_mdpl": 7.0,
+    "elevasi_srtm90_mdpl": 5.0,
+    "selisih_m": 2.0
+   },
+   {
+    "osm_id": "way/972427279",
+    "elevasi_sumber_mdpl": 8.0,
+    "elevasi_srtm90_mdpl": 4.0,
+    "selisih_m": 4.0
+   },
+   {
+    "osm_id": "way/972427280",
+    "elevasi_sumber_mdpl": 8.0,
+    "elevasi_srtm90_mdpl": 4.0,
+    "selisih_m": 4.0
+   },
+   {
+    "osm_id": "way/972427281",
+    "elevasi_sumber_mdpl": 8.0,
+    "elevasi_srtm90_mdpl": 4.0,
+    "selisih_m": 4.0
+   },
+   {
+    "osm_id": "way/972427285",
+    "elevasi_sumber_mdpl": 8.0,
+    "elevasi_srtm90_mdpl": 4.0,
+    "selisih_m": 4.0
+   },
+   {
+    "osm_id": "way/972427286",
+    "elevasi_sumber_mdpl": 8.0,
+    "elevasi_srtm90_mdpl": 4.0,
+    "selisih_m": 4.0
+   },
+   {
+    "osm_id": "way/972427287",
+    "elevasi_sumber_mdpl": 8.0,
+    "elevasi_srtm90_mdpl": 4.0,
+    "selisih_m": 4.0
+   },
+   {
+    "osm_id": "way/972427288",
+    "elevasi_sumber_mdpl": 8.0,
+    "elevasi_srtm90_mdpl": 4.0,
+    "selisih_m": 4.0
+   },
+   {
+    "osm_id": "way/972427289",
+    "elevasi_sumber_mdpl": 7.0,
+    "elevasi_srtm90_mdpl": 4.0,
+    "selisih_m": 3.0
+   },
+   {
+    "osm_id": "way/972427290",
+    "elevasi_sumber_mdpl": 7.0,
+    "elevasi_srtm90_mdpl": 5.0,
+    "selisih_m": 2.0
+   },
+   {
+    "osm_id": "way/972427291",
+    "elevasi_sumber_mdpl": 7.0,
+    "elevasi_srtm90_mdpl": 5.0,
+    "selisih_m": 2.0
+   },
+   {
+    "osm_id": "way/972427292",
+    "elevasi_sumber_mdpl": 7.0,
+    "elevasi_srtm90_mdpl": 6.0,
+    "selisih_m": 1.0
+   },
+   {
+    "osm_id": "way/972427293",
+    "elevasi_sumber_mdpl": 7.0,
+    "elevasi_srtm90_mdpl": 6.0,
+    "selisih_m": 1.0
+   },
+   {
+    "osm_id": "way/972427294",
+    "elevasi_sumber_mdpl": 7.0,
+    "elevasi_srtm90_mdpl": 5.0,
+    "selisih_m": 2.0
+   },
+   {
+    "osm_id": "way/972427295",
+    "elevasi_sumber_mdpl": 7.0,
+    "elevasi_srtm90_mdpl": 5.0,
+    "selisih_m": 2.0
+   },
+   {
+    "osm_id": "way/972427296",
+    "elevasi_sumber_mdpl": 7.0,
+    "elevasi_srtm90_mdpl": 5.0,
+    "selisih_m": 2.0
+   },
+   {
+    "osm_id": "way/972427300",
+    "elevasi_sumber_mdpl": 8.0,
+    "elevasi_srtm90_mdpl": 5.0,
+    "selisih_m": 3.0
+   },
+   {
+    "osm_id": "way/972427301",
+    "elevasi_sumber_mdpl": 8.0,
+    "elevasi_srtm90_mdpl": 5.0,
+    "selisih_m": 3.0
+   },
+   {
+    "osm_id": "way/972427302",
+    "elevasi_sumber_mdpl": 7.0,
+    "elevasi_srtm90_mdpl": 5.0,
+    "selisih_m": 2.0
+   },
+   {
+    "osm_id": "way/972427303",
+    "elevasi_sumber_mdpl": 7.0,
+    "elevasi_srtm90_mdpl": 5.0,
+    "selisih_m": 2.0
+   },
+   {
+    "osm_id": "way/972427305",
+    "elevasi_sumber_mdpl": 4.0,
+    "elevasi_srtm90_mdpl": 3.0,
+    "selisih_m": 1.0
+   },
+   {
+    "osm_id": "way/972427306",
+    "elevasi_sumber_mdpl": 4.0,
+    "elevasi_srtm90_mdpl": 4.0,
+    "selisih_m": 0.0
+   },
+   {
+    "osm_id": "way/972427307",
+    "elevasi_sumber_mdpl": 4.0,
+    "elevasi_srtm90_mdpl": 4.0,
+    "selisih_m": 0.0
+   },
+   {
+    "osm_id": "way/972427309",
+    "elevasi_sumber_mdpl": 4.0,
+    "elevasi_srtm90_mdpl": 4.0,
+    "selisih_m": 0.0
+   },
+   {
+    "osm_id": "way/972427310",
+    "elevasi_sumber_mdpl": 4.0,
+    "elevasi_srtm90_mdpl": 4.0,
+    "selisih_m": 0.0
+   },
+   {
+    "osm_id": "way/972427311",
+    "elevasi_sumber_mdpl": 4.0,
+    "elevasi_srtm90_mdpl": 4.0,
+    "selisih_m": 0.0
+   },
+   {
+    "osm_id": "way/972427312",
+    "elevasi_sumber_mdpl": 4.0,
+    "elevasi_srtm90_mdpl": 4.0,
+    "selisih_m": 0.0
+   },
+   {
+    "osm_id": "way/972427313",
+    "elevasi_sumber_mdpl": 4.0,
+    "elevasi_srtm90_mdpl": 5.0,
+    "selisih_m": -1.0
+   },
+   {
+    "osm_id": "way/972427314",
+    "elevasi_sumber_mdpl": 5.0,
+    "elevasi_srtm90_mdpl": 5.0,
+    "selisih_m": 0.0
+   },
+   {
+    "osm_id": "way/972427315",
+    "elevasi_sumber_mdpl": 5.0,
+    "elevasi_srtm90_mdpl": 5.0,
+    "selisih_m": 0.0
+   },
+   {
+    "osm_id": "way/972427316",
+    "elevasi_sumber_mdpl": 5.0,
+    "elevasi_srtm90_mdpl": 5.0,
+    "selisih_m": 0.0
+   },
+   {
+    "osm_id": "way/972427317",
+    "elevasi_sumber_mdpl": 5.0,
+    "elevasi_srtm90_mdpl": 5.0,
+    "selisih_m": 0.0
+   },
+   {
+    "osm_id": "way/972427318",
+    "elevasi_sumber_mdpl": 5.0,
+    "elevasi_srtm90_mdpl": 4.0,
+    "selisih_m": 1.0
+   },
+   {
+    "osm_id": "way/972427319",
+    "elevasi_sumber_mdpl": 5.0,
+    "elevasi_srtm90_mdpl": 4.0,
+    "selisih_m": 1.0
+   },
+   {
+    "osm_id": "way/972427320",
+    "elevasi_sumber_mdpl": 5.0,
+    "elevasi_srtm90_mdpl": 4.0,
+    "selisih_m": 1.0
+   },
+   {
+    "osm_id": "way/972427321",
+    "elevasi_sumber_mdpl": 5.0,
+    "elevasi_srtm90_mdpl": 4.0,
+    "selisih_m": 1.0
+   },
+   {
+    "osm_id": "way/972427322",
+    "elevasi_sumber_mdpl": 4.0,
+    "elevasi_srtm90_mdpl": 4.0,
+    "selisih_m": 0.0
+   },
+   {
+    "osm_id": "way/972427323",
+    "elevasi_sumber_mdpl": 4.0,
+    "elevasi_srtm90_mdpl": 5.0,
+    "selisih_m": -1.0
+   },
+   {
+    "osm_id": "way/972427324",
+    "elevasi_sumber_mdpl": 4.0,
+    "elevasi_srtm90_mdpl": 5.0,
+    "selisih_m": -1.0
+   },
+   {
+    "osm_id": "way/972427325",
+    "elevasi_sumber_mdpl": 4.0,
+    "elevasi_srtm90_mdpl": 5.0,
+    "selisih_m": -1.0
+   },
+   {
+    "osm_id": "way/972427326",
+    "elevasi_sumber_mdpl": 5.0,
+    "elevasi_srtm90_mdpl": 5.0,
+    "selisih_m": 0.0
+   },
+   {
+    "osm_id": "way/972427327",
+    "elevasi_sumber_mdpl": 5.0,
+    "elevasi_srtm90_mdpl": 4.0,
+    "selisih_m": 1.0
+   },
+   {
+    "osm_id": "way/972427328",
+    "elevasi_sumber_mdpl": 5.0,
+    "elevasi_srtm90_mdpl": 4.0,
+    "selisih_m": 1.0
+   },
+   {
+    "osm_id": "way/972427329",
+    "elevasi_sumber_mdpl": 5.0,
+    "elevasi_srtm90_mdpl": 4.0,
+    "selisih_m": 1.0
+   },
+   {
+    "osm_id": "way/972427330",
+    "elevasi_sumber_mdpl": 4.0,
+    "elevasi_srtm90_mdpl": 4.0,
+    "selisih_m": 0.0
+   },
+   {
+    "osm_id": "way/972537332",
+    "elevasi_sumber_mdpl": 4.0,
+    "elevasi_srtm90_mdpl": 4.0,
+    "selisih_m": 0.0
+   },
+   {
+    "osm_id": "way/972537335",
+    "elevasi_sumber_mdpl": 4.0,
+    "elevasi_srtm90_mdpl": 5.0,
+    "selisih_m": -1.0
+   },
+   {
+    "osm_id": "way/972537336",
+    "elevasi_sumber_mdpl": 4.0,
+    "elevasi_srtm90_mdpl": 5.0,
+    "selisih_m": -1.0
+   },
+   {
+    "osm_id": "way/990212113",
+    "elevasi_sumber_mdpl": 15.0,
+    "elevasi_srtm90_mdpl": 15.0,
+    "selisih_m": 0.0
+   },
+   {
+    "osm_id": "way/990212114",
+    "elevasi_sumber_mdpl": 15.0,
+    "elevasi_srtm90_mdpl": 15.0,
+    "selisih_m": 0.0
+   },
+   {
+    "osm_id": "way/990212115",
+    "elevasi_sumber_mdpl": 15.0,
+    "elevasi_srtm90_mdpl": 15.0,
+    "selisih_m": 0.0
+   },
+   {
+    "osm_id": "way/990212116",
+    "elevasi_sumber_mdpl": 15.0,
+    "elevasi_srtm90_mdpl": 15.0,
+    "selisih_m": 0.0
+   },
+   {
+    "osm_id": "way/990212117",
+    "elevasi_sumber_mdpl": 15.0,
+    "elevasi_srtm90_mdpl": 16.0,
+    "selisih_m": -1.0
+   },
+   {
+    "osm_id": "way/990212118",
+    "elevasi_sumber_mdpl": 15.0,
+    "elevasi_srtm90_mdpl": 16.0,
+    "selisih_m": -1.0
+   },
+   {
+    "osm_id": "way/990212119",
+    "elevasi_sumber_mdpl": 15.0,
+    "elevasi_srtm90_mdpl": 16.0,
+    "selisih_m": -1.0
+   },
+   {
+    "osm_id": "way/990212120",
+    "elevasi_sumber_mdpl": 15.0,
+    "elevasi_srtm90_mdpl": 16.0,
+    "selisih_m": -1.0
+   },
+   {
+    "osm_id": "way/990212121",
+    "elevasi_sumber_mdpl": 15.0,
+    "elevasi_srtm90_mdpl": 15.0,
+    "selisih_m": 0.0
+   },
+   {
+    "osm_id": "way/990212122",
+    "elevasi_sumber_mdpl": 15.0,
+    "elevasi_srtm90_mdpl": 15.0,
+    "selisih_m": 0.0
+   },
+   {
+    "osm_id": "way/990212123",
+    "elevasi_sumber_mdpl": 15.0,
+    "elevasi_srtm90_mdpl": 15.0,
+    "selisih_m": 0.0
+   },
+   {
+    "osm_id": "way/990212124",
+    "elevasi_sumber_mdpl": 17.0,
+    "elevasi_srtm90_mdpl": 16.0,
+    "selisih_m": 1.0
+   },
+   {
+    "osm_id": "way/990212125",
+    "elevasi_sumber_mdpl": 17.0,
+    "elevasi_srtm90_mdpl": 15.0,
+    "selisih_m": 2.0
+   },
+   {
+    "osm_id": "way/991855440",
+    "elevasi_sumber_mdpl": 7.0,
+    "elevasi_srtm90_mdpl": 5.0,
+    "selisih_m": 2.0
+   },
+   {
+    "osm_id": "way/991855441",
+    "elevasi_sumber_mdpl": 7.0,
+    "elevasi_srtm90_mdpl": 5.0,
+    "selisih_m": 2.0
+   },
+   {
+    "osm_id": "way/991855442",
+    "elevasi_sumber_mdpl": 7.0,
+    "elevasi_srtm90_mdpl": 5.0,
+    "selisih_m": 2.0
+   },
+   {
+    "osm_id": "way/991855443",
+    "elevasi_sumber_mdpl": 7.0,
+    "elevasi_srtm90_mdpl": 5.0,
+    "selisih_m": 2.0
+   },
+   {
+    "osm_id": "way/991855444",
+    "elevasi_sumber_mdpl": 7.0,
+    "elevasi_srtm90_mdpl": 5.0,
+    "selisih_m": 2.0
+   },
+   {
+    "osm_id": "way/991855445",
+    "elevasi_sumber_mdpl": 7.0,
+    "elevasi_srtm90_mdpl": 5.0,
+    "selisih_m": 2.0
+   },
+   {
+    "osm_id": "way/991855446",
+    "elevasi_sumber_mdpl": 7.0,
+    "elevasi_srtm90_mdpl": 5.0,
+    "selisih_m": 2.0
+   },
+   {
+    "osm_id": "way/991855447",
+    "elevasi_sumber_mdpl": 7.0,
+    "elevasi_srtm90_mdpl": 5.0,
+    "selisih_m": 2.0
+   },
+   {
+    "osm_id": "way/991855448",
+    "elevasi_sumber_mdpl": 6.0,
+    "elevasi_srtm90_mdpl": 5.0,
+    "selisih_m": 1.0
+   },
+   {
+    "osm_id": "way/991855449",
+    "elevasi_sumber_mdpl": 6.0,
+    "elevasi_srtm90_mdpl": 4.0,
+    "selisih_m": 2.0
+   },
+   {
+    "osm_id": "way/991855450",
+    "elevasi_sumber_mdpl": 6.0,
+    "elevasi_srtm90_mdpl": 5.0,
+    "selisih_m": 1.0
+   },
+   {
+    "osm_id": "way/991855452",
+    "elevasi_sumber_mdpl": 10.0,
+    "elevasi_srtm90_mdpl": 5.0,
+    "selisih_m": 5.0
+   },
+   {
+    "osm_id": "way/991855453",
+    "elevasi_sumber_mdpl": 10.0,
+    "elevasi_srtm90_mdpl": 5.0,
+    "selisih_m": 5.0
+   },
+   {
+    "osm_id": "way/991855454",
+    "elevasi_sumber_mdpl": 10.0,
+    "elevasi_srtm90_mdpl": 6.0,
+    "selisih_m": 4.0
+   },
+   {
+    "osm_id": "way/991855455",
+    "elevasi_sumber_mdpl": 8.0,
+    "elevasi_srtm90_mdpl": 6.0,
+    "selisih_m": 2.0
+   },
+   {
+    "osm_id": "way/992099438",
+    "elevasi_sumber_mdpl": 6.0,
+    "elevasi_srtm90_mdpl": 5.0,
+    "selisih_m": 1.0
+   },
+   {
+    "osm_id": "way/992099439",
+    "elevasi_sumber_mdpl": 6.0,
+    "elevasi_srtm90_mdpl": 5.0,
+    "selisih_m": 1.0
+   },
+   {
+    "osm_id": "way/992099440",
+    "elevasi_sumber_mdpl": 6.0,
+    "elevasi_srtm90_mdpl": 5.0,
+    "selisih_m": 1.0
+   },
+   {
+    "osm_id": "way/992099441",
+    "elevasi_sumber_mdpl": 6.0,
+    "elevasi_srtm90_mdpl": 5.0,
+    "selisih_m": 1.0
+   },
+   {
+    "osm_id": "way/992099442",
+    "elevasi_sumber_mdpl": 6.0,
+    "elevasi_srtm90_mdpl": 5.0,
+    "selisih_m": 1.0
+   },
+   {
+    "osm_id": "way/992099444",
+    "elevasi_sumber_mdpl": 5.0,
+    "elevasi_srtm90_mdpl": 4.0,
+    "selisih_m": 1.0
+   },
+   {
+    "osm_id": "way/992099445",
+    "elevasi_sumber_mdpl": 5.0,
+    "elevasi_srtm90_mdpl": 4.0,
+    "selisih_m": 1.0
+   },
+   {
+    "osm_id": "way/992099446",
+    "elevasi_sumber_mdpl": 5.0,
+    "elevasi_srtm90_mdpl": 4.0,
+    "selisih_m": 1.0
+   },
+   {
+    "osm_id": "way/992099447",
+    "elevasi_sumber_mdpl": 5.0,
+    "elevasi_srtm90_mdpl": 4.0,
+    "selisih_m": 1.0
+   },
+   {
+    "osm_id": "way/992099448",
+    "elevasi_sumber_mdpl": 5.0,
+    "elevasi_srtm90_mdpl": 4.0,
+    "selisih_m": 1.0
+   },
+   {
+    "osm_id": "way/992099449",
+    "elevasi_sumber_mdpl": 6.0,
+    "elevasi_srtm90_mdpl": 4.0,
+    "selisih_m": 2.0
+   },
+   {
+    "osm_id": "way/992099450",
+    "elevasi_sumber_mdpl": 5.0,
+    "elevasi_srtm90_mdpl": 4.0,
+    "selisih_m": 1.0
+   },
+   {
+    "osm_id": "way/992099451",
+    "elevasi_sumber_mdpl": 5.0,
+    "elevasi_srtm90_mdpl": 4.0,
+    "selisih_m": 1.0
+   },
+   {
+    "osm_id": "way/992099452",
+    "elevasi_sumber_mdpl": 5.0,
+    "elevasi_srtm90_mdpl": 4.0,
+    "selisih_m": 1.0
+   },
+   {
+    "osm_id": "way/992099453",
+    "elevasi_sumber_mdpl": 5.0,
+    "elevasi_srtm90_mdpl": 4.0,
+    "selisih_m": 1.0
+   },
+   {
+    "osm_id": "way/992099454",
+    "elevasi_sumber_mdpl": 5.0,
+    "elevasi_srtm90_mdpl": 4.0,
+    "selisih_m": 1.0
+   },
+   {
+    "osm_id": "way/992099455",
+    "elevasi_sumber_mdpl": 5.0,
+    "elevasi_srtm90_mdpl": 4.0,
+    "selisih_m": 1.0
+   },
+   {
+    "osm_id": "way/992099456",
+    "elevasi_sumber_mdpl": 5.0,
+    "elevasi_srtm90_mdpl": 4.0,
+    "selisih_m": 1.0
+   },
+   {
+    "osm_id": "way/992099457",
+    "elevasi_sumber_mdpl": 5.0,
+    "elevasi_srtm90_mdpl": 4.0,
+    "selisih_m": 1.0
+   },
+   {
+    "osm_id": "way/992099458",
+    "elevasi_sumber_mdpl": 5.0,
+    "elevasi_srtm90_mdpl": 4.0,
+    "selisih_m": 1.0
+   },
+   {
+    "osm_id": "way/992099459",
+    "elevasi_sumber_mdpl": 5.0,
+    "elevasi_srtm90_mdpl": 4.0,
+    "selisih_m": 1.0
+   },
+   {
+    "osm_id": "way/992099460",
+    "elevasi_sumber_mdpl": 5.0,
+    "elevasi_srtm90_mdpl": 4.0,
+    "selisih_m": 1.0
+   },
+   {
+    "osm_id": "way/992099461",
+    "elevasi_sumber_mdpl": 5.0,
+    "elevasi_srtm90_mdpl": 4.0,
+    "selisih_m": 1.0
+   },
+   {
+    "osm_id": "way/992099462",
+    "elevasi_sumber_mdpl": 5.0,
+    "elevasi_srtm90_mdpl": 4.0,
+    "selisih_m": 1.0
+   },
+   {
+    "osm_id": "way/992099463",
+    "elevasi_sumber_mdpl": 5.0,
+    "elevasi_srtm90_mdpl": 4.0,
+    "selisih_m": 1.0
+   },
+   {
+    "osm_id": "way/992099464",
+    "elevasi_sumber_mdpl": 5.0,
+    "elevasi_srtm90_mdpl": 4.0,
+    "selisih_m": 1.0
+   },
+   {
+    "osm_id": "way/992099465",
+    "elevasi_sumber_mdpl": 5.0,
+    "elevasi_srtm90_mdpl": 4.0,
+    "selisih_m": 1.0
+   },
+   {
+    "osm_id": "way/992099466",
+    "elevasi_sumber_mdpl": 5.0,
+    "elevasi_srtm90_mdpl": 4.0,
+    "selisih_m": 1.0
+   },
+   {
+    "osm_id": "way/992099467",
+    "elevasi_sumber_mdpl": 5.0,
+    "elevasi_srtm90_mdpl": 4.0,
+    "selisih_m": 1.0
+   },
+   {
+    "osm_id": "way/992099468",
+    "elevasi_sumber_mdpl": 5.0,
+    "elevasi_srtm90_mdpl": 4.0,
+    "selisih_m": 1.0
+   },
+   {
+    "osm_id": "way/992099469",
+    "elevasi_sumber_mdpl": 5.0,
+    "elevasi_srtm90_mdpl": 4.0,
+    "selisih_m": 1.0
+   },
+   {
+    "osm_id": "way/992099470",
+    "elevasi_sumber_mdpl": 5.0,
+    "elevasi_srtm90_mdpl": 4.0,
+    "selisih_m": 1.0
+   },
+   {
+    "osm_id": "way/992099471",
+    "elevasi_sumber_mdpl": 5.0,
+    "elevasi_srtm90_mdpl": 4.0,
+    "selisih_m": 1.0
+   },
+   {
+    "osm_id": "way/992099472",
+    "elevasi_sumber_mdpl": 5.0,
+    "elevasi_srtm90_mdpl": 4.0,
+    "selisih_m": 1.0
+   },
+   {
+    "osm_id": "way/992099473",
+    "elevasi_sumber_mdpl": 5.0,
+    "elevasi_srtm90_mdpl": 4.0,
+    "selisih_m": 1.0
+   },
+   {
+    "osm_id": "way/992099474",
+    "elevasi_sumber_mdpl": 5.0,
+    "elevasi_srtm90_mdpl": 4.0,
+    "selisih_m": 1.0
+   },
+   {
+    "osm_id": "way/992099475",
+    "elevasi_sumber_mdpl": 5.0,
+    "elevasi_srtm90_mdpl": 4.0,
+    "selisih_m": 1.0
+   },
+   {
+    "osm_id": "way/992099476",
+    "elevasi_sumber_mdpl": 5.0,
+    "elevasi_srtm90_mdpl": 4.0,
+    "selisih_m": 1.0
+   },
+   {
+    "osm_id": "way/992099477",
+    "elevasi_sumber_mdpl": 5.0,
+    "elevasi_srtm90_mdpl": 4.0,
+    "selisih_m": 1.0
+   },
+   {
+    "osm_id": "way/992099478",
+    "elevasi_sumber_mdpl": 5.0,
+    "elevasi_srtm90_mdpl": 5.0,
+    "selisih_m": 0.0
+   },
+   {
+    "osm_id": "way/992099479",
+    "elevasi_sumber_mdpl": 5.0,
+    "elevasi_srtm90_mdpl": 4.0,
+    "selisih_m": 1.0
+   },
+   {
+    "osm_id": "way/992099480",
+    "elevasi_sumber_mdpl": 5.0,
+    "elevasi_srtm90_mdpl": 4.0,
+    "selisih_m": 1.0
+   },
+   {
+    "osm_id": "way/992099481",
+    "elevasi_sumber_mdpl": 5.0,
+    "elevasi_srtm90_mdpl": 4.0,
+    "selisih_m": 1.0
+   },
+   {
+    "osm_id": "way/992099482",
+    "elevasi_sumber_mdpl": 7.0,
+    "elevasi_srtm90_mdpl": 5.0,
+    "selisih_m": 2.0
+   },
+   {
+    "osm_id": "way/992099483",
+    "elevasi_sumber_mdpl": 7.0,
+    "elevasi_srtm90_mdpl": 5.0,
+    "selisih_m": 2.0
+   },
+   {
+    "osm_id": "way/992099484",
+    "elevasi_sumber_mdpl": 7.0,
+    "elevasi_srtm90_mdpl": 5.0,
+    "selisih_m": 2.0
+   },
+   {
+    "osm_id": "way/992099485",
+    "elevasi_sumber_mdpl": 7.0,
+    "elevasi_srtm90_mdpl": 5.0,
+    "selisih_m": 2.0
+   },
+   {
+    "osm_id": "way/992099486",
+    "elevasi_sumber_mdpl": 7.0,
+    "elevasi_srtm90_mdpl": 5.0,
+    "selisih_m": 2.0
+   },
+   {
+    "osm_id": "way/992099487",
+    "elevasi_sumber_mdpl": 7.0,
+    "elevasi_srtm90_mdpl": 5.0,
+    "selisih_m": 2.0
+   },
+   {
+    "osm_id": "way/992099488",
+    "elevasi_sumber_mdpl": 7.0,
+    "elevasi_srtm90_mdpl": 5.0,
+    "selisih_m": 2.0
+   },
+   {
+    "osm_id": "way/992099489",
+    "elevasi_sumber_mdpl": 7.0,
+    "elevasi_srtm90_mdpl": 5.0,
+    "selisih_m": 2.0
+   },
+   {
+    "osm_id": "way/992099490",
+    "elevasi_sumber_mdpl": 7.0,
+    "elevasi_srtm90_mdpl": 5.0,
+    "selisih_m": 2.0
+   },
+   {
+    "osm_id": "way/992099491",
+    "elevasi_sumber_mdpl": 7.0,
+    "elevasi_srtm90_mdpl": 5.0,
+    "selisih_m": 2.0
+   },
+   {
+    "osm_id": "way/992099492",
+    "elevasi_sumber_mdpl": 7.0,
+    "elevasi_srtm90_mdpl": 5.0,
+    "selisih_m": 2.0
+   },
+   {
+    "osm_id": "way/992099493",
+    "elevasi_sumber_mdpl": 7.0,
+    "elevasi_srtm90_mdpl": 5.0,
+    "selisih_m": 2.0
+   },
+   {
+    "osm_id": "way/992099494",
+    "elevasi_sumber_mdpl": 7.0,
+    "elevasi_srtm90_mdpl": 5.0,
+    "selisih_m": 2.0
+   },
+   {
+    "osm_id": "way/992099495",
+    "elevasi_sumber_mdpl": 7.0,
+    "elevasi_srtm90_mdpl": 4.0,
+    "selisih_m": 3.0
+   },
+   {
+    "osm_id": "way/992099496",
+    "elevasi_sumber_mdpl": 7.0,
+    "elevasi_srtm90_mdpl": 5.0,
+    "selisih_m": 2.0
+   },
+   {
+    "osm_id": "way/992099497",
+    "elevasi_sumber_mdpl": 7.0,
+    "elevasi_srtm90_mdpl": 5.0,
+    "selisih_m": 2.0
+   },
+   {
+    "osm_id": "way/992976727",
+    "elevasi_sumber_mdpl": 5.0,
+    "elevasi_srtm90_mdpl": 6.0,
+    "selisih_m": -1.0
+   },
+   {
+    "osm_id": "way/992976728",
+    "elevasi_sumber_mdpl": 5.0,
+    "elevasi_srtm90_mdpl": 5.0,
+    "selisih_m": 0.0
+   },
+   {
+    "osm_id": "way/994106096",
+    "elevasi_sumber_mdpl": 5.0,
+    "elevasi_srtm90_mdpl": 5.0,
+    "selisih_m": 0.0
+   },
+   {
+    "osm_id": "way/994106097",
+    "elevasi_sumber_mdpl": 5.0,
+    "elevasi_srtm90_mdpl": 5.0,
+    "selisih_m": 0.0
+   },
+   {
+    "osm_id": "way/994106098",
+    "elevasi_sumber_mdpl": 5.0,
+    "elevasi_srtm90_mdpl": 6.0,
+    "selisih_m": -1.0
+   },
+   {
+    "osm_id": "way/994106099",
+    "elevasi_sumber_mdpl": 5.0,
+    "elevasi_srtm90_mdpl": 5.0,
+    "selisih_m": 0.0
+   },
+   {
+    "osm_id": "way/994106100",
+    "elevasi_sumber_mdpl": 5.0,
+    "elevasi_srtm90_mdpl": 5.0,
+    "selisih_m": 0.0
+   },
+   {
+    "osm_id": "way/998039275",
+    "elevasi_sumber_mdpl": 15.0,
+    "elevasi_srtm90_mdpl": 12.0,
+    "selisih_m": 3.0
+   },
+   {
+    "osm_id": "way/998039276",
+    "elevasi_sumber_mdpl": 12.0,
+    "elevasi_srtm90_mdpl": 10.0,
+    "selisih_m": 2.0
+   },
+   {
+    "osm_id": "way/998039277",
+    "elevasi_sumber_mdpl": 11.0,
+    "elevasi_srtm90_mdpl": 10.0,
+    "selisih_m": 1.0
+   },
+   {
+    "osm_id": "way/998039278",
+    "elevasi_sumber_mdpl": 11.0,
+    "elevasi_srtm90_mdpl": 12.0,
+    "selisih_m": -1.0
+   },
+   {
+    "osm_id": "way/998039279",
+    "elevasi_sumber_mdpl": 16.0,
+    "elevasi_srtm90_mdpl": 13.0,
+    "selisih_m": 3.0
+   },
+   {
+    "osm_id": "way/998079764",
+    "elevasi_sumber_mdpl": 14.0,
+    "elevasi_srtm90_mdpl": 13.0,
+    "selisih_m": 1.0
+   },
+   {
+    "osm_id": "way/998079765",
+    "elevasi_sumber_mdpl": 14.0,
+    "elevasi_srtm90_mdpl": 14.0,
+    "selisih_m": 0.0
+   },
+   {
+    "osm_id": "way/998079766",
+    "elevasi_sumber_mdpl": 16.0,
+    "elevasi_srtm90_mdpl": 14.0,
+    "selisih_m": 2.0
+   },
+   {
+    "osm_id": "way/1021605694",
+    "elevasi_sumber_mdpl": 2.0,
+    "elevasi_srtm90_mdpl": 3.0,
+    "selisih_m": -1.0
+   },
+   {
+    "osm_id": "way/1041991363",
+    "elevasi_sumber_mdpl": 10.0,
+    "elevasi_srtm90_mdpl": 9.0,
+    "selisih_m": 1.0
+   },
+   {
+    "osm_id": "way/1041991364",
+    "elevasi_sumber_mdpl": 10.0,
+    "elevasi_srtm90_mdpl": 10.0,
+    "selisih_m": 0.0
+   },
+   {
+    "osm_id": "way/1041991365",
+    "elevasi_sumber_mdpl": 10.0,
+    "elevasi_srtm90_mdpl": 10.0,
+    "selisih_m": 0.0
+   },
+   {
+    "osm_id": "way/1215707434",
+    "elevasi_sumber_mdpl": 37.0,
+    "elevasi_srtm90_mdpl": 37.0,
+    "selisih_m": 0.0
+   },
+   {
+    "osm_id": "way/1330877387",
+    "elevasi_sumber_mdpl": 31.0,
+    "elevasi_srtm90_mdpl": 28.0,
+    "selisih_m": 3.0
+   },
+   {
+    "osm_id": "way/1393445375",
+    "elevasi_sumber_mdpl": 5.0,
+    "elevasi_srtm90_mdpl": 1.0,
+    "selisih_m": 4.0
+   },
+   {
+    "osm_id": "way/1393445377",
+    "elevasi_sumber_mdpl": 3.0,
+    "elevasi_srtm90_mdpl": 2.0,
+    "selisih_m": 1.0
+   },
+   {
+    "osm_id": "way/1458884381",
+    "elevasi_sumber_mdpl": 141.0,
+    "elevasi_srtm90_mdpl": 132.0,
+    "selisih_m": 9.0
+   },
+   {
+    "osm_id": "way/1476547517",
+    "elevasi_sumber_mdpl": 2.0,
+    "elevasi_srtm90_mdpl": 3.0,
+    "selisih_m": -1.0
+   },
+   {
+    "osm_id": "way/1497606558",
+    "elevasi_sumber_mdpl": 14.0,
+    "elevasi_srtm90_mdpl": 15.0,
+    "selisih_m": -1.0
+   },
+   {
+    "osm_id": "way/1497606559",
+    "elevasi_sumber_mdpl": 14.0,
+    "elevasi_srtm90_mdpl": 15.0,
+    "selisih_m": -1.0
+   },
+   {
+    "osm_id": "way/1497606560",
+    "elevasi_sumber_mdpl": 14.0,
+    "elevasi_srtm90_mdpl": 15.0,
+    "selisih_m": -1.0
+   },
+   {
+    "osm_id": "way/1497626556",
+    "elevasi_sumber_mdpl": 14.0,
+    "elevasi_srtm90_mdpl": 12.0,
+    "selisih_m": 2.0
+   },
+   {
+    "osm_id": "way/1517671366",
+    "elevasi_sumber_mdpl": 4.0,
+    "elevasi_srtm90_mdpl": 3.0,
+    "selisih_m": 1.0
+   },
+   {
+    "osm_id": "way/1517671367",
+    "elevasi_sumber_mdpl": 4.0,
+    "elevasi_srtm90_mdpl": 3.0,
+    "selisih_m": 1.0
+   },
+   {
+    "osm_id": "way/1517671368",
+    "elevasi_sumber_mdpl": 4.0,
+    "elevasi_srtm90_mdpl": 3.0,
+    "selisih_m": 1.0
+   },
+   {
+    "osm_id": "relation/8593713",
+    "elevasi_sumber_mdpl": 13.0,
+    "elevasi_srtm90_mdpl": 19.0,
+    "selisih_m": -6.0
+   },
+   {
+    "osm_id": "relation/9543924",
+    "elevasi_sumber_mdpl": 20.0,
+    "elevasi_srtm90_mdpl": 15.0,
+    "selisih_m": 5.0
+   },
+   {
+    "osm_id": "relation/9643625",
+    "elevasi_sumber_mdpl": 46.0,
+    "elevasi_srtm90_mdpl": 60.0,
+    "selisih_m": -14.0
+   },
+   {
+    "osm_id": "relation/10369190",
+    "elevasi_sumber_mdpl": 1.0,
+    "elevasi_srtm90_mdpl": 0.0,
+    "selisih_m": 1.0
+   },
+   {
+    "osm_id": "relation/10374614",
+    "elevasi_sumber_mdpl": 6.0,
+    "elevasi_srtm90_mdpl": 7.0,
+    "selisih_m": -1.0
+   }
+  ]
+ },
+ "klasifikasi": {
+  "status": "terhitung",
+  "metode": "Prediksi: poligon landuse/natural/leisure OpenStreetMap dipetakan ke 3 kelas; titik uji acak terstratifikasi di dalam poligon prediksi (seed 20261203). Referensi INDEPENDEN: ESA WorldCover 2021 v200 dibaca sebagai kode raster dari GeoTIFF (COG) di bucket S3 publik ESA (https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_N03E096_Map.tif; petak N03E096; pembacaan rentang HTTP via rasterio, tanpa mengunduh berkas utuh), lalu kode dipetakan ke 3 kelas yang sama dengan aturan eksplisit di kepala skrip ini (Vegetasi: 10/20/30/40/90/95; Terbangun: 50; Badan Air & Terbuka: 60/80/kode lain). Titik & label tidak diubah setelah hasil diketahui.",
+  "seed_sampel": 20261203,
+  "sumber_label_referensi": "data/titik_validasi.geojson (label_referensi dari COG ESA WorldCover S3)",
+  "jumlah_titik_per_kelas_prediksi": {
+   "Vegetasi": 25,
+   "Terbangun": 25,
+   "Badan Air & Terbuka": 25
+  },
+  "titik_dihasilkan": 75,
+  "titik_terbaca_referensinya": 75,
+  "titik_gagal_terbaca": 0,
+  "kelas": [
+   "Vegetasi",
+   "Terbangun",
+   "Badan Air & Terbuka"
+  ],
+  "matriks_konfusi": {
+   "baris_prediksi_kolom_referensi": [
+    [
+     22,
+     3,
+     0
+    ],
+    [
+     8,
+     17,
+     0
+    ],
+    [
+     13,
+     0,
+     12
+    ]
+   ]
+  },
+  "overall_accuracy": 0.68,
+  "overall_accuracy_persen": 68.0,
+  "producer_accuracy": {
+   "Vegetasi": 0.5116,
+   "Terbangun": 0.85,
+   "Badan Air & Terbuka": 1.0
+  },
+  "user_accuracy": {
+   "Vegetasi": 0.88,
+   "Terbangun": 0.68,
+   "Badan Air & Terbuka": 0.48
+  },
+  "cohen_kappa": 0.52,
+  "ambang": {
+   "oa_persen": 85,
+   "kappa": 0.8
+  },
+  "lulus_ambang_oa": false,
+  "lulus_ambang_kappa": false,
+  "interpretasi_kappa": "Landis & Koch: <0,00 buruk; 0,00-0,20 sangat lemah; 0,21-0,40 lemah; 0,41-0,60 sedang; 0,61-0,80 kuat; 0,81-1,00 hampir sempurna.",
+  "catatan": "Referensi WorldCover adalah produk klasifikasi global 10 m — independen dari OSM, tetapi bukan survei lapangan; perbedaan tahun & resolusi ikut terbaca sebagai 'ketidaksepakatan'."
+ },
+ "audit_7_dimensi": {
+  "metode": "Rata-rata berbobot sama atas dimensi yang TERSEDIA (direnormalisasi); aturan skor per dimensi tertulis eksplisit di kepala scripts/hitung_kualitas.py.",
+  "dimensi": {
+   "akurasi": {
+    "skor": 68.0,
+    "dasar": "Overall Accuracy uji klasifikasi vs ESA WorldCover (%)"
+   },
+   "presisi": {
+    "skor": 100,
+    "dasar": "Median desimal koordinat fasilitas = 7"
+   },
+   "kelengkapan": {
+    "skor": 100.0,
+    "dasar": "% properti wajib (osm_id, kategori, lon, lat) terisi"
+   },
+   "konsistensi": {
+    "skor": 99.95,
+    "dasar": "100 x (1 - pelanggaran/cek): titik dalam bbox + segmen rute valid"
+   },
+   "validitas": {
+    "skor": 100.0,
+    "dasar": "% fitur lolos semua aturan bentuk (geometri, rentang koordinat, kategori dikenal, rute utuh)"
+   },
+   "ketepatan_waktu": {
+    "skor": 100,
+    "dasar": "Umur dataset fasilitas mutakhir (0 hari)"
+   },
+   "keunikan": {
+    "skor": 100.0,
+    "dasar": "100 x (1 - osm_id duplikat/total fitur)"
+   }
+  },
+  "jumlah_dimensi_terhitung": 7,
+  "skor_total": 95.42,
+  "kategori": "Sangat Baik — layak dianalisis & dipublikasikan",
+  "rentang_kategori": "85-100 Sangat Baik; 70-84 Baik; 55-69 Cukup; <55 Kurang"
+ }
+}

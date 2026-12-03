@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TIRTA — Data &amp; Dokumentasi</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/halaman.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="brand-bar">
+      <div class="brand-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <polygon points="3 6 9 3 15 6 21 3 21 18 15 21 9 18 3 21"></polygon>
+          <line x1="9" y1="3" x2="9" y2="18"></line>
+          <line x1="15" y1="6" x2="15" y2="21"></line>
+        </svg>
+      </div>
+      <div class="brand-text">
+        <h1 class="brand-title">TIRTA</h1>
+        <p class="brand-sub">WebGIS &amp; Evaluasi Kualitas Data Spasial &mdash; SDG 6 Air Bersih Kota Medan</p>
+      </div>
+    </div>
+    <nav class="nav-pills" aria-label="Navigasi halaman">
+      <a href="index.html">Peta WebGIS</a>
+      <a href="evaluasi.html">Evaluasi Kualitas &amp; Lab</a>
+      <a href="dokumentasi.html" class="aktif">Data &amp; Dokumentasi</a>
+    </nav>
+  </div>
+</header>
+
+<main class="page-wrap">
+
+  <!-- ================= RINGKASAN PROYEK & STUDI KASUS ================= -->
+  <section class="two-col">
+    <article class="card">
+      <h2>Ringkasan Proyek</h2>
+      <p>
+        <strong>TIRTA</strong> (Transformasi, Integrasi, dan Referensi Terpadu Air
+        Bersih Kota Medan) adalah WebGIS untuk <strong>SDG 6 &mdash; Air Bersih dan
+        Sanitasi Layak</strong> (Target 6.1). Proyek ini mengintegrasikan data
+        jaringan air Kota Medan dari era datum <strong>ID74</strong> (arsip 1990-an)
+        dengan pengukuran modern <strong>WGS 84</strong> melalui transformasi
+        <strong>Helmert 7-parameter resmi BIG (EPSG:1833)</strong> dan koreksi
+        tinggi ortometrik (H = h &minus; N), lalu menguji kualitas datanya secara
+        terdokumentasi sebelum dipublikasikan sebagai peta web.
+      </p>
+      <p>
+        Sumber data: OpenStreetMap (via Overpass API) untuk fasilitas air, OSRM
+        untuk jalur pemodelan mengikuti jaringan jalan, BIG (RBI &amp; DEMNAS)
+        sebagai rujukan wilayah dan elevasi, serta Copernicus DEM sebagai
+        pembanding elevasi. Seluruh angka yang tampil di aplikasi ini dihitung dari
+        berkas data saat runtime; metrik kualitas hanya berasal dari
+        <code>data/hasil_kualitas.json</code>.
+      </p>
+
+      <h3>Gejala yang Teramati</h3>
+      <ul class="daftar-gejala">
+        <li>Peta jaringan pipa lama tidak cocok dengan posisi hasil pengukuran GPS di lapangan.</li>
+        <li>Data fasilitas air tersebar dari berbagai sumber dengan datum dan format yang berbeda-beda.</li>
+        <li>Ketinggian titik-titik jaringan untuk analisis tekanan air belum terpetakan secara andal.</li>
+      </ul>
+
+      <h3>Masalah Inti</h3>
+      <div class="kartu-inti">
+        <p>
+          Data jaringan air Kota Medan dari era datum <strong>ID74</strong> (arsip
+          1990-an) dan pengukuran modern <strong>WGS 84</strong> belum terintegrasi
+          secara terdokumentasi, sehingga posisi dan ketinggian fasilitas tidak andal
+          untuk digabungkan bagi perencanaan layanan air bersih <strong>SDG 6
+          (Target 6.1)</strong> &mdash; akses air minum yang aman dan terjangkau
+          untuk semua.
+        </p>
+      </div>
+    </article>
+
+    <article class="card">
+      <h2>Kerangka 5W + 1H + Where &amp; Metode</h2>
+      <table class="tabel-lab">
+        <tr><th>What</th><td>Integrasi data jaringan air bersih yang berasal dari datum berbeda (ID74 dan WGS 84) ke satu referensi terpadu.</td></tr>
+        <tr><th>Who</th><td>Penduduk wilayah layanan PDAM Tirtanadi, operator jaringan, dan Pemerintah Kota Medan sebagai perencana layanan.</td></tr>
+        <tr><th>Where</th><td>Kota Medan dan lingkar metropolitan Sunggal&ndash;Delitua.</td></tr>
+        <tr><th>When</th><td>Arsip jaringan era 1990-an dibandingkan dengan data pengukuran dan citra 2021&ndash;2026.</td></tr>
+        <tr><th>Why</th><td>Perbedaan datum ID74 vs WGS 84 dan ellipsoid acuannya menimbulkan pergeseran posisi sistematis, ditambah sumber data yang tidak harmonis.</td></tr>
+        <tr><th>How</th><td>Transformasi Helmert 7-parameter resmi BIG (EPSG:1833) dan harmonisasi multi-sumber di QGIS/WebGIS, lalu diuji kualitasnya secara terdokumentasi.</td></tr>
+      </table>
+
+      <h3>Pertanyaan Spasial</h3>
+      <ol class="daftar-tanya">
+        <li><span class="q-kode">Q1</span> Seberapa besar pergeseran datum ID74 &rarr; WGS 84 di Medan, dan apakah polanya sistematis (bias datum) atau acak?
+          <span class="q-metode">Transformasi Datum &middot; Uji Posisi</span></li>
+        <li><span class="q-kode">Q2</span> Bagaimana sebaran fasilitas air bersih terhadap sungai dan tutupan lahan di sekitarnya?
+          <span class="q-metode">Overlay / Intersect</span></li>
+        <li><span class="q-kode">Q3</span> Sejauh mana cakupan radius layanan fasilitas air bersih menjangkau kawasan permukiman?
+          <span class="q-metode">Buffer &amp; Proximity</span></li>
+        <li><span class="q-kode">Q4</span> Bagaimana profil elevasi sepanjang jalur jaringan, dan apa artinya bagi tekanan gravitasi aliran air?
+          <span class="q-metode">Analisis Jaringan + DEM</span></li>
+      </ol>
+
+      <h3>Wilayah &amp; Unit Analisis</h3>
+      <p>
+        Wilayah kajian: <strong>Kota Medan</strong> dan lingkar Sunggal&ndash;Delitua.
+        Unit analisis: <strong>kelurahan/kecamatan</strong>.
+        Skala induk 1:50.000, skala detail 1:25.000.
+      </p>
+    </article>
+  </section>
+
+  <!-- ================= RENCANA METODE ================= -->
+  <section class="card">
+    <h2>Rencana Metode</h2>
+    <div class="metode-grid">
+      <div class="kartu metode">
+        <h4>Buffer &amp; Proximity</h4>
+        <p>Menjawab Q3 &mdash; radius jangkauan layanan tiap fasilitas dan kedekatannya dengan permukiman serta sungai.</p>
+      </div>
+      <div class="kartu metode">
+        <h4>Overlay / Intersect</h4>
+        <p>Menjawab Q2 &mdash; menumpangsusunkan fasilitas dengan sungai, batas wilayah, dan tutupan lahan.</p>
+      </div>
+      <div class="kartu metode">
+        <h4>Analisis Jaringan</h4>
+        <p>Menjawab Q4 &mdash; menelusuri jalur antar fasilitas dan membaca profil elevasinya dari DEM untuk tekanan gravitasi.</p>
+      </div>
+      <div class="kartu metode">
+        <h4>Transformasi Datum</h4>
+        <p>Menjawab Q1 &mdash; memindahkan arsip ID74 ke WGS 84 dengan Helmert 7-parameter BIG (EPSG:1833) dan mengukur pergeserannya.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= GRID KARTU DATASET BERNOMOR & UNDUHAN ================= -->
+  <section class="card">
+    <h2>Dataset &amp; Berkas Unduhan</h2>
+    <p class="petunjuk">
+      Tautan di bawah diperiksa keberadaan berkasnya saat halaman dimuat &mdash;
+      kartu yang berkasnya tidak ada disembunyikan otomatis.
+    </p>
+    <div id="daftar-unduhan" class="dataset-grid">
+      <div class="dataset-card" data-unduh="../data/fasilitas_air.geojson">
+        <div class="dataset-card-head">
+          <span class="dataset-num">01</span>
+          <div>
+            <p class="dataset-title">Data Fasilitas Air</p>
+            <p class="dataset-desc">Titik fasilitas air bersih dari OpenStreetMap beserta elevasi Copernicus DEM.</p>
+          </div>
+        </div>
+        <div class="dataset-actions">
+          <span class="format-pill">GeoJSON</span>
+          <a class="btn-unduh" href="../data/fasilitas_air.geojson" download>Unduh GeoJSON</a>
+        </div>
+      </div>
+
+      <div class="dataset-card" data-unduh="../data/fasilitas_id74.geojson">
+        <div class="dataset-card-head">
+          <span class="dataset-num">02</span>
+          <div>
+            <p class="dataset-title">Fasilitas Datum ID74 (Simulasi)</p>
+            <p class="dataset-desc">Posisi arsip ID74 hasil transformasi balik Helmert EPSG:1833 + besar pergeseran per titik.</p>
+          </div>
+        </div>
+        <div class="dataset-actions">
+          <span class="format-pill">GeoJSON</span>
+          <a class="btn-unduh" href="../data/fasilitas_id74.geojson" download>Unduh GeoJSON</a>
+        </div>
+      </div>
+
+      <div class="dataset-card" data-unduh="../data/jalur_pemodelan.geojson">
+        <div class="dataset-card-head">
+          <span class="dataset-num">03</span>
+          <div>
+            <p class="dataset-title">Jalur Pemodelan (OSRM)</p>
+            <p class="dataset-desc">Rute OSRM antar fasilitas utama mengikuti jalan &mdash; bukan data resmi PDAM.</p>
+          </div>
+        </div>
+        <div class="dataset-actions">
+          <span class="format-pill">GeoJSON</span>
+          <a class="btn-unduh" href="../data/jalur_pemodelan.geojson" download>Unduh GeoJSON</a>
+        </div>
+      </div>
+
+      <div class="dataset-card" data-unduh="../data/batas_kota.geojson">
+        <div class="dataset-card-head">
+          <span class="dataset-num">04</span>
+          <div>
+            <p class="dataset-title">Batas Kota Medan</p>
+            <p class="dataset-desc">Poligon batas administrasi Kota Medan dari OpenStreetMap.</p>
+          </div>
+        </div>
+        <div class="dataset-actions">
+          <span class="format-pill">GeoJSON</span>
+          <a class="btn-unduh" href="../data/batas_kota.geojson" download>Unduh GeoJSON</a>
+        </div>
+      </div>
+
+      <div class="dataset-card" data-unduh="../data/kecamatan.geojson">
+        <div class="dataset-card-head">
+          <span class="dataset-num">05</span>
+          <div>
+            <p class="dataset-title">Kecamatan Kota Medan (OSM)</p>
+            <p class="dataset-desc">Poligon kecamatan Kota Medan hasil penyaringan geometris dari OSM.</p>
+          </div>
+        </div>
+        <div class="dataset-actions">
+          <span class="format-pill">GeoJSON</span>
+          <a class="btn-unduh" href="../data/kecamatan.geojson" download>Unduh GeoJSON</a>
+        </div>
+      </div>
+
+      <div class="dataset-card" data-unduh="../data/kecamatan_big.geojson">
+        <div class="dataset-card-head">
+          <span class="dataset-num">06</span>
+          <div>
+            <p class="dataset-title">Batas Kecamatan RBI (BIG)</p>
+            <p class="dataset-desc">Poligon kecamatan resmi BIG via ArcGIS REST untuk konteks wilayah.</p>
+          </div>
+        </div>
+        <div class="dataset-actions">
+          <span class="format-pill">GeoJSON</span>
+          <a class="btn-unduh" href="../data/kecamatan_big.geojson" download>Unduh GeoJSON</a>
+        </div>
+      </div>
+
+      <div class="dataset-card" data-unduh="../data/sungai.geojson">
+        <div class="dataset-card-head">
+          <span class="dataset-num">07</span>
+          <div>
+            <p class="dataset-title">Jaringan Sungai</p>
+            <p class="dataset-desc">Segmen sungai bernama di Kota Medan dari OpenStreetMap.</p>
+          </div>
+        </div>
+        <div class="dataset-actions">
+          <span class="format-pill">GeoJSON</span>
+          <a class="btn-unduh" href="../data/sungai.geojson" download>Unduh GeoJSON</a>
+        </div>
+      </div>
+
+      <div class="dataset-card" data-unduh="../data/tutupan_lahan.geojson">
+        <div class="dataset-card-head">
+          <span class="dataset-num">08</span>
+          <div>
+            <p class="dataset-title">Tutupan Lahan (Konteks)</p>
+            <p class="dataset-desc">Poligon tutupan lahan OSM 3 kelas &mdash; diturunkan menjadi layer konteks.</p>
+          </div>
+        </div>
+        <div class="dataset-actions">
+          <span class="format-pill">GeoJSON</span>
+          <a class="btn-unduh" href="../data/tutupan_lahan.geojson" download>Unduh GeoJSON</a>
+        </div>
+      </div>
+
+      <div class="dataset-card" data-unduh="../data/titik_validasi.geojson">
+        <div class="dataset-card-head">
+          <span class="dataset-num">09</span>
+          <div>
+            <p class="dataset-title">Titik Validasi Klasifikasi</p>
+            <p class="dataset-desc">Titik uji prediksi OSM vs referensi ESA WorldCover 2021 untuk matriks konfusi.</p>
+          </div>
+        </div>
+        <div class="dataset-actions">
+          <span class="format-pill">GeoJSON</span>
+          <a class="btn-unduh" href="../data/titik_validasi.geojson" download>Unduh GeoJSON</a>
+        </div>
+      </div>
+
+      <div class="dataset-card" data-unduh="../data/hasil_kualitas.json">
+        <div class="dataset-card-head">
+          <span class="dataset-num">10</span>
+          <div>
+            <p class="dataset-title">Hasil Uji Kualitas</p>
+            <p class="dataset-desc">Satu-satunya sumber angka kualitas proyek ini (dihitung oleh skrip).</p>
+          </div>
+        </div>
+        <div class="dataset-actions">
+          <span class="format-pill">JSON</span>
+          <a class="btn-unduh" href="../data/hasil_kualitas.json" download>Unduh JSON</a>
+        </div>
+      </div>
+
+      <div class="dataset-card" data-unduh="../data/register_data.csv">
+        <div class="dataset-card-head">
+          <span class="dataset-num">11</span>
+          <div>
+            <p class="dataset-title">Register Data</p>
+            <p class="dataset-desc">Inventarisasi dataset, sumber, tanggal perolehan, CRS asli, dan cakupan.</p>
+          </div>
+        </div>
+        <div class="dataset-actions">
+          <span class="format-pill">CSV</span>
+          <a class="btn-unduh" href="../data/register_data.csv" download>Unduh CSV</a>
+        </div>
+      </div>
+
+      <div class="dataset-card" data-unduh="../qgis/tirta.qgz">
+        <div class="dataset-card-head">
+          <span class="dataset-num">12</span>
+          <div>
+            <p class="dataset-title">Proyek QGIS TIRTA</p>
+            <p class="dataset-desc">Berkas proyek QGIS beserta susunan layer dan gayanya.</p>
+          </div>
+        </div>
+        <div class="dataset-actions">
+          <span class="format-pill">QGZ</span>
+          <a class="btn-unduh" href="../qgis/tirta.qgz" download>Unduh QGZ</a>
+        </div>
+      </div>
+
+      <div class="dataset-card" data-unduh="../README.md">
+        <div class="dataset-card-head">
+          <span class="dataset-num">13</span>
+          <div>
+            <p class="dataset-title">README Proyek</p>
+            <p class="dataset-desc">Dokumentasi utama repositori dan panduan reproduksi.</p>
+          </div>
+        </div>
+        <div class="dataset-actions">
+          <span class="format-pill">Markdown</span>
+          <a class="btn-unduh" href="../README.md">Buka README</a>
+        </div>
+      </div>
+
+      <div class="dataset-card" data-unduh="../DOKUMEN-TAHAP-1-TIRTA.md">
+        <div class="dataset-card-head">
+          <span class="dataset-num">14</span>
+          <div>
+            <p class="dataset-title">Dokumen Tahap 1 (Kanvas Proyek)</p>
+            <p class="dataset-desc">Identifikasi masalah &amp; eksplorasi kualitas dataset (Materi 13).</p>
+          </div>
+        </div>
+        <div class="dataset-actions">
+          <span class="format-pill">Markdown</span>
+          <a class="btn-unduh" href="../DOKUMEN-TAHAP-1-TIRTA.md">Buka Dokumen</a>
+        </div>
+      </div>
+    </div>
+    <p id="unduhan-kosong" class="belum-tersedia" hidden>
+      Berkas unduhan belum dapat diperiksa/dimuat dari lokasi halaman ini.
+    </p>
+  </section>
+
+  <!-- ================= KATALOG DATASET (REGISTER CSV) ================= -->
+  <section class="card">
+    <h2>Katalog Dataset (Register Data)</h2>
+    <p class="petunjuk">
+      Tabel berikut dirender langsung dari <code>data/register_data.csv</code> saat
+      halaman dimuat &mdash; seluruh baris dan kolom ditampilkan apa adanya.
+    </p>
+    <div id="katalog-isi" style="margin-top:10px;">
+      <p class="petunjuk">Memuat register data&hellip;</p>
+    </div>
+  </section>
+
+  <!-- ================= TABEL ATRIBUT FASILITAS (KLIK FOKUS PETA) ================= -->
+  <section class="card">
+    <h2>Tabel Atribut Fasilitas</h2>
+    <p class="petunjuk">
+      Dirender langsung dari <code>data/fasilitas_air.geojson</code>. Klik salah satu baris untuk
+      membuka halaman Peta WebGIS dan memfokuskan peta pada fasilitas tersebut.
+    </p>
+    <div class="lab-kontrol">
+      <input type="search" id="filter-atribut" class="filter-input" placeholder="Saring nama atau kategori fasilitas&hellip;" autocomplete="off" style="min-width:260px;flex:1;max-width:420px;">
+      <span id="atribut-info" class="petunjuk">Memuat atribut fasilitas&hellip;</span>
+    </div>
+    <div id="tabel-atribut" class="tabel-scroll">
+      <p class="petunjuk">Memuat atribut fasilitas&hellip;</p>
+    </div>
+  </section>
+
+  <!-- ================= GEODESI & TABEL PERGESERAN ================= -->
+  <section class="card">
+    <h2>Geodesi: ID74 &rarr; WGS 84</h2>
+    <p>
+      Data jaringan pipa lama Kota Medan (era 1990-an) masih berdatum
+      <strong>ID74</strong>, sedangkan pengukuran GPS modern memakai
+      <strong>WGS 84</strong>. Keduanya tidak dapat ditumpangsusunkan begitu
+      saja: ada pergeseran posisi sistematis yang harus dikoreksi, bukan
+      dirata-ratakan.
+    </p>
+    <p>
+      TIRTA memakai transformasi <strong>Helmert 7-parameter resmi BIG
+      (EPSG:1833)</strong> untuk memindahkan koordinat arsip ID74 ke WGS 84.
+      Transformasi ini bekerja pada koordinat geosentris: posisi pada ellipsoid
+      ID74 diubah ke kerangka WGS 84 melalui tiga pergeseran sumbu
+      (translasi X, Y, Z), tiga rotasi sumbu yang sangat kecil, dan satu faktor
+      skala &mdash; tujuh parameter yang ditetapkan resmi oleh BIG untuk
+      wilayah Indonesia. Karena parameternya berlaku nasional dan konsisten,
+      pergeseran yang dihasilkan di Medan berpola sistematis (bias datum), dan
+      besarnya dapat diukur titik demi titik seperti pada tabel di bawah.
+    </p>
+    <p>
+      Untuk ketinggian, tinggi ellipsoid (<em>h</em>) dari pengukuran GNSS tidak
+      sama dengan tinggi ortometrik (<em>H</em>) yang dipakai perencanaan
+      jaringan air. Keduanya dihubungkan oleh undulasi geoid (<em>N</em>) melalui
+      hubungan <strong>H = h &minus; N</strong>: tinggi ortometrik diperoleh dari
+      tinggi ellipsoid dikurangi undulasi geoid pada titik tersebut. Koreksi ini
+      penting karena analisis tekanan gravitasi aliran air harus memakai tinggi
+      ortometrik &mdash; ketinggian terhadap permukaan laut rata-rata &mdash;
+      bukan tinggi ellipsoid.
+    </p>
+    <p>
+      Layer ID74 pada proyek ini dihasilkan dengan transformasi balik dari
+      posisi WGS 84 fasilitas saat ini, sehingga besar pergeseran datum terukur
+      langsung dari datanya; konsistensi transformasi bolak-baliknya teruji pada
+      bagian Uji Posisi di halaman Evaluasi Kualitas.
+    </p>
+
+    <h3>Tabel Pergeseran Datum per Fasilitas</h3>
+    <p class="petunjuk">
+      Diurutkan dari pergeseran 2D terbesar. Nama memakai atribut nama fasilitas;
+      fasilitas tanpa nama ditampilkan dengan osm_id-nya.
+    </p>
+    <div id="tabel-geser">
+      <p class="petunjuk">Memuat layer ID74&hellip;</p>
+    </div>
+  </section>
+
+  <!-- ================= CARA MENJALANKAN LOKAL ================= -->
+  <section class="card">
+    <h2>Cara Menjalankan Lokal</h2>
+    <p>
+      Jalankan server statis dari folder proyek (atau klik dua kali <code>MULAI.bat</code>), lalu buka folder
+      <code>web/</code>: <code>python -m http.server 8000</code> kemudian akses
+      <code>http://localhost:8000/web/</code>. Membuka berkas HTML langsung
+      (<code>file://</code>) membuat browser memblokir pemuatan data.
+    </p>
+  </section>
+
+  <footer class="halaman-kaki">
+    <strong>Keterbatasan:</strong> jalur pada peta proyek ini adalah
+    <em>pemodelan</em> mengikuti jaringan jalan, <strong>bukan data resmi PDAM
+    Tirtanadi</strong>. Referensi uji klasifikasi berasal dari ESA WorldCover 2021,
+    bukan survei lapangan.<br>
+    &copy; Kontributor OpenStreetMap &middot; TIRTA &mdash; Proyek SIG Web SDG 6,
+    Universitas Sumatera Utara
+  </footer>
+
+</main>
+
+<script src="js/dokumentasi.js"></script>
+</body>
+</html>

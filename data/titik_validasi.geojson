@@ -1,0 +1,1430 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6196265,
+     3.4894174
+    ]
+   },
+   "properties": {
+    "id": 1,
+    "label_prediksi": "Vegetasi",
+    "label_referensi": "Vegetasi",
+    "kelas_worldcover": "Tree cover",
+    "sumber_poligon_osm": "way/927996959",
+    "seed_sampel": 20261203,
+    "kode_worldcover": 10
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6103065,
+     3.4841634
+    ]
+   },
+   "properties": {
+    "id": 2,
+    "label_prediksi": "Vegetasi",
+    "label_referensi": "Vegetasi",
+    "kelas_worldcover": "Tree cover",
+    "sumber_poligon_osm": "way/927996959",
+    "seed_sampel": 20261203,
+    "kode_worldcover": 10
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6156158,
+     3.4877314
+    ]
+   },
+   "properties": {
+    "id": 3,
+    "label_prediksi": "Vegetasi",
+    "label_referensi": "Vegetasi",
+    "kelas_worldcover": "Tree cover",
+    "sumber_poligon_osm": "way/927996959",
+    "seed_sampel": 20261203,
+    "kode_worldcover": 10
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6100859,
+     3.4942296
+    ]
+   },
+   "properties": {
+    "id": 4,
+    "label_prediksi": "Vegetasi",
+    "label_referensi": "Vegetasi",
+    "kelas_worldcover": "Tree cover",
+    "sumber_poligon_osm": "way/927996959",
+    "seed_sampel": 20261203,
+    "kode_worldcover": 10
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.8887245,
+     3.6539719
+    ]
+   },
+   "properties": {
+    "id": 5,
+    "label_prediksi": "Vegetasi",
+    "label_referensi": "Vegetasi",
+    "kelas_worldcover": "Grassland",
+    "sumber_poligon_osm": "way/807818972",
+    "seed_sampel": 20261203,
+    "kode_worldcover": 30
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.605768,
+     3.4787354
+    ]
+   },
+   "properties": {
+    "id": 6,
+    "label_prediksi": "Vegetasi",
+    "label_referensi": "Terbangun",
+    "kelas_worldcover": "Built-up",
+    "sumber_poligon_osm": "way/927996959",
+    "seed_sampel": 20261203,
+    "kode_worldcover": 50
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6616892,
+     3.5287453
+    ]
+   },
+   "properties": {
+    "id": 7,
+    "label_prediksi": "Vegetasi",
+    "label_referensi": "Vegetasi",
+    "kelas_worldcover": "Tree cover",
+    "sumber_poligon_osm": "way/549181776",
+    "seed_sampel": 20261203,
+    "kode_worldcover": 10
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.614839,
+     3.4662645
+    ]
+   },
+   "properties": {
+    "id": 8,
+    "label_prediksi": "Vegetasi",
+    "label_referensi": "Vegetasi",
+    "kelas_worldcover": "Tree cover",
+    "sumber_poligon_osm": "way/927996959",
+    "seed_sampel": 20261203,
+    "kode_worldcover": 10
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.712836,
+     3.6407815
+    ]
+   },
+   "properties": {
+    "id": 9,
+    "label_prediksi": "Vegetasi",
+    "label_referensi": "Vegetasi",
+    "kelas_worldcover": "Grassland",
+    "sumber_poligon_osm": "way/599382297",
+    "seed_sampel": 20261203,
+    "kode_worldcover": 30
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6169854,
+     3.4683676
+    ]
+   },
+   "properties": {
+    "id": 10,
+    "label_prediksi": "Vegetasi",
+    "label_referensi": "Vegetasi",
+    "kelas_worldcover": "Tree cover",
+    "sumber_poligon_osm": "way/927996959",
+    "seed_sampel": 20261203,
+    "kode_worldcover": 10
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6234543,
+     3.4988694
+    ]
+   },
+   "properties": {
+    "id": 11,
+    "label_prediksi": "Vegetasi",
+    "label_referensi": "Vegetasi",
+    "kelas_worldcover": "Cropland",
+    "sumber_poligon_osm": "way/927996959",
+    "seed_sampel": 20261203,
+    "kode_worldcover": 40
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6072257,
+     3.4755191
+    ]
+   },
+   "properties": {
+    "id": 12,
+    "label_prediksi": "Vegetasi",
+    "label_referensi": "Vegetasi",
+    "kelas_worldcover": "Tree cover",
+    "sumber_poligon_osm": "way/927996959",
+    "seed_sampel": 20261203,
+    "kode_worldcover": 10
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6602552,
+     3.5307377
+    ]
+   },
+   "properties": {
+    "id": 13,
+    "label_prediksi": "Vegetasi",
+    "label_referensi": "Vegetasi",
+    "kelas_worldcover": "Grassland",
+    "sumber_poligon_osm": "way/549181776",
+    "seed_sampel": 20261203,
+    "kode_worldcover": 30
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6068838,
+     3.482698
+    ]
+   },
+   "properties": {
+    "id": 14,
+    "label_prediksi": "Vegetasi",
+    "label_referensi": "Vegetasi",
+    "kelas_worldcover": "Grassland",
+    "sumber_poligon_osm": "way/927996959",
+    "seed_sampel": 20261203,
+    "kode_worldcover": 30
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6426606,
+     3.4815319
+    ]
+   },
+   "properties": {
+    "id": 15,
+    "label_prediksi": "Vegetasi",
+    "label_referensi": "Vegetasi",
+    "kelas_worldcover": "Tree cover",
+    "sumber_poligon_osm": "way/288138764",
+    "seed_sampel": 20261203,
+    "kode_worldcover": 10
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6170422,
+     3.4864024
+    ]
+   },
+   "properties": {
+    "id": 16,
+    "label_prediksi": "Vegetasi",
+    "label_referensi": "Vegetasi",
+    "kelas_worldcover": "Cropland",
+    "sumber_poligon_osm": "way/927996959",
+    "seed_sampel": 20261203,
+    "kode_worldcover": 40
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6161754,
+     3.4948029
+    ]
+   },
+   "properties": {
+    "id": 17,
+    "label_prediksi": "Vegetasi",
+    "label_referensi": "Terbangun",
+    "kelas_worldcover": "Built-up",
+    "sumber_poligon_osm": "way/927996959",
+    "seed_sampel": 20261203,
+    "kode_worldcover": 50
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6194494,
+     3.4670642
+    ]
+   },
+   "properties": {
+    "id": 18,
+    "label_prediksi": "Vegetasi",
+    "label_referensi": "Vegetasi",
+    "kelas_worldcover": "Tree cover",
+    "sumber_poligon_osm": "way/927996959",
+    "seed_sampel": 20261203,
+    "kode_worldcover": 10
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6695844,
+     3.5570662
+    ]
+   },
+   "properties": {
+    "id": 19,
+    "label_prediksi": "Vegetasi",
+    "label_referensi": "Vegetasi",
+    "kelas_worldcover": "Grassland",
+    "sumber_poligon_osm": "way/416015985",
+    "seed_sampel": 20261203,
+    "kode_worldcover": 30
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6869512,
+     3.5238359
+    ]
+   },
+   "properties": {
+    "id": 20,
+    "label_prediksi": "Vegetasi",
+    "label_referensi": "Terbangun",
+    "kelas_worldcover": "Built-up",
+    "sumber_poligon_osm": "way/548455800",
+    "seed_sampel": 20261203,
+    "kode_worldcover": 50
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6352352,
+     3.6395105
+    ]
+   },
+   "properties": {
+    "id": 21,
+    "label_prediksi": "Vegetasi",
+    "label_referensi": "Vegetasi",
+    "kelas_worldcover": "Grassland",
+    "sumber_poligon_osm": "way/605663019",
+    "seed_sampel": 20261203,
+    "kode_worldcover": 30
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6144933,
+     3.4823624
+    ]
+   },
+   "properties": {
+    "id": 22,
+    "label_prediksi": "Vegetasi",
+    "label_referensi": "Vegetasi",
+    "kelas_worldcover": "Tree cover",
+    "sumber_poligon_osm": "way/927996959",
+    "seed_sampel": 20261203,
+    "kode_worldcover": 10
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6140294,
+     3.4783719
+    ]
+   },
+   "properties": {
+    "id": 23,
+    "label_prediksi": "Vegetasi",
+    "label_referensi": "Vegetasi",
+    "kelas_worldcover": "Tree cover",
+    "sumber_poligon_osm": "way/927996959",
+    "seed_sampel": 20261203,
+    "kode_worldcover": 10
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6788015,
+     3.5906726
+    ]
+   },
+   "properties": {
+    "id": 24,
+    "label_prediksi": "Vegetasi",
+    "label_referensi": "Vegetasi",
+    "kelas_worldcover": "Grassland",
+    "sumber_poligon_osm": "way/1526658569",
+    "seed_sampel": 20261203,
+    "kode_worldcover": 30
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6839171,
+     3.575458
+    ]
+   },
+   "properties": {
+    "id": 25,
+    "label_prediksi": "Vegetasi",
+    "label_referensi": "Vegetasi",
+    "kelas_worldcover": "Tree cover",
+    "sumber_poligon_osm": "way/60828387",
+    "seed_sampel": 20261203,
+    "kode_worldcover": 10
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7050242,
+     3.678049
+    ]
+   },
+   "properties": {
+    "id": 26,
+    "label_prediksi": "Terbangun",
+    "label_referensi": "Vegetasi",
+    "kelas_worldcover": "Grassland",
+    "sumber_poligon_osm": "way/1064373112",
+    "seed_sampel": 20261203,
+    "kode_worldcover": 30
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7017095,
+     3.6660794
+    ]
+   },
+   "properties": {
+    "id": 27,
+    "label_prediksi": "Terbangun",
+    "label_referensi": "Terbangun",
+    "kelas_worldcover": "Built-up",
+    "sumber_poligon_osm": "way/1064373111",
+    "seed_sampel": 20261203,
+    "kode_worldcover": 50
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7025362,
+     3.6700205
+    ]
+   },
+   "properties": {
+    "id": 28,
+    "label_prediksi": "Terbangun",
+    "label_referensi": "Terbangun",
+    "kelas_worldcover": "Built-up",
+    "sumber_poligon_osm": "way/1064373111",
+    "seed_sampel": 20261203,
+    "kode_worldcover": 50
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.730606,
+     3.6070885
+    ]
+   },
+   "properties": {
+    "id": 29,
+    "label_prediksi": "Terbangun",
+    "label_referensi": "Vegetasi",
+    "kelas_worldcover": "Grassland",
+    "sumber_poligon_osm": "way/1043794485",
+    "seed_sampel": 20261203,
+    "kode_worldcover": 30
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6969233,
+     3.6302479
+    ]
+   },
+   "properties": {
+    "id": 30,
+    "label_prediksi": "Terbangun",
+    "label_referensi": "Terbangun",
+    "kelas_worldcover": "Built-up",
+    "sumber_poligon_osm": "way/223671323",
+    "seed_sampel": 20261203,
+    "kode_worldcover": 50
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7075115,
+     3.6799441
+    ]
+   },
+   "properties": {
+    "id": 31,
+    "label_prediksi": "Terbangun",
+    "label_referensi": "Terbangun",
+    "kelas_worldcover": "Built-up",
+    "sumber_poligon_osm": "way/1064373112",
+    "seed_sampel": 20261203,
+    "kode_worldcover": 50
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7420829,
+     3.697858
+    ]
+   },
+   "properties": {
+    "id": 32,
+    "label_prediksi": "Terbangun",
+    "label_referensi": "Terbangun",
+    "kelas_worldcover": "Built-up",
+    "sumber_poligon_osm": "way/60769173",
+    "seed_sampel": 20261203,
+    "kode_worldcover": 50
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7047529,
+     3.5864384
+    ]
+   },
+   "properties": {
+    "id": 33,
+    "label_prediksi": "Terbangun",
+    "label_referensi": "Terbangun",
+    "kelas_worldcover": "Built-up",
+    "sumber_poligon_osm": "way/246751972",
+    "seed_sampel": 20261203,
+    "kode_worldcover": 50
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6637287,
+     3.6245288
+    ]
+   },
+   "properties": {
+    "id": 34,
+    "label_prediksi": "Terbangun",
+    "label_referensi": "Terbangun",
+    "kelas_worldcover": "Built-up",
+    "sumber_poligon_osm": "way/1042974509",
+    "seed_sampel": 20261203,
+    "kode_worldcover": 50
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6253086,
+     3.7219714
+    ]
+   },
+   "properties": {
+    "id": 35,
+    "label_prediksi": "Terbangun",
+    "label_referensi": "Terbangun",
+    "kelas_worldcover": "Built-up",
+    "sumber_poligon_osm": "way/1054146790",
+    "seed_sampel": 20261203,
+    "kode_worldcover": 50
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.676202,
+     3.5833908
+    ]
+   },
+   "properties": {
+    "id": 36,
+    "label_prediksi": "Terbangun",
+    "label_referensi": "Terbangun",
+    "kelas_worldcover": "Built-up",
+    "sumber_poligon_osm": "way/288597918",
+    "seed_sampel": 20261203,
+    "kode_worldcover": 50
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6195872,
+     3.5845938
+    ]
+   },
+   "properties": {
+    "id": 37,
+    "label_prediksi": "Terbangun",
+    "label_referensi": "Terbangun",
+    "kelas_worldcover": "Built-up",
+    "sumber_poligon_osm": "way/1047612418",
+    "seed_sampel": 20261203,
+    "kode_worldcover": 50
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7288475,
+     3.6099366
+    ]
+   },
+   "properties": {
+    "id": 38,
+    "label_prediksi": "Terbangun",
+    "label_referensi": "Vegetasi",
+    "kelas_worldcover": "Tree cover",
+    "sumber_poligon_osm": "way/1043794485",
+    "seed_sampel": 20261203,
+    "kode_worldcover": 10
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6939172,
+     3.6760806
+    ]
+   },
+   "properties": {
+    "id": 39,
+    "label_prediksi": "Terbangun",
+    "label_referensi": "Vegetasi",
+    "kelas_worldcover": "Tree cover",
+    "sumber_poligon_osm": "way/1064373109",
+    "seed_sampel": 20261203,
+    "kode_worldcover": 10
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.695693,
+     3.6370433
+    ]
+   },
+   "properties": {
+    "id": 40,
+    "label_prediksi": "Terbangun",
+    "label_referensi": "Terbangun",
+    "kelas_worldcover": "Built-up",
+    "sumber_poligon_osm": "way/337644579",
+    "seed_sampel": 20261203,
+    "kode_worldcover": 50
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6863994,
+     3.6782298
+    ]
+   },
+   "properties": {
+    "id": 41,
+    "label_prediksi": "Terbangun",
+    "label_referensi": "Terbangun",
+    "kelas_worldcover": "Built-up",
+    "sumber_poligon_osm": "way/1064373109",
+    "seed_sampel": 20261203,
+    "kode_worldcover": 50
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.645723,
+     3.6228399
+    ]
+   },
+   "properties": {
+    "id": 42,
+    "label_prediksi": "Terbangun",
+    "label_referensi": "Vegetasi",
+    "kelas_worldcover": "Tree cover",
+    "sumber_poligon_osm": "way/60712460",
+    "seed_sampel": 20261203,
+    "kode_worldcover": 10
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6642763,
+     3.6580861
+    ]
+   },
+   "properties": {
+    "id": 43,
+    "label_prediksi": "Terbangun",
+    "label_referensi": "Vegetasi",
+    "kelas_worldcover": "Tree cover",
+    "sumber_poligon_osm": "way/1066277092",
+    "seed_sampel": 20261203,
+    "kode_worldcover": 10
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6737915,
+     3.6698063
+    ]
+   },
+   "properties": {
+    "id": 44,
+    "label_prediksi": "Terbangun",
+    "label_referensi": "Terbangun",
+    "kelas_worldcover": "Built-up",
+    "sumber_poligon_osm": "way/1064375520",
+    "seed_sampel": 20261203,
+    "kode_worldcover": 50
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6815754,
+     3.689019
+    ]
+   },
+   "properties": {
+    "id": 45,
+    "label_prediksi": "Terbangun",
+    "label_referensi": "Terbangun",
+    "kelas_worldcover": "Built-up",
+    "sumber_poligon_osm": "way/1069480250",
+    "seed_sampel": 20261203,
+    "kode_worldcover": 50
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7299372,
+     3.6085601
+    ]
+   },
+   "properties": {
+    "id": 46,
+    "label_prediksi": "Terbangun",
+    "label_referensi": "Vegetasi",
+    "kelas_worldcover": "Grassland",
+    "sumber_poligon_osm": "way/1043794485",
+    "seed_sampel": 20261203,
+    "kode_worldcover": 30
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.5759543,
+     3.4961705
+    ]
+   },
+   "properties": {
+    "id": 47,
+    "label_prediksi": "Terbangun",
+    "label_referensi": "Vegetasi",
+    "kelas_worldcover": "Tree cover",
+    "sumber_poligon_osm": "way/810767580",
+    "seed_sampel": 20261203,
+    "kode_worldcover": 10
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6944817,
+     3.6623338
+    ]
+   },
+   "properties": {
+    "id": 48,
+    "label_prediksi": "Terbangun",
+    "label_referensi": "Terbangun",
+    "kelas_worldcover": "Built-up",
+    "sumber_poligon_osm": "way/1064373111",
+    "seed_sampel": 20261203,
+    "kode_worldcover": 50
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7134842,
+     3.6163513
+    ]
+   },
+   "properties": {
+    "id": 49,
+    "label_prediksi": "Terbangun",
+    "label_referensi": "Terbangun",
+    "kelas_worldcover": "Built-up",
+    "sumber_poligon_osm": "way/434363180",
+    "seed_sampel": 20261203,
+    "kode_worldcover": 50
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7046274,
+     3.6326532
+    ]
+   },
+   "properties": {
+    "id": 50,
+    "label_prediksi": "Terbangun",
+    "label_referensi": "Terbangun",
+    "kelas_worldcover": "Built-up",
+    "sumber_poligon_osm": "way/223671323",
+    "seed_sampel": 20261203,
+    "kode_worldcover": 50
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6192857,
+     3.478602
+    ]
+   },
+   "properties": {
+    "id": 51,
+    "label_prediksi": "Badan Air & Terbuka",
+    "label_referensi": "Vegetasi",
+    "kelas_worldcover": "Grassland",
+    "sumber_poligon_osm": "way/549195734",
+    "seed_sampel": 20261203,
+    "kode_worldcover": 30
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6631586,
+     3.7370324
+    ]
+   },
+   "properties": {
+    "id": 52,
+    "label_prediksi": "Badan Air & Terbuka",
+    "label_referensi": "Badan Air & Terbuka",
+    "kelas_worldcover": "Permanent water bodies",
+    "sumber_poligon_osm": "way/969153340",
+    "seed_sampel": 20261203,
+    "kode_worldcover": 80
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6614511,
+     3.72655
+    ]
+   },
+   "properties": {
+    "id": 53,
+    "label_prediksi": "Badan Air & Terbuka",
+    "label_referensi": "Badan Air & Terbuka",
+    "kelas_worldcover": "Permanent water bodies",
+    "sumber_poligon_osm": "relation/10369190",
+    "seed_sampel": 20261203,
+    "kode_worldcover": 80
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.660513,
+     3.7673602
+    ]
+   },
+   "properties": {
+    "id": 54,
+    "label_prediksi": "Badan Air & Terbuka",
+    "label_referensi": "Vegetasi",
+    "kelas_worldcover": "Mangroves",
+    "sumber_poligon_osm": "relation/2658153",
+    "seed_sampel": 20261203,
+    "kode_worldcover": 95
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6602958,
+     3.733016
+    ]
+   },
+   "properties": {
+    "id": 55,
+    "label_prediksi": "Badan Air & Terbuka",
+    "label_referensi": "Badan Air & Terbuka",
+    "kelas_worldcover": "Permanent water bodies",
+    "sumber_poligon_osm": "way/969136313",
+    "seed_sampel": 20261203,
+    "kode_worldcover": 80
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7560533,
+     3.7168304
+    ]
+   },
+   "properties": {
+    "id": 56,
+    "label_prediksi": "Badan Air & Terbuka",
+    "label_referensi": "Vegetasi",
+    "kelas_worldcover": "Mangroves",
+    "sumber_poligon_osm": "way/487462438",
+    "seed_sampel": 20261203,
+    "kode_worldcover": 95
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6944863,
+     3.6957279
+    ]
+   },
+   "properties": {
+    "id": 57,
+    "label_prediksi": "Badan Air & Terbuka",
+    "label_referensi": "Vegetasi",
+    "kelas_worldcover": "Tree cover",
+    "sumber_poligon_osm": "way/60672648",
+    "seed_sampel": 20261203,
+    "kode_worldcover": 10
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6317402,
+     3.7532981
+    ]
+   },
+   "properties": {
+    "id": 58,
+    "label_prediksi": "Badan Air & Terbuka",
+    "label_referensi": "Badan Air & Terbuka",
+    "kelas_worldcover": "Permanent water bodies",
+    "sumber_poligon_osm": "relation/2658153",
+    "seed_sampel": 20261203,
+    "kode_worldcover": 80
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.7808598,
+     3.516018
+    ]
+   },
+   "properties": {
+    "id": 59,
+    "label_prediksi": "Badan Air & Terbuka",
+    "label_referensi": "Vegetasi",
+    "kelas_worldcover": "Tree cover",
+    "sumber_poligon_osm": "way/60759042",
+    "seed_sampel": 20261203,
+    "kode_worldcover": 10
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6512221,
+     3.7335864
+    ]
+   },
+   "properties": {
+    "id": 60,
+    "label_prediksi": "Badan Air & Terbuka",
+    "label_referensi": "Vegetasi",
+    "kelas_worldcover": "Mangroves",
+    "sumber_poligon_osm": "relation/10369145",
+    "seed_sampel": 20261203,
+    "kode_worldcover": 95
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6410784,
+     3.7654278
+    ]
+   },
+   "properties": {
+    "id": 61,
+    "label_prediksi": "Badan Air & Terbuka",
+    "label_referensi": "Vegetasi",
+    "kelas_worldcover": "Mangroves",
+    "sumber_poligon_osm": "relation/2658153",
+    "seed_sampel": 20261203,
+    "kode_worldcover": 95
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6891829,
+     3.7893748
+    ]
+   },
+   "properties": {
+    "id": 62,
+    "label_prediksi": "Badan Air & Terbuka",
+    "label_referensi": "Badan Air & Terbuka",
+    "kelas_worldcover": "Permanent water bodies",
+    "sumber_poligon_osm": "relation/2658153",
+    "seed_sampel": 20261203,
+    "kode_worldcover": 80
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6470389,
+     3.7651372
+    ]
+   },
+   "properties": {
+    "id": 63,
+    "label_prediksi": "Badan Air & Terbuka",
+    "label_referensi": "Vegetasi",
+    "kelas_worldcover": "Mangroves",
+    "sumber_poligon_osm": "relation/2658153",
+    "seed_sampel": 20261203,
+    "kode_worldcover": 95
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.665363,
+     3.7295249
+    ]
+   },
+   "properties": {
+    "id": 64,
+    "label_prediksi": "Badan Air & Terbuka",
+    "label_referensi": "Badan Air & Terbuka",
+    "kelas_worldcover": "Permanent water bodies",
+    "sumber_poligon_osm": "way/316839957",
+    "seed_sampel": 20261203,
+    "kode_worldcover": 80
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6329566,
+     3.768591
+    ]
+   },
+   "properties": {
+    "id": 65,
+    "label_prediksi": "Badan Air & Terbuka",
+    "label_referensi": "Badan Air & Terbuka",
+    "kelas_worldcover": "Permanent water bodies",
+    "sumber_poligon_osm": "relation/2658153",
+    "seed_sampel": 20261203,
+    "kode_worldcover": 80
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6473631,
+     3.7766178
+    ]
+   },
+   "properties": {
+    "id": 66,
+    "label_prediksi": "Badan Air & Terbuka",
+    "label_referensi": "Badan Air & Terbuka",
+    "kelas_worldcover": "Permanent water bodies",
+    "sumber_poligon_osm": "relation/2658153",
+    "seed_sampel": 20261203,
+    "kode_worldcover": 80
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6582183,
+     3.731089
+    ]
+   },
+   "properties": {
+    "id": 67,
+    "label_prediksi": "Badan Air & Terbuka",
+    "label_referensi": "Badan Air & Terbuka",
+    "kelas_worldcover": "Permanent water bodies",
+    "sumber_poligon_osm": "way/969128240",
+    "seed_sampel": 20261203,
+    "kode_worldcover": 80
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6620465,
+     3.7642929
+    ]
+   },
+   "properties": {
+    "id": 68,
+    "label_prediksi": "Badan Air & Terbuka",
+    "label_referensi": "Vegetasi",
+    "kelas_worldcover": "Mangroves",
+    "sumber_poligon_osm": "relation/2658153",
+    "seed_sampel": 20261203,
+    "kode_worldcover": 95
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6884104,
+     3.7908881
+    ]
+   },
+   "properties": {
+    "id": 69,
+    "label_prediksi": "Badan Air & Terbuka",
+    "label_referensi": "Badan Air & Terbuka",
+    "kelas_worldcover": "Permanent water bodies",
+    "sumber_poligon_osm": "relation/2658153",
+    "seed_sampel": 20261203,
+    "kode_worldcover": 80
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6320833,
+     3.7933774
+    ]
+   },
+   "properties": {
+    "id": 70,
+    "label_prediksi": "Badan Air & Terbuka",
+    "label_referensi": "Vegetasi",
+    "kelas_worldcover": "Mangroves",
+    "sumber_poligon_osm": "relation/2658153",
+    "seed_sampel": 20261203,
+    "kode_worldcover": 95
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6577785,
+     3.7796575
+    ]
+   },
+   "properties": {
+    "id": 71,
+    "label_prediksi": "Badan Air & Terbuka",
+    "label_referensi": "Vegetasi",
+    "kelas_worldcover": "Mangroves",
+    "sumber_poligon_osm": "relation/2658153",
+    "seed_sampel": 20261203,
+    "kode_worldcover": 95
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6045895,
+     3.5108612
+    ]
+   },
+   "properties": {
+    "id": 72,
+    "label_prediksi": "Badan Air & Terbuka",
+    "label_referensi": "Vegetasi",
+    "kelas_worldcover": "Tree cover",
+    "sumber_poligon_osm": "way/586407604",
+    "seed_sampel": 20261203,
+    "kode_worldcover": 10
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6765005,
+     3.7783196
+    ]
+   },
+   "properties": {
+    "id": 73,
+    "label_prediksi": "Badan Air & Terbuka",
+    "label_referensi": "Badan Air & Terbuka",
+    "kelas_worldcover": "Permanent water bodies",
+    "sumber_poligon_osm": "relation/2658153",
+    "seed_sampel": 20261203,
+    "kode_worldcover": 80
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6798953,
+     3.7881225
+    ]
+   },
+   "properties": {
+    "id": 74,
+    "label_prediksi": "Badan Air & Terbuka",
+    "label_referensi": "Badan Air & Terbuka",
+    "kelas_worldcover": "Permanent water bodies",
+    "sumber_poligon_osm": "relation/2658153",
+    "seed_sampel": 20261203,
+    "kode_worldcover": 80
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.6705426,
+     3.769089
+    ]
+   },
+   "properties": {
+    "id": 75,
+    "label_prediksi": "Badan Air & Terbuka",
+    "label_referensi": "Vegetasi",
+    "kelas_worldcover": "Mangroves",
+    "sumber_poligon_osm": "relation/2658153",
+    "seed_sampel": 20261203,
+    "kode_worldcover": 95
+   }
+  }
+ ]
+}

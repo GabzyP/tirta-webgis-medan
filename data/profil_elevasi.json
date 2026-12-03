@@ -1,0 +1,160 @@
+{
+ "keterangan": "Profil elevasi di sepanjang rute pemodelan terpanjang (OSRM) — elevasi Copernicus DEM via Open-Meteo Elevation API; jarak kumulatif dihitung dari geometri rute.",
+ "dari": "Pusat Pengolahan Air Minum PDAM Tirtasari Binjai",
+ "ke": "Menara air",
+ "panjang_rute_km": 31.143,
+ "jumlah_sampel": 25,
+ "sumber_elevasi": "Copernicus DEM via Open-Meteo Elevation API (api.open-meteo.com/v1/elevation)",
+ "sampel": [
+  {
+   "jarak_km": 0.0,
+   "lon": 98.459886,
+   "lat": 3.584428,
+   "elevasi_mdpl": 31.0
+  },
+  {
+   "jarak_km": 1.298,
+   "lon": 98.460797,
+   "lat": 3.595376,
+   "elevasi_mdpl": 29.0
+  },
+  {
+   "jarak_km": 2.595,
+   "lon": 98.462933,
+   "lat": 3.603678,
+   "elevasi_mdpl": 39.0
+  },
+  {
+   "jarak_km": 3.893,
+   "lon": 98.473238,
+   "lat": 3.606953,
+   "elevasi_mdpl": 37.0
+  },
+  {
+   "jarak_km": 5.191,
+   "lon": 98.48283,
+   "lat": 3.603375,
+   "elevasi_mdpl": 33.0
+  },
+  {
+   "jarak_km": 6.488,
+   "lon": 98.491737,
+   "lat": 3.610637,
+   "elevasi_mdpl": 35.0
+  },
+  {
+   "jarak_km": 7.786,
+   "lon": 98.501509,
+   "lat": 3.608572,
+   "elevasi_mdpl": 31.0
+  },
+  {
+   "jarak_km": 9.083,
+   "lon": 98.513196,
+   "lat": 3.608748,
+   "elevasi_mdpl": 30.0
+  },
+  {
+   "jarak_km": 10.381,
+   "lon": 98.524738,
+   "lat": 3.606916,
+   "elevasi_mdpl": 29.0
+  },
+  {
+   "jarak_km": 11.679,
+   "lon": 98.535655,
+   "lat": 3.603617,
+   "elevasi_mdpl": 28.0
+  },
+  {
+   "jarak_km": 12.976,
+   "lon": 98.546959,
+   "lat": 3.601097,
+   "elevasi_mdpl": 30.0
+  },
+  {
+   "jarak_km": 14.274,
+   "lon": 98.558509,
+   "lat": 3.599549,
+   "elevasi_mdpl": 26.0
+  },
+  {
+   "jarak_km": 15.572,
+   "lon": 98.570201,
+   "lat": 3.599537,
+   "elevasi_mdpl": 28.0
+  },
+  {
+   "jarak_km": 16.869,
+   "lon": 98.58189,
+   "lat": 3.599581,
+   "elevasi_mdpl": 24.0
+  },
+  {
+   "jarak_km": 18.167,
+   "lon": 98.593578,
+   "lat": 3.5993,
+   "elevasi_mdpl": 25.0
+  },
+  {
+   "jarak_km": 19.464,
+   "lon": 98.605247,
+   "lat": 3.599241,
+   "elevasi_mdpl": 24.0
+  },
+  {
+   "jarak_km": 20.762,
+   "lon": 98.616162,
+   "lat": 3.595107,
+   "elevasi_mdpl": 25.0
+  },
+  {
+   "jarak_km": 22.06,
+   "lon": 98.627224,
+   "lat": 3.591673,
+   "elevasi_mdpl": 26.0
+  },
+  {
+   "jarak_km": 23.357,
+   "lon": 98.638899,
+   "lat": 3.591062,
+   "elevasi_mdpl": 25.0
+  },
+  {
+   "jarak_km": 24.655,
+   "lon": 98.650571,
+   "lat": 3.590424,
+   "elevasi_mdpl": 24.0
+  },
+  {
+   "jarak_km": 25.953,
+   "lon": 98.661391,
+   "lat": 3.590065,
+   "elevasi_mdpl": 26.0
+  },
+  {
+   "jarak_km": 27.25,
+   "lon": 98.666953,
+   "lat": 3.584788,
+   "elevasi_mdpl": 24.0
+  },
+  {
+   "jarak_km": 28.548,
+   "lon": 98.673791,
+   "lat": 3.58964,
+   "elevasi_mdpl": 24.0
+  },
+  {
+   "jarak_km": 29.845,
+   "lon": 98.679589,
+   "lat": 3.590895,
+   "elevasi_mdpl": 24.0
+  },
+  {
+   "jarak_km": 31.143,
+   "lon": 98.684839,
+   "lat": 3.581997,
+   "elevasi_mdpl": 36.0
+  }
+ ]
+}

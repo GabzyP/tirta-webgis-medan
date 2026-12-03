@@ -1,0 +1,174 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-03T11:41:45Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 3226574159,
+  "lat": 3.5487755,
+  "lon": 98.7157466,
+  "tags": {
+    "man_made": "water_tower",
+    "name": "PDAM Tirtanadi"
+  }
+},
+{
+  "type": "node",
+  "id": 3229825528,
+  "lat": 3.6052875,
+  "lon": 98.6221431,
+  "tags": {
+    "man_made": "water_tower",
+    "name": "PDAM Tirtanadi"
+  }
+},
+{
+  "type": "node",
+  "id": 5344544523,
+  "lat": 3.4916847,
+  "lon": 98.6069983,
+  "tags": {
+    "amenity": "drinking_water",
+    "name": "Cici Water"
+  }
+},
+{
+  "type": "node",
+  "id": 12299689796,
+  "lat": 3.5821024,
+  "lon": 98.6850669,
+  "tags": {
+    "addr:street": "jalan SM Raja medan",
+    "man_made": "water_tower",
+    "name": "Menara air"
+  }
+},
+{
+  "type": "node",
+  "id": 12299713775,
+  "lat": 3.5816216,
+  "lon": 98.6855095,
+  "tags": {
+    "addr:street": "jalan SM raja medan",
+    "amenity": "drinking_water",
+    "name": "PDAM Tirtanadi"
+  }
+},
+{
+  "type": "way",
+  "id": 289693004,
+  "center": {
+    "lat": 3.5821751,
+    "lon": 98.6850883
+  },
+  "nodes": [
+    3373075136,
+    3373075137,
+    3373075138,
+    3373075139,
+    3373075140,
+    2932440523,
+    2932440525,
+    2932440527,
+    2932440526,
+    3373075130,
+    3373075131,
+    3373075132,
+    4271458757,
+    3373075133,
+    3373075134,
+    3373075135,
+    2932440524,
+    2932440522,
+    2932440520,
+    2932440521,
+    3373075136
+  ],
+  "tags": {
+    "man_made": "water_tower",
+    "name": "PDAM Menara Air Tirtanadi",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "way",
+  "id": 867621618,
+  "center": {
+    "lat": 3.5703365,
+    "lon": 98.5871327
+  },
+  "nodes": [
+    8087097731,
+    8087097730,
+    8087097729,
+    8087097728,
+    8087097731
+  ],
+  "tags": {
+    "man_made": "reservoir_covered",
+    "type": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 867621619,
+  "center": {
+    "lat": 3.5703432,
+    "lon": 98.5870603
+  },
+  "nodes": [
+    8087097735,
+    8087097734,
+    8087097733,
+    8087097732,
+    8087097735
+  ],
+  "tags": {
+    "man_made": "reservoir_covered",
+    "type": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 867621658,
+  "center": {
+    "lat": 3.5703041,
+    "lon": 98.5872255
+  },
+  "nodes": [
+    8087097908,
+    8087097907,
+    8087097906,
+    8087097905,
+    8087097908
+  ],
+  "tags": {
+    "man_made": "reservoir_covered"
+  }
+},
+{
+  "type": "way",
+  "id": 868045725,
+  "center": {
+    "lat": 3.6165110,
+    "lon": 98.5956632
+  },
+  "nodes": [
+    8091147673,
+    8091147672,
+    8091147671,
+    8091147670,
+    8091147673
+  ],
+  "tags": {
+    "man_made": "reservoir_covered"
+  }
+}
+
+  ]
+}
