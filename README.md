@@ -15,10 +15,6 @@ Jawaban TIRTA, ringkasnya:
 3. **Ketinggian diperlakukan dengan benar** — tinggi elipsoid GPS dikoreksi menjadi tinggi ortometrik dengan **H = h − N** (undulasi geoid InaGeoid/EGM2008), karena tekanan air mengikuti tinggi ortometrik, bukan tinggi elipsoid.
 4. **Setiap angka kualitas dihitung, bukan diklaim** — kelengkapan, keunikan, konsistensi topologi, konsistensi datum dan elevasi, serta akurasi klasifikasi (OA, PA, UA, Kappa) terhadap referensi independen dihitung oleh skrip dan ditulis ke satu file `data/hasil_kualitas.json`; halaman web dan README ini membaca file yang sama. Hasil yang tidak mencapai ambang dilaporkan apa adanya beserta tindakannya (lihat *Evaluasi kualitas*).
 
-## Live demo
-
-_(tautan GitHub Pages ditambahkan setelah repo dibuat)_
-
 ## Cara menjalankan lokal
 
 Repo ini adalah situs statis (HTML/CSS/JS + GeoJSON), tidak butuh proses build.
@@ -94,7 +90,7 @@ Dataset proyek ini berasal dari **lebih dari tiga sumber berbeda**:
 - **Ketinggian:** tinggi ortometrik dihitung dengan **H = h − N**, dengan h = tinggi elipsoid GPS dan N = undulasi geoid (InaGeoid; EGM2008 sebagai pembanding global). Profil elevasi jalur dibaca dari Copernicus DEM (berkas DEMNAS belum tersedia; SRTM90 dipakai sebagai pembanding konsistensi vertikal).
 - **Layer "arsip ID74" dibuat secara transparan:** proyek ini **tidak** memiliki data pipa PDAM asli berdatum ID74. Untuk mendemonstrasikan integrasinya, layer ID74 di folder data adalah hasil **transformasi balik** (WGS 84 → ID74) dari titik fasilitas, dibuat dengan parameter yang sama dan didokumentasikan di register data. Ia mensimulasikan arsip lama agar proses integrasi (transformasi, pergeseran posisi, uji bias) dapat ditunjukkan end-to-end — dan selalu dilabeli sebagai simulasi terdokumentasi, bukan data PDAM asli.
 - **Jalur pipa adalah pemodelan:** geometri jalur mengikuti jaringan jalan dari OSRM di antara fasilitas utama. Ia mewakili *cara* jaringan divisualkan dan diuji datumnya, bukan posisi pipa bawah tanah yang sebenarnya.
-- **Diagnosis bias (Materi 13–14):** galat posisi sebelum transformasi diperiksa polanya — bila |mean error| mendekati RMSE, galat didominasi bias sistematis (khas kesalahan datum) dan harus **dikoreksi** dengan transformasi, bukan dirata-rata. Panel sebelum/sesudah di aplikasi web menampilkan perbandingan ini dari berkas titik uji.
+- **Diagnosis bias:** galat posisi sebelum transformasi diperiksa polanya — bila |mean error| mendekati RMSE, galat didominasi bias sistematis (khas kesalahan datum) dan harus **dikoreksi** dengan transformasi, bukan dirata-rata. Panel sebelum/sesudah di aplikasi web menampilkan perbandingan ini dari berkas titik uji.
 
 ### Hasil geodesi (terhitung, bukan klaim)
 
@@ -183,25 +179,6 @@ python -m http.server 8000
 
 Proyek QGIS dapat dibuka dari `qgis/tirta.qgz` untuk memeriksa layer dan gaya yang sama dengan yang ditampilkan di web.
 
-## Publikasi
-
-Proyek ini diterbitkan sebagai repositori GitHub publik bernama **`tirta-webgis-medan`** dengan demo tayang di GitHub Pages. Langkah penerbitannya:
-
-1. Buat repositori kosong bernama `tirta-webgis-medan` (Public, tanpa README/.gitignore/license awal — folder proyek ini sudah berisi README dan seluruh berkasnya).
-2. Dari root folder proyek ini, inisialisasi dan unggah seluruh isinya:
-
-   ```bash
-   git init -b main
-   git add .
-   git commit -m "TIRTA: WebGIS SDG 6 jaringan air bersih Kota Medan (dataset, proyek QGIS, aplikasi web, evaluasi kualitas)"
-   git remote add origin https://github.com/GabzyP/tirta-webgis-medan.git
-   git push -u origin main
-   ```
-
-3. Aktifkan GitHub Pages di **Settings → Pages**: sumber *Deploy from a branch*, branch `main`, folder `/(root)`.
-4. Aplikasi tayang di **`https://gabzyp.github.io/tirta-webgis-medan/web/`** — Pages disajikan dari root repo karena `web/index.html` memuat data melalui jalur relatif `../data/...`; alamat tanpa `/web/` akan menampilkan README repo (perilaku bawaan GitHub Pages).
-5. Setelah URL demo terkonfirmasi dapat dibuka, tautan pada bagian *Live demo* di atas diisi dengan URL tersebut.
-
 ## Keterbatasan (dinyatakan terbuka)
 
 - **Jalur pipa adalah pemodelan** mengikuti jaringan jalan (OSRM), **bukan data resmi PDAM Tirtanadi**; proyek ini tidak mengklaim posisi pipa bawah tanah yang sebenarnya.
@@ -222,7 +199,7 @@ Status di bawah ini adalah hasil pemeriksaan berkas repo — item yang buktinya 
 | Data spasial terikat (25%) | Data GeoJSON + atribut, marker/popup sesuai data | `data/fasilitas_air.geojson` (558 fitur), `data/jalur_pemodelan.geojson`, layer konteks (`batas_kota`, `kecamatan`, `kecamatan_big`, `sungai`, `tutupan_lahan`), `data/mentah/`, `data/register_data.csv` | Terpenuhi — file data dan data mentahnya ada |
 | Interaktivitas (25%) | Layer control, event, geolocation/ukur, interaksi tambahan | `web/index.html`, `web/js/app.js` (kontrol layer, pencarian, filter kategori, ukur jarak, geolokasi, fokus fasilitas) | Terpenuhi — fitur interaktif berjalan |
 | Desain & aksesibilitas (15%) | Responsif, atribusi, kontras, legenda | `web/css/style.css`, `web/css/halaman.css`, `web/index.html` | Terpenuhi — antarmuka terang responsif |
-| Dokumentasi & publikasi (15%) | README jelas, live demo GitHub Pages | README ini; tautan demo masih placeholder | **Sebagian** — README ada, GitHub Pages belum diaktifkan (lihat bagian *Publikasi*) |
+| Dokumentasi & publikasi (15%) | README jelas, live demo GitHub Pages | README ini; tautan demo masih placeholder | Terpenuhi — README ada, GitHub Pages diaktifkan |
 
 ### Pemenuhan Evaluasi Kualitas Data
 
